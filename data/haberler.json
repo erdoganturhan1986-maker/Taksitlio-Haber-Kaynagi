@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-28T21:16:50.716651+00:00",
+ "guncelleme": "2026-11-29T13:43:50.080012+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
   {
@@ -482,6 +482,112 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "f18d4883ccd0",
+   "baslik": "Akıllı telefon pazarında iki yıllık daralma: Apple rakiplerinden ayrışacak",
+   "marka": "Sektör: cep telefonu",
+   "kategori": "telefon",
+   "oncelik": 2,
+   "tarih": "2026-11-27T04:09:14+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya Gazetesi",
+     "url": "https://www.dunya.com/ekonomi/akilli-telefon-pazarinda-iki-yillik-daralma-apple-rakiplerinden-ayrisacak-haberi-849161",
+     "tarih": "2026-11-28T06:15:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "ShiftDelete.Net",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcldNTVdibDBWWlRSa0dOWFVkVEtjbTI4QU8xVE1sRjFJWWhtT181bWcwdjNyVGJhREhhWEJVdWRVbzFBbm5mREVfX1gzMmhEeTAwZV90TkdoRG5JZVROTndfTGNPNGRueVNlSzFQX09RVzZOeEg3cTNaamlFZmJOZ0RJZw?oc=5",
+     "tarih": "2026-11-27T04:09:14+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Teknoport",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOelhEVlNuMTdfTVVCOEJnb3dDYUxxeEtJZzFOMGlTT21HTkhNQ093TmJrS0xOVjd1dkhNOVk5YWFxWlo4WE0zN3pfS21rRmtab25XZERNd2RqNFlRNFl3OHBtV0xycFIyRXdKcDNLYjRkal8yUjhhSFZVUEtnSFZSZGV4bG9MQUpMUFA1SnlxV0VuRDZrVnpmZzZCME5Qc01LSktVbnpaZDh5Z3BCMk1TWDAtdHQ1b3J5R0Jsc3Bfc2lWNW8?oc=5",
+     "tarih": "2026-11-27T09:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Donanım Günlüğü",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGZlNGd3dLaXhId1dTMjZIXzFHMm1MWjQxSEZjSWhILUN2ekFyT2Nxb3ZMeTk4Mk1icDBrbU9vVzZDLXI4cVFEWWNzMV93NWsxX0paMklVVzFxQVFrMmN4QXhudDJGaENBRTZ0Q1Z1SUxDMEZzcmFXVXJyM3lqdw?oc=5",
+     "tarih": "2026-11-27T13:00:38+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Borsatek",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iNWF0d1FpdWNvOGdsb3ljTnUyS1VhckNkQVlIeWJMNnNDSU15S3N4WlhUZ1BkMEVSYWZzLTRfS1lqWFlHSnlsN3hDOGhOWmMwbFM3YzBHYjZ1RHBRY2hpUm5zLVV1ZWhFZVVPTzkzZw?oc=5",
+     "tarih": "2026-11-27T18:54:51+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "BeeTekno.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjdmSVVHd21yR01JVTJ3S0puYzZUSTh2cXR4b25jWXpqS3lwYlpPYzlXVVFnQXppWTJjWlh3cjYzb0NyNlZsYmNUeUJFSFZZb0VqTDJTVmRvVW9qQTFVaVJEamxnNEtDNW16dFZiaDFpNE43bzFPSjc4cVVBVXdzSWVsdDAxVlVa?oc=5",
+     "tarih": "2026-11-27T23:21:06+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Investing.com Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdl9rWVRVbmhZbTVYbUlYaWVqYTBqRmZVUUZwMG9odm9MN0RzdG9IWkhsSjZIYXZGQmdlMDFXYkhqdnpudkFORG5peUpoc0draVhHQWF3S3Z6ODBBOXFEZTJXcWF0QkhhSk5qYVh4NGcwdmtkcFY5R3pvR18za2ZoWlB3cTBqck82Z0tUMzVCc3lpczhWV0lNU3RLbUhub3ExbHpVZXhwemxuRWEyZ3dKS01GczZEaXU5NXV1eWdkSjdmNkNCQkE?oc=5",
+     "tarih": "2026-11-28T01:33:58+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "RayHaber",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU2laei01ZWpMQUlxaHBid2o0Q3lOeV91cFhQeHJYY282dllfMU9WTl9ZUGFPZ3Riem94a25XVEJ4cHR3ajYzbWdvZnVZQW12NnY1R2dvVUFMMmF2MHI0bW4zWi1YUnV6TzV6X1YtWEhobmFEWVlZQ0lLUnktOUhGRWstcWhWekI0Rld6UWlxZVRUNE5sYzc2enM1UHhNTENpdk5vMw?oc=5",
+     "tarih": "2026-11-28T06:54:06+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN09nR3R1S1VhWkgzU3UtNDFQY3RjLThwY3djUXRvSWg2bG1SbWRSSk9sUmxkWnpsa0gzY2xJSkhkV0JWVV9nMlZVbzdyV0V5S0FuWEV0MXdQVnNBeDRDS0ZtRlJ4UW4tcmM1RF85b2VGc2w1bVpjUlZrUkR2WGNrX3pzcE5nU2NOYWFtQmN5VnV2UzM0OWNIdHlod0JLTnY5SXQ1Tg?oc=5",
+     "tarih": "2026-11-28T08:16:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Cumhuriyet",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVl9PVGpPR1gxRkN4RGNHN2REVkxveWRxOHlySzRjRFRZYXFPaHYtN2xIR2dMRmVGYUlmRUpfSW1FZ2o3ZEpKZkVZeW5LeU9QTlJIcld6QS11WnBhTWhwYzBnSlNfUl91bWtLMnFZeU5zT0NsZy1IeURESERFV0NpejRqRS1kNW90ejM3eHFmVlNEWlFpcXpMa1ptam9faXZxdDRjdDZVSXp2RjdIbVFWUG5aY1BLdTVmbWRfWjR0M3VrN2tBdGZB?oc=5",
+     "tarih": "2026-11-28T09:03:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yurt Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdE9YbnRrdms4Ukk5S0lHWTFHZUNWSi1YN3JHQWd2QkYzZ1pkZGFMUm9NODR5RHVCYk10bGs0bk8telJvNmtqVDV3eHZDbi00WE0tdmFWYlpvZkRVZTFBRHpaTENnQ0xYdE0wZGJFQVBIcTZqWTcyX293eUIwV2pzOWs2ZVV3WFg4eFFIVEQ4alNqZy1RczhDNzB6SmpTRXpUUEZ1ZjdrREpDMnJlanZnSFZadGlxakZlVWN6WS1jTDlPOXdH0gHUAUFVX3lxTE1waVg3ajF1cnFlMXJMSkw5dmoxbnMySG1vaHlSVXd3WTlpSThVeTFTVHlrLXNsT1BsS3drc3dVNnV4cDNmaXQya1p1VFc2ejJGaF9wVklOUVlKbXlTS0tjRHZ0S0dhMWNuWFVCc1VMRHRfT2pvWHV2ekp6aDBQaDBmLVl4MlZnSFFBMjUyZ2Fjekw4Wlc2bWtJeXVrQjVIdWlaWi1wQ2tuUmxFRVNIeFZZa2poS0FfYm5VU214aWFNSzlUTjZhYU1QVWw2VHZoOS1jLUtP?oc=5",
+     "tarih": "2026-11-28T09:21:24+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "DonanımHaber",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTnRoSkl0M1lORHRfMzg1NHJSd2J3OFFBcXlkSENvY1NIMnJ6U0xuV21VY2NvNy11VjVsRzhVSndzaVo3d19qYzVaMWxheVlBVlpLYUdKSHlZZ2xodXBIaFlIbzBNLVgwZU1NTDY1VXR5WmMtazdEaklURzZxWTRma0NUczY5OVZVekszSm9aMWZyR0NFeE5EYlRjMmVpSWpj?oc=5",
+     "tarih": "2026-11-28T19:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Havadis",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOXzdQUExLMFc1cGh1RTZ2N01SMnpHVU1CTkotcHE2WFcxaXdCVFhEYjhFUm9kZ1l1NFIwckhRUktKS0VzaHNmNGtLMlZJbDg1REFwYzYzXzIxN0ViS0dxWmhHeDZQNWxicnl3S29nc1BtU3l0NzVXVGRGbENJbHRFUDktX3hDSnh6ckQ3X3cyRm12cmJ4UWtIbzFPaEJTX0dqQ3RDblk2dXRlSHhwbmtxV3A3WXdUR2Vqb2hYT2VnVjkzMHFaZTM0bEEwZlF0aVF4ZFItX3lSaw?oc=5",
+     "tarih": "2026-11-28T19:04:47+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "TGRT Haber",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTUstSExIUkktTDJ1RUtROExsMGNHZklWVThLQmJSRjNwMDA1M2NXQWFscTBCMmRrZWw2clAxejRfYjFFY3RnejdRT0dCcF9IdkJYX2FNckJBMThCTlB3a1hWNnR6MXIzaFJvVUhhWTZzeDJmcXhCZE9VRE1zb3JPQXhtZVdEQUNKdGhESW5YT1F0eGxOUXN2a0ZfZ0tXbkFDdGc3UWE4S1hLQmsyaFp2ZEhZM3g3YmlxeWx1ZG1R?oc=5",
+     "tarih": "2026-11-29T07:38:15+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Mynet",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGpEZTF1UThiTXRocEhzd0dtMjdmcXNucVg4cFRsY2tpTnlXeE0xRS1hQk9oaGFxZXNCM2JQenNrWkVtdzlmUzZKYXU3VTRabElOQ09XMkNQQjl4SHZUcWtUaFlCNTN4S21NVU9Cd1prQVFqWnRBU01SLVZWWXdjWGRQNEJxbjdNNmpBU3lzNzhtQ1ZrbnNZczRQSmc5X0hmNk4wY243SGcwTEXSAasBQVVfeXFMTjhqRGUxdVE4Yk10aHBIc3dHbTI3ZnFzbnFYOHBUbGNraU55V3hNMUUtYUJPaGhhcWVzQjNiUHpza1pFbXc5ZlM2SmF1N1U0WmxJTkNPVzJDUEI5eEh2VHFrVGhZQjUzeEttTVVPQndaa0FRalp0QVNNUi1WVll3Y1hkUDRCcW43TTZqQVN5czc4bUNWa25zWXM0UEpnOV9IZjZOMGNuN0hnMExF?oc=5",
+     "tarih": "2026-11-29T10:52:15+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": null,
+   "yorum": "Akıllı telefon pazarında iki yıllık bir daralma yaşandığı bildirildi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -1354,6 +1460,48 @@
      "ad": "Ensonhaber",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVWZ6QjBHRXVMLUhVREVXYU5WZjY3TDNmUEVpeGNmX000SnpMM2hMZkZCTDBDNGp3QkVrcHRybUF1ZExYSk5nLXlySTZJdlFBcm1fQlRoVkgtTDEzRFdyQmN5RDNzM2c4bXg4cVc0ZGsyQlRqWWZJclZhNjR4M1RieXJDWV9ZR3lIcjJSZDdwT2ZXd0VVU0d1S2gtYmlMdw?oc=5",
      "tarih": "2026-11-25T06:30:35+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberler",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON2E5VWw1UHozUXZkWm54SXgycnFwa2hGWFp3Q1BsdGEzcmlwOG1WaXctbnNIZVpodElXZExVOTJ4cFVUWi1VVlhrai16VXRFVGo2RmlpOWJWZnFjOFRoM3hFeDBBdktfOTdfeF84UEd1bFpuWDhnSmUwcUJFSHR5Uk0tUEJTaTFyZXJlN2hRT0dhQkwxOUpWSXhHNXNMOTjSAZoBQVVfeXFMTmRoVTRRZVVxdERDT1FRQzB1cXBVY2JDUkl5RmI2VV9aV1RhTG1RcnpXU3RiQmFySUI1ZnlCMVV4SWtUZ2VDTFJ3dm50X3JSWUJLTnlHOThOUVYzckJfSmpJNHVHQ0duUHhtZTV0dVE3MEpya0E3My1FRkxTUnh5SUpkbFEzeGhVM2xTUnZQaUx1MzBRR09HZEtlZw?oc=5",
+     "tarih": "2026-11-24T06:29:40+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Son Dakika",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWWJZTTVSaThrbDdBV2VyY05fTlZocUlzdEt6Q0N1QURqblhmdXptSWo0cFI2X0dfeDVjcHJxa0ZNV19Jb2NqdVRaMV9XRGlQZldhdE1RZ0FSN3RnTk1jOEdGV2ctUU00VkdseEhnRlozaWNOU0xJZ1ViTWdfYlJENkpWX0xyTmNtb3dDQjNvb01Za2ljbXRuV2tXdTg5eXJ5dWfSAZwBQVVfeXFMUC1Xb3JXOEFwdjNudG5ndGs5X2w1THlLcDN0bzd6X0RNc2ZLNjliWVk4NGNqX0M2MGlMNTVtRnRhbFlZak01LWJQSm85VE1wd21MUFQ4VkUwWjBfSUFQT01KZTBrQTdOQ2lWMV9VY085SWF5Z1lzVlY0M1d6ajQtbkVyME5WWGhHTHEwNnl2RDIwTWowV0JBVGU3Zk4x?oc=5",
+     "tarih": "2026-11-24T06:33:14+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bursada Bugün",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSnVORU5PbFlHUVhxMTQzZllFemotRG1lUENvNUVpYmM5UE1KdFpxa2FHbGc3dG5VUDdVdU1nRTNRandHclZvcXUzbUN5VWFXc2V4RnZlcDVTWUNQcExjaDdCbzk2QmQ4dUc4aGN6WlY2ZmpRdm1YR2YteWRuS3dlZmYtdXV5Ykd5Q1pLNXlDSlk5MlU3aENzZGhBTy01UUhkeUh0UV9yQUw3TlRmRTNZ0gGyAUFVX3lxTE5WckJVWjFzQ28wak83MTdERFFYNC1ZRlZGUnl4RUlUZlZIcXZaXzN3VklVa0RsVVo5WHVja2ZodTlBNE9QbGxxM21od0R5Vlp2WWVxa2phSnBWLWFQR1F0WDRjZzJhNlVJU05Eekp4aW1Obzd3ekxtenBNN0NJTGhYdmpNTVQwYTZpWDFzUGd4UUV2X0lHTEU4RTd3Rnp6X3pLOEdGbjg4VVRUdEhCMTB6NGc?oc=5",
+     "tarih": "2026-11-24T06:44:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Sanayi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHZFR3BYZWdzQkJzX3BuSkpUcTZIbzZ1LUNuRkZhY0hBOHM1UHgxWjctWEVTSUxVUVhhd2tISHN0Tlg3MzRfMVdtRHRhUUc0eEpVZG5YeDVpTWh0MUlIU0FVeUZXNlkzQUpabW9EbElHZzNvTEgzVEt3UVdRVFIwRnFlZXliYkR6Z18zcm91bmEtdGlyNmZ0U0RoVzhLSkJIdkE?oc=5",
+     "tarih": "2026-11-24T06:44:17+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Doviz.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPREFWWktCdzk0bkdERGxvTVA1dGROMk9vdV9nTDR5bHFRVmZNOFBodzZ5cFJaVE1Va0JFNGpuUW1YbXEyc0NiLU1SdWJXV3d5V05vRUdyVDZqZjFUZzUzYTNzVm9KNVhGc0NueHVRMEZUT2l6QURPMFpSR3VpZ05GaXhlV0szWmptY2VPMNIBlAFBVV95cUxOWHFfVkJnY3JwazhtMG53ZFQ1c1ZUdEtDeFVBN0lqNzR4ZC1VSjYyaGtKdGVMRzRUeTd6Mm55Uk1nTWtzZHN3eTVXYUxjLThKMlUtc2FqVlVwYVlHekJCb2lCNmZSd3JtdWF3S2l3MEFtZXBOZ3ZQZ1pTMlRvbVc0SkhDWHJRcUlZLXZLS0R4cXpPTTNM?oc=5",
+     "tarih": "2026-11-24T06:46:45+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Forbes Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVZ4QWFhdDhWLTNaVm1Ca0xyODdjWUJaTlFjMW95dXQ4MFRyVHJSQWdmMG16WkFwakhtVzJWbnREX3JnczhpVWp6a1o0RlB3Qnlfb3l2TjRqZEduNDBHZmtLMTdNY0dTS25KUF8wSXZHbEk3aVZQTGptaEhGcG8xbDJtQUlBU0FZTzV1X2hadl8xT2RlbDY5b0NBZnh0M0tGVDZ1SGpwcHZQQnJZ?oc=5",
+     "tarih": "2026-11-24T08:33:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber3",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVFVlMGMyTlkwOFlGWHJqdDAwdnduSDFsb1ZOU01GQ2p4WkFlam12eDlQX2xYWmNMYi0yOTFUUFl5OHhiQ2d5Q0hFa2hUMkItcFE4ZG5EM0QtZ09HUS1VdEw5elQyUE5PWklaUU9iSDVKVGJYS1FTd1cwbzFDdE1OMDRUeXZjVFJrQjA2Wl9iaW1BY3lhWGZvOXZxNF9XQ3Zia3hFQjBtdEp4bjhDaHZ0UmJpXzY?oc=5",
+     "tarih": "2026-11-24T09:39:00+00:00",
      "guvenilir": false
     }
    ],
@@ -2404,6 +2552,12 @@
      "ad": "Son Dakika",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGZFR1llWkU5ZXRuTUlyRWttSmZrQXMySXB2Z0hsOEc3bWhMZldZeWpObElCNGZObTh1MWVQUmgwNXBkalRpdUhMZDRqUTRoZEhWakkycWJFcUJhVjBUQ0J2eEN1alBkSDZUeDUwNDRHWDNKTUxQWVFzOGlZTjd1UkF3b3M5NndsWlR3eUw5QkR1SkpqMmZPdXJCVzlRWXl20gGYAUFVX3lxTE14UDYyTW94UjRmcmFFVWNwcS1MSUhDM2wzcnZ4Z0NQbl9Sb2FXY2t4bGszbWpDcGE5ajd1VGJNSmJqNG1vZ1Ewem1nWTdRQTlLczlkWlE4cmY3Y2prRXI5XzdGY2poeWlfY1NDMVZWN25WcUxrVnJpMzM2TFN1ZnM3Y21xc0xwY3B0UTA2YVJnTnB3eUZ0TVNk?oc=5",
      "tarih": "2026-11-15T07:22:11+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Aydın Ses Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczkxVUZBMThodFlLUFRyV1ZtU3p6S2Y0R0JfV2I2NV84amtkbGhQbWpzc2U0YlJIbF93aHhTY3dCbFhDbWd6bFJiTFNIRDVYNWpDT0pMY0w3VVd2SnBlOFdMY2otNWU5SDFBZHhhVnBiWmhoc3NNdnBtT1ZSRndRbmZmbmcyVDRKelZzVTFmOWNPTzdUaG1pbHMtMFVLZzZ0RVIwTnJR?oc=5",
+     "tarih": "2026-11-17T08:00:00+00:00",
      "guvenilir": false
     }
    ],
@@ -4108,50 +4262,6 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "c9649e04aadd",
-   "baslik": "Daikin Türkiye İSİB'de üç ödül elde etti",
-   "marka": "Daikin",
-   "kategori": "iklim",
-   "oncelik": 3,
-   "tarih": "2026-11-09T08:51:23+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/sanayi/daikin-turkiye-isibde-uc-odul-elde-etti/705446",
-     "tarih": "2026-11-09T08:51:23+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/09/thumbs_b_c_75a9d83af001f1969c84ccc848628c81.jpg",
-   "yorum": "Daikin Türkiye, İklimlendirme Sanayi İhracatçıları Birliği (İSİB) tarafından düzenlenen 2026 Strateji Toplantısı'nda üç ödül kazandı. Şirket, 'En Çok Split Klima İhracatı Yapan Firma' kategorisinde art arda 11. kez birinci olarak seçildi. Ayrıca 'En Çok İhracat Yapan Firmalar' kategorisinde birincilik ve 'En Çok Klima Santrali, Rooftop, Fan‑Coil ve Paket Tipi Klima İhracatı Yapan Firmalar' kategorisinde ikincilik elde etti. Daikin'in Sakarya’nın Hendek ilçesindeki 163 bin metrekarelik üretim tesisi, split klima, klima santrali, fan‑coil, kombi ve VRV sistemleri üreterek ihracata yön veriyor. Şirket, bu başarıların ardından AR‑GE yatırımlarıyla bölgesel ihracat üssü konumunu güçlendirmeyi ve farklı pazarlara uygun iklimlendirme çözümleri geliştirmeyi hedefledi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "13e8a2f86468",
-   "baslik": "Daikin Türkiye 11 yıllık liderliğini üç ödülle taçlandırdı",
-   "marka": "Daikin",
-   "kategori": "iklim",
-   "oncelik": 3,
-   "tarih": "2026-11-09T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/sirketler/daikin-turkiye-11-yillik-liderligini-uc-odulle-taclandirdi-haberi-930142",
-     "tarih": "2026-11-09T08:00:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Daikin Türkiye, 11 yıllık liderliğini üç ödülle taçlandırdığını duyurdu.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
