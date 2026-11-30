@@ -1,7 +1,175 @@
 {
- "guncelleme": "2026-11-29T21:54:46.078244+00:00",
+ "guncelleme": "2026-11-30T16:05:44.748425+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "c5f5413a4159",
+   "baslik": "Koç Holding'de üst düzey görev değişimi",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-11-30T15:49:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/sektorler/koc-holdingde-ust-duzey-gorev-degisimi-haberi-849394",
+     "tarih": "2026-11-30T15:49:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/11/30/yeni-proje-2026-11-30t184942-qk3n_cover.jpg",
+   "yorum": "Koç Holding, 12 yıldır CEO görevini yürüten Levent Çakıroğlu'nun emekli olacağını duyurdu. Halihazırda Turizm, Gıda ve Perakende Grubu Başkanlığı yapan Özgür Burak Akkol, 2026 yılı Genel Kurul toplantısına kadar yeni CEO olarak atanacak.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "c32ce86b5b76",
+   "baslik": "Merkez Bankası 10 Aralık'ta ne yapacak? Alaattin Aktaş tahminini açıkladı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-11-30T15:29:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/merkez-bankasi-10-aralikta-ne-yapacak-alaattin-aktas-tahminini-acikladi-haberi-934381",
+     "tarih": "2026-11-30T15:29:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/30/merkez-bankasi-10-aralikta-ne-yapacak-alaattin-aktas-tahminini-acikladi-khnw_cover.jpg",
+   "yorum": "Alaattin Aktaş, Merkez Bankasının fonlama koşullarını değiştiren son hamlesinin ardından 10 Aralık faiz kararına ilişkin tahminini paylaştı.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "c2e9c275bca2",
+   "baslik": "Teknosa CEPA AVM'deki mağazasını yeniledi",
+   "marka": "Teknosa",
+   "kategori": "elektronik",
+   "oncelik": 1,
+   "tarih": "2026-11-30T13:12:31+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/perakende/teknosa-cepa-avmdeki-magazasini-yeniledi/705930",
+     "tarih": "2026-11-30T15:22:30+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ankara'nın Sesi",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSlEtTkNYdHJOVFZ6a0FVUVB5Sy1UQ0RVdTJ0TzdoNFYwdkYtTG00Z3F1cjczVDI3U185MlAzdldodklPblQ5YnVaQ2ducXctSkU0UkJXRDVkRkdzeFBjUWFub1h0UmRnMU5JMkNCNE14ODF0Si1pSkRjbjZRZVBkdGFCQmpSYXFYNGVxVFVR?oc=5",
+     "tarih": "2026-11-30T13:12:31+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeşil Afşin Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUE1dWZuU3ZFMHJKaUJUZ3JSRVpJT3BUNjE3LTBLZjRsU1NLdnJlMkVuVWFWYTlMVmlsWG5VSFl3bW9BSnJqTUc1TFdZTl9nSkdGa3Y2d2p2UzZSYzczOUU0V1h1SHRITXN5MjBTbDJoLTBmcUhYSEZwQ2FSRGZXUHRn?oc=5",
+     "tarih": "2026-11-30T13:37:30+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "BESNİ GÜNCEL",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IdURtMWJZNDVOS3h2RXFZbVVIOFZRMG9wUHdyWjVIcmJWSXctb0IyZ2kzOHR4OXdhVzljMll6dW1hdl8zemFzMjh3eGE1bG84Q3AwZXZwMlB6ZlBzbEtnbVdhRjVoMldrVGctNUVJVVlEY19lRk5fQg?oc=5",
+     "tarih": "2026-11-30T14:23:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/30/thumbs_b_c_7cfdcee13f88628a841536c7be511728.jpg",
+   "yorum": "Sabancı Holding iştiraki Teknosa, Ankara'daki CEPA Alışveriş Merkezi'nde bulunan mağazasını yenileyerek alanını genişletti. Yeni mağaza 1.690 metrekare brüt ve 1.098 metrekare sergi alanına sahip ve beyaz eşya ile tüketici elektroniği ürünlerini sergiliyor. Teknosa, müşterilerin teknolojik yenilikleri deneyimleyebileceği bir ortam yaratmayı ve fiziksel‑dijital kanallarını bütüncül bir şekilde geliştirmeyi hedefliyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "1830ca9c3ab8",
+   "baslik": "Arçelik \"Türkiye'nin Kahve Alışkanlıkları\" araştırmasının sonuçlarını paylaştı",
+   "marka": "Arçelik",
+   "kategori": "beyaz",
+   "oncelik": 2,
+   "tarih": "2026-11-30T12:16:32+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/genel/arcelik-turkiyenin-kahve-aliskanliklari-arastirmasinin-sonuclarini-paylasti/705928",
+     "tarih": "2026-11-30T12:16:32+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UZUNaa0FXNGR0ZGRIQ1RWX1FPclhCVHFmUUpHczkwQ2hrZzU5TUxxSFF6U2JVWkJFS0JvbHo5bDQyclpzTV8xODZ5UW5TZzlvYU5vYVl3UDRJZkRDeFRqMXlfUFU3QnJ6MldENjJvZGtWc3lGOTBkSTZpUQ?oc=5",
+     "tarih": "2026-11-30T13:02:14+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "BESNİ GÜNCEL",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNHJGS0RBckZaSzZiVlFhaTVHYkxPVEdfQXJMV1cwTDU2bUhhZFNGNW1nVS1sWFR0a2RLOGdjTFFYVjh2SnJaTW1PbzRJVWUxXy1Ud0VuYmIzSzFzNmNla0gxblppRGhaeXc2NmE0ZnZCRFptN0hQcW5kZENmWmd1QW45RWhPa1oxTGFv?oc=5",
+     "tarih": "2026-11-30T13:09:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/30/thumbs_b_c_cbb58d41294cd9f1dbf120685ed1bccd.jpg",
+   "yorum": "Arçelik, \"Türkiye'nin Kahve Alışkanlıkları\" araştırmasının sonuçlarını paylaştı. 12 bölgeden 1.200 katılımcının verileri incelendi; katılımcıların %92'si son bir yılda Türk kahvesi tüketti ve kişi başına haftada ortalama 10 fincan içiyor. Katılımcıların %56'sı evde otomatik Türk kahvesi makinesi kullanıyor ve bu cihazların kullanımının kahve tüketimini artırdığını belirtiyor. Araştırma, gençler arasında yeni kahve çeşitlerinin yaygınlaşmasına rağmen Türk kahvesine olan ilginin sürdüğünü ortaya koyuyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "9d02ab9c4306",
+   "baslik": "Arçelik Yapay Zekâ Önerilerinde İlk Sırada",
+   "marka": "Arçelik",
+   "kategori": "beyaz",
+   "oncelik": 2,
+   "tarih": "2026-11-29T13:45:58+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Mall Report",
+     "url": "https://mallreport.com.tr/arcelik-yapay-zeka-onerilerinde-ilk-sirada/",
+     "tarih": "2026-11-30T06:54:14+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bisektör",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOdmNDQ1dOdGg2aVBidzI0MGNoaW05dFFvX252MWNNQ2t6c1pqM0NHczJtS1pYYlZwbXY5Y0tFc0lnbm9pdU5UZXNVWktGRzA3VUp2TU1ySmlLTU8zZWRmNTFkaWw?oc=5",
+     "tarih": "2026-11-29T13:45:58+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://mallreport.com.tr/wp-content/uploads/2026/11/Screenshot_1-5.jpg",
+   "yorum": "Perakende.ai ve Herm.io tarafından hazırlanan endeks, beyaz eşya üreticilerinin yapay zekâ yanıtlarındaki görünürlüğünü ölçüyor. Kasım 2026 sonuçlarına göre Arçelik, 89,32 puanla beyaz eşya kategorisinde birinci sırada yer alıyor ve Ekim ölçümüne göre 2,62 puan düşmesine rağmen liderliğini koruyor. Bosch ikinci, Beko üçüncü sırada bulunuyor. Sıralamadaki ilk üç marka, yapay zekâ yanıtlarında yüksek puanlarıyla sektörde güçlü bir görünürlük sağladığını gösteriyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "4945b2110206",
+   "baslik": "WEEF 2026 20 bin ziyaretçi ağırladı",
+   "marka": "Gündem",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-11-29T10:03:57+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/weef-2026-20-bin-ziyaretci-agirladi/4141956",
+     "tarih": "2026-11-29T10:03:57+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/29/thumbs_b_c_6560c7a8a19c324024ea57e1414916f8.jpg",
+   "yorum": "MES Fuarcılık tarafından düzenlenen WEEF Elektrik ve Elektronik 2026 Fuarı, 60 ülkeden 20 bin ziyaretçi ağırladı. Fuarda elektrik ve elektronik sektöründeki yeni ürün ve teknolojiler sergilendi. Etkinlik, İstanbul'da gerçekleşti ve sektör temsilcileri için önemli bir buluşma noktası oldu.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "dda0b706e0dd",
    "baslik": "MÜSİAD Londra'da toplanıyor: TCMB Başkanı Fatih Karahan sunum yapacak",
@@ -485,6 +653,34 @@
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
+   "id": "5f3e3cbb2963",
+   "baslik": "Bambi Yatak'tan 41 talihliye Togg",
+   "marka": "Bambi",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-11-27T07:12:20+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/bambi-yataktan-41-talihliye-togg/4139980",
+     "tarih": "2026-11-27T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Canlı Gaste",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNnVqbGpzaThFQmtDMEp6VXJKNTZnZ0NoaUpNamt4MFRicThNNlNIbWEyR1RqVXFSWjNiV19BaUs5bmJwcmhfU1NUR3FZYlR1S3RlSDY2UDkxNk00VkZHUDNsUWRwZEdVQ2g3UTFtVzBIQ3ZhVTJHcFQ0Q2MzellVSXZWekRPWmRPenRuT2tDMVFtUFlB?oc=5",
+     "tarih": "2026-11-27T07:12:20+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/27/thumbs_b_c_c8b84b44b26c5cc676862f5f54c19497.jpg",
+   "yorum": "İnovatif yatak üreticisi Bambi Yatak, düzenlediği kampanya kapsamında 41 talihliye Togg T10X otomobilini hediye etti. Kampanya, Bambi Yatak'ın müşterileri arasında ilgi çekici bir çekiliş olarak duyuruldu. Kazananlar, Togg'un yeni modeli T10X'i ücretsiz olarak almış oldu.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
    "id": "f18d4883ccd0",
    "baslik": "Akıllı telefon pazarında iki yıllık daralma: Apple rakiplerinden ayrışacak",
    "marka": "Sektör: cep telefonu",
@@ -580,6 +776,30 @@
      "ad": "Mynet",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGpEZTF1UThiTXRocEhzd0dtMjdmcXNucVg4cFRsY2tpTnlXeE0xRS1hQk9oaGFxZXNCM2JQenNrWkVtdzlmUzZKYXU3VTRabElOQ09XMkNQQjl4SHZUcWtUaFlCNTN4S21NVU9Cd1prQVFqWnRBU01SLVZWWXdjWGRQNEJxbjdNNmpBU3lzNzhtQ1ZrbnNZczRQSmc5X0hmNk4wY243SGcwTEXSAasBQVVfeXFMTjhqRGUxdVE4Yk10aHBIc3dHbTI3ZnFzbnFYOHBUbGNraU55V3hNMUUtYUJPaGhhcWVzQjNiUHpza1pFbXc5ZlM2SmF1N1U0WmxJTkNPVzJDUEI5eEh2VHFrVGhZQjUzeEttTVVPQndaa0FRalp0QVNNUi1WVll3Y1hkUDRCcW43TTZqQVN5czc4bUNWa25zWXM0UEpnOV9IZjZOMGNuN0hnMExF?oc=5",
      "tarih": "2026-11-29T10:52:15+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6d1hmWDN2MnltdWNCdTYxaUtMdDRmUGk5SkJyMW1jcDZ6WUhUQmZsSHhiNmQ2elBNN2Q4dGk1MU84TEFaT0dJSURxQTliMjN2Slc0ZnljaVdhWTJfSFR4UTI5RmhjWVpQeG9zYjdRa0cxWTlCM01UYzRUOA?oc=5",
+     "tarih": "2026-11-30T00:25:38+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "CNN Türk",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0J5N2k3NVdYWmNPcXdKNV9RdWRoZkVtckpYUDhiN2dQQzBfcHVqa2lNSkhVMlVKUW5fa1drUHdiMXNMZGQ3MmhCTVBXY1lOLUFJaDZZZG5IMG05X3NwejBvak9XaDhCXzB2ak5MSVY5Q2VPQ2hXd0k2UGdpbXJTcnVyZUQteWpCY3c?oc=5",
+     "tarih": "2026-11-30T06:12:12+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "TeknoTalk",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQXEtTmZqazFYMi1wY09JWkQycE1ZSmxHNC1zSWVTRkRyVUZkb0lQc0JvZG5CQXF2NUlmNUxVWElYLU1rb2NqN3kwdkZwQ2NVMjVmY0l5VkNnc0NjWUpZMzFKaERNODJlZGEzYlp0azBsM0F5SHJlYTU3Q25zT2tKUUhqQ0NtcVFtdFVDVFVqbGk?oc=5",
+     "tarih": "2026-11-30T08:38:45+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeşil Afşin Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2YtdGZ2bGV0aWpvSjN3X2MwVTVwelpQa2tUZXdnM25vblVQdlVtTDZ3Qm9ZSGlFSUExbVBIXzdaLWUyUkFuajF4TEtuMTN3Ukp1OUx2WjNvT0NLMndZMExhTnU1eDEwTXZBOXo5M2lUcjRSVVRITVBXMnhpMVJYMEJoeXYtcUk?oc=5",
+     "tarih": "2026-11-30T08:41:00+00:00",
      "guvenilir": false
     }
    ],
@@ -4055,6 +4275,12 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcThCMVJTX2pLaVJTcTlJOGUyUi02VjBXejBsbVM1dVhKbkpuTXpsR1FmYTN2dDBmWGN1Q1I4Z25Ba2t5Z1hjRnZYNUZXWXdUVFVObUplRVBJUUMtZl9YeElDZ2ItU3p6ZXJPU1FmeXNUZXVOeVRkOEp3QXROQmN5Mm1uVDVHQWNtSHBGNVhCVXNPOXZORG9pendmMmk0Rmt4d09uUzdBX2dUOEZQNXdFRWJwUnVkdw?oc=5",
      "tarih": "2026-11-11T10:42:56+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Borsa eşittir gündem",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTmpQT2FCcldobnQ1NGw2VzZpeTZfeGl4TzNMc1o1czJHX1NsNFdDZ3dGNThRRWZyMzFvRnNTVTBsSWpzN0tOa0hNam1zb2g3UHIwRVFHS2pCXzJaMlpQdHM4VWo4bEJXY1BrSHh6dEhNajlab0NaWXgyS3Zkdm82ZUFuODlmZ25tdlhNOW5UcXR5U2U3YzV3OThQMG4wLURFR1BYS2hQY21yZkRvSGlRUVl3?oc=5",
+     "tarih": "2026-11-11T08:11:54+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/11/thumbs_b_c_f6641b89101928db6a54cc481fe75a74.jpg",
@@ -4084,184 +4310,6 @@
    "neden": "",
    "gundem": false,
    "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "6a3968044d8e",
-   "baslik": "AMB/Lane: Veriler değişmezse Aralık'ta faiz artışı ihtiyatlı adım olur",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-10T08:14:35+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/amblane-veriler-degismezse-aralikta-faiz-artisi-ihtiyatli-adim-olur-3794048",
-     "tarih": "2026-11-10T08:14:35+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/10/ver1794298561/3794048/jpg/1280x720",
-   "yorum": "AMB’nin başkanı Lane, Bloomberg HT’ye yaptığı açıklamada, mevcut ekonomik veriler değişmezse Aralık ayında faiz artışının ihtiyatlı bir adım olacağını ifade etti. Enflasyonun yıl sonuna kadar yüzde 4’ün biraz üzerinde seyredeceğini ve gelecek yılın ilk çeyreğinde gıda ile çekirdek enflasyonunun hızlanabileceğini öngördü. AMB’nin faiz oranını bir çeyrek puan yükseltmesinin büyüme üzerindeki etkisinin nötr kabul edilen aralığın üst sınırına iteceğini belirtti. Bu değerlendirmeler, Avrupa ekonomisinin istikrarlı büyüme temposunu sürdürdüğü görüşüyle sona erdi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "35d28e85a1cd",
-   "baslik": "Arçelik CEO'su Dinçer: 2027'de sürdürülebilirlik üzerine farklı ürünlerimiz olacak",
-   "marka": "Arçelik",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-11-10T07:56:17+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLTk0a19DT1FzYXlZVzRvZVdaYTFwYlBELUtLMUJJUGp1WjIwd0hfSFlhX1FlRW51cm5JcXZKVjRidDZVQmN6ajI4S0xFRkxLVVFMN2p1OVVLU1ZQNmxZajlLbHdJbGtZTUZWeWVLdjZ0eDNtWjg1NTBzREdpOHJ2TmktRC1SM2tOVVF2VlJvLUdGVFplc2g1ODNWUQ?oc=5",
-     "tarih": "2026-11-10T07:56:17+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/arcelik-ceosu-dincer-2027de-surdurulebilirlik-uzerine-farkli-urunlerimiz-olacak-3794058",
-     "tarih": "2026-11-10T09:11:54+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRklZR3NqRGtGLWRCTEZHTjhYRUxCSG5MTjd0bmpmS0hMdEV6SGhuc21YTmVRVXFtVjhKNnRObXFiaVh2ZktOZUZCYmJvcjQ0YU1mOUNqOFlyRHhMb2VFdXBvMTRIdjZDeVNmbjl1NjU3cUg5OVFMSjhET1pwYThEWXVNVWFpcVlseXVUUS1iZWMwcnVxUVpPeWo2cmt4akhXMjQwNVp0Q1N3ZEdJQk5Ld2R3MlFuUQ?oc=5",
-     "tarih": "2026-11-10T09:16:19+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbW9zMDZWSzFRLTlLZHNYcHBINVpZYWZ2djgtaWdPQnlZdHctUFpIVndONzhEeUtPZmowMTFOcDBjRmZwblhyUktjb2g1Zk9NaWJDLVltdWZGT3NTTkhFN2tsS2tZcFYtb2hCOVFVQWcwd2p3ckNubWd1aWliNXN4NGR6dm5LbkZoeFdMWmM1eVFSMUl1R1U2NEVMT0E4dXlGMzBHZ0YwVzU?oc=5",
-     "tarih": "2026-11-11T00:06:06+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/10/ver1794302396/3794058/jpg/1280x720",
-   "yorum": "Arçelik CEO’su Dinçer, Antalya’da düzenlenen COP‑31 iklim zirvesinde şirketin sürdürülebilirlik odaklı yeni ürün planlarını açıkladı. Gümüşhane’de Voleybol Federasyonu ile yaklaşık 6 MW kapasiteli bir güneş enerjisi santrali kurma anlaşması imzaladıklarını ve bu projenin yıllık 2,3 bin ton CO₂ azaltacağını belirtti. Bu tesisin federasyonun tüm statlarının elektrik giderini sıfırlayarak ek gelir sağlayacağını vurguladı. Dinçer, 2027 yılına kadar tüketicilerin karşısına sürdürülebilirlik temelli farklı ürünlerin çıkacağını söyledi. Ayrıca beyaz eşya pazarının Avrupa’da bir puan, Türkiye’de 2‑3 puan daraldığını, önümüzdeki dönemde iyileşme beklentisi olduğunu dile getirdi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "6b801af309a5",
-   "baslik": "Arçelik CEO'su Can Dinçer: \"Yolculuğumuzun kalbinde sürdürülebilirlik var\"",
-   "marka": "Arçelik",
-   "kategori": "iklim",
-   "oncelik": 2,
-   "tarih": "2026-11-10T07:56:17+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/video/haber/izle/yolculugumuzun-kalbinde-surdurulebilirlik-var/922638",
-     "tarih": "2026-11-10T07:56:17+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRklZR3NqRGtGLWRCTEZHTjhYRUxCSG5MTjd0bmpmS0hMdEV6SGhuc21YTmVRVXFtVjhKNnRObXFiaVh2ZktOZUZCYmJvcjQ0YU1mOUNqOFlyRHhMb2VFdXBvMTRIdjZDeVNmbjl1NjU3cUg5OVFMSjhET1pwYThEWXVNVWFpcVlseXVUUS1iZWMwcnVxUVpPeWo2cmt4akhXMjQwNVp0Q1N3ZEdJQk5Ld2R3MlFuUQ?oc=5",
-     "tarih": "2026-11-10T09:16:19+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbW9zMDZWSzFRLTlLZHNYcHBINVpZYWZ2djgtaWdPQnlZdHctUFpIVndONzhEeUtPZmowMTFOcDBjRmZwblhyUktjb2g1Zk9NaWJDLVltdWZGT3NTTkhFN2tsS2tZcFYtb2hCOVFVQWcwd2p3ckNubWd1aWliNXN4NGR6dm5LbkZoeFdMWmM1eVFSMUl1R1U2NEVMT0E4dXlGMzBHZ0YwVzU?oc=5",
-     "tarih": "2026-11-11T00:06:06+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Fuar Dergisi",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLUVOcWpCcU1Ea1ExZjB2QzBrTDNyUGZSWlpaNjZjQ0xISGpIS0duYlhYekN0di14NEVwTkcxUnN5eXRlU1RLWVNOaGN6cFZHYlNRZTV6RVluR1NtUHBMODlSX1Y1eHdvdkxYVG9JZXVyc1F2VUdVUm1EOGIzQlpEMFo3YVVwY19sVGh5ZTNFTDV5MDJkNDNaaXFsWm83M2FfR2ZackNKMWw5Q2V3SkloQklnT3J3QQ?oc=5",
-     "tarih": "2026-11-11T08:46:22+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Ekonomist",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdlVtWnVmYzRGeHBWNHA5UUlTZzk4RHo0LXF1OS1jQ3BBSFhybTR6X0stejFNeGQ1TVduOGRQY1ZXdXI1aXgtMlFCOWNtNUkwdF8tY0J3R3AxSEZlVVVkUEVGb2t4U3JHSllBQWVpajcxc1dDb29qeHNGT2NGRjA5ZWJWLTF0aGdSX244NE9kbE5TdzZLUXI5OEEzVENxb0Z6UFpXQVVEdk9XOER0NGJTaTRZcDNaMlBranJHU25pV2U?oc=5",
-     "tarih": "2026-11-11T08:53:16+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "İnternet Haber",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHVrbm1CaG9CWTdQNms3N0docUtPR2lURlJGd0dReWZpcTNTR3FWeU9KOW0zTkxYc0RST05yWHVBSTNYUTI5RXFvOWpGS3podHp3eTRxQTRTYWpnNHRzN2VMa3RiSnF2aHhsaFVYWjlNcDVPZU9TR0tzTjlKNTI5amtCVUtDTlVSZWxkNEcxbC1aVDdrV3d4YUFYVWtTRVpUMEZkdkI5ZGJ5TEhCeUpEenRTS2NMWF9RbjNybA?oc=5",
-     "tarih": "2026-11-11T09:16:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yorumla",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRE1NOVdCLW40d3pld3NmelFnX3VjMFE5RTBkNTY4c3dkOWxYd0xZOVVWcDB2VHUtclhrMUcwNkc0Y1FPaXVWSGYwVjZ2aWZ5RndvZUxsX0wtYnoxVW9JdExBRHFDYlo5eVZfNDNsUnJ2ZXdPQjE0WTRLMGdHdGZSWm9ZR0s5MzlrVG9xekxva3dSb1F0ZFg1RGFtaE4zWUVSWXdvVkkyTXJ3VEN5?oc=5",
-     "tarih": "2026-11-11T09:37:34+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://mo.ciner.com.tr/video/2026/11/10/ver1794297842/A918F8C2F613FF7267411C47DCD685E6_750x422.jpg",
-   "yorum": "Arçelik CEO’su Can Dinçer, sürdürülebilirliğin şirketin yolculuğunun kalbinde olduğunu vurguladı. Şirket, COP31 kapsamında Türkiye Voleybol Federasyonu ile sürdürülebilir enerji iş birliği yaptı. Gümüşhane’de yaklaşık 50 dönüm arazi üzerine 4 MW kapasiteli bir güneş enerjisi santrali kurulacak. Bu santral, federasyonun elektrik ihtiyacını karşılamayı hedefliyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "eaaa28ba9faf",
-   "baslik": "Albaraka Türk'ten 5,8 milyar TL net kâr",
-   "marka": "Albaraka Türk",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-10T04:13:03+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/albaraka-turk-ten-5-8-milyar-tl-net-kr-3926232",
-     "tarih": "2026-11-10T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Haber Gündemim",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdzFVQ2xyMU1FRTE0ZE5qNkpSWnNrNEpCMVplZmN3NVNoZklsc3Y1MmUwX0FQd295U18tNThON0N6UlJBdkQ5aUJMZlRCZVNta1ZHNnYzWndTWElmSkMzNnE3RUNBWEJ1RzNBZmhxVzhDb3BuSWVZQzRoSjB5dGdQVHA1azFSVk9seEdEOUdoal9DQXR1bnJ6R3AxVVN2eFdtRjZ4bzkyaENwblhNY1RGbklR?oc=5",
-     "tarih": "2026-11-10T04:13:03+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Fuar Dergisi",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVHBENHRyTHpSZHVpVHlqa1pFWGRxSkpBOV8yVlJBRFZpTVFndHhfVTFaRW82ejlQaU5XYkhMRm43bXQxaVpFSUI0a2Y1RENMRHJuUnltWDVFWi1yZElHbE5rUjFrVnJXZTVpaFotZVpyVkFsZ29CM2c0dDE0RGxnTXM3cl9zSW1hSnpObW9qOUpWbEt6NUhxcW1YaWZVN0FnMjViazFVNmFEXzl0UXR0YUhtd3RDLVc5MkhrRm16TVhJV1ZVRFAyLTFvYUNzSU9QeDdRaURGMkREYkhRZkNsNQ?oc=5",
-     "tarih": "2026-11-10T11:05:58+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "FintekWins",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1VyS0o0ZXBvNzNrRWpCWk5PbXo4YmF0UFpPaTQ0eG1uZmttazVZZ0h4NjY1TVlSUkw3QTBsMGFLM1VuRktWRURWTG55ZmZIQVRIQ1V0MEdiUi1sVHZucGM0WG94b0Ytd0RIZGFPYmtNdDg1Q3NwYUV1dUhvQnltRDgxM2xRcWd6YmhV?oc=5",
-     "tarih": "2026-11-10T17:17:09+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Banka Dünyası",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RRWxPNmRsLXB3d1hpbGJpbjZpaGpjMEk2QTZUbi1RYVpLT0NNMkpqRF9zQnlvb1gyZTJBY0VZMTkzNmZCWjZNaW1IV0x5OWFGckFDNkJMVERTb3BDZjNTX3F5OA?oc=5",
-     "tarih": "2026-11-10T19:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yorumla",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcE0xbEtkZE1WMkFUckoxMzRxQ1B5dnY4NTJUM1pzXzVVNXltSFNvamNpTVc3T05iOUNNWG9PeHhyUzVMXzBBZjdJUWlpR0c3dzd1SXdNWnlDVkVPbXN3bXZPS2pDY0JGTDNYN2xJTUk5ZkRHSWNxdm9GR0dzYW5xYjQ4ck9sVVNwSW0tUlplaGNIa1hpSHg1WG9OMUVBQ0RZRnNUUDVyVmJkTWV4eGtJ?oc=5",
-     "tarih": "2026-11-11T02:23:01+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Investing.com Türkiye",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbjZZcHIydnBfSG9XRHdvTXVTNFpUVEs2bHhreXlpTU1fUW9uLUNvdWh2OEg1MWdvUUFtRWp2Q0NnV3hjMzZTZFpYY1RvYXFUR1JnSEJrWFJlMEJyUTNMX09oV2luMmMwUGxlTUFLeHlwZ24zOWVKeUxGM1hEdEZBanotdmRfVW83V1NzUzM2NV84TG5KaktiRWNEVGJkOWItc2o4QXJma01EMWZsa2E1Y3VEam96VEQ2RFE?oc=5",
-     "tarih": "2026-11-11T15:05:52+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/11/10/ver1794300686/3926232/jpg/1200x628",
-   "yorum": "Albaraka Türk, 2026 yılının ilk dokuz ayında konsolide net kârını 5,8 milyar TL olarak açıkladı. Banka, aynı dönemde ekonomiye 398,6 milyar TL nakdi ve gayri nakdi finansman desteği sağladığını bildirdi. Aktif büyüklüğü 589 milyar TL’ye ulaşmış ve takipteki alacaklar oranı %2,2 olarak sektör ortalamalarının altında seyrediyor. Sermaye yeterlilik oranı %17,6, katılım fonları ise %41 artışla 392 milyar TL’ye yükselmiş. Genel Müdür Malek K. Temsah, büyüme stratejisinin katılım fonları ve teknolojik yatırımlarla desteklendiğini vurguladı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
