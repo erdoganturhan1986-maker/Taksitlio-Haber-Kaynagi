@@ -1,5 +1,5 @@
 {
- "son_kontrol": "2026-12-03T12:47:03.103339+00:00",
+ "son_kontrol": "2026-12-03T17:25:51.142926+00:00",
  "kaynaklar": {
   "bddk": {
    "ad": "BDDK krediler",
@@ -18,7 +18,7 @@
   "faiz": {
    "ad": "TCMB kredi faizleri",
    "siklik": "haftalık",
-   "son_veri": "2026-11-20",
+   "son_veri": "2026-11-27",
    "durum": "guncel",
    "adim": "success"
   },
