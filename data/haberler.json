@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T15:18:18.242841+00:00",
+ "guncelleme": "2026-12-04T22:42:25.497173+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
   {
@@ -538,6 +538,18 @@
      "ad": "gdh dijital",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVV6aVBZNFJfSGI2X29UVUIwMlZFN19CQXhuMWlGbWNscGtpbkVfUENDMzJxaV9DWkVTNXBuUjZ4VTZvQndmRmhNWXluT1RyN3pvOVVDa3YzcG5kOGlLeFV3ODdVZHZ6ZnRNWnBBYTk4a0xaaURoMWpKT2FNc01xX2I2V0ZwLURVcVU0empWWEJ2Qk9iLXZITVNnaGZaTWVRdjdUOVNjdEdfS2htRzcxMWJDaVlpRm8?oc=5",
      "tarih": "2026-12-02T13:48:05+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Diken",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XT3JjdURSTTJwSVFtamJIaTJPMHRPTm1yLXpxV05vQ0FpTmtOM2lQNFRkaUxGWGRBdTBtWmVuaEliajY1RFg5ZVg5OEZVUGNUNFhsVV81UFhHdXVsQ2x4R01aS2N4TG9EMWhseGZXY0c3cEFlNXc?oc=5",
+     "tarih": "2026-12-02T13:26:22+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeniçağ Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMmg3X0p1ZEdobmZzZVVNNHJpdUlPOFZDd3BxeEM4RVRmcFF1M1NPcmlQOE4ySE44ZGI5NTVtMkpack9CelJFbC1DcDBscmhCZnBlYzJyQVdadC11X1BPUkFoQUdUSjJ6WFBaV20tVFpHM0U4Mi12UzROVkxCUUVaLTRaOVZhSkp5OXdzRU1jM0FmNExPbmR0SmhRNWlvVi1WVEJTN1pMUWwySUF3VV9TbDlZbzR4MzlQTGdMZFpqeVExeUtaNFFmM0JZU0M?oc=5",
+     "tarih": "2026-12-02T14:43:08+00:00",
      "guvenilir": false
     }
    ],
@@ -1112,6 +1124,12 @@
      "ad": "BESNİ GÜNCEL",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNHJGS0RBckZaSzZiVlFhaTVHYkxPVEdfQXJMV1cwTDU2bUhhZFNGNW1nVS1sWFR0a2RLOGdjTFFYVjh2SnJaTW1PbzRJVWUxXy1Ud0VuYmIzSzFzNmNla0gxblppRGhaeXc2NmE0ZnZCRFptN0hQcW5kZENmWmd1QW45RWhPa1oxTGFv?oc=5",
      "tarih": "2026-11-30T13:09:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yorumla",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUFRSLUpvMHVzeGVZVGRnSWtRM1Q4V3hPRkJyVW5fSXB6ekVmTDlMenA5a2lMTFZlVFNZNnBUeHV0S3F4MWg1dFc2cFV6YzdlU0w4Y052bjBjeDNnaDRBbVhSWkhkdDc0S1Z5RUVjb3lSVHhrQmhhR2R3UEUtbzRNM3Y0cXNRUVJOZDl0NWwtTm1rblRPWnUtOWt0YU1tak9tQjlNaXBuWVhtYTU4ZHJ3MkJ4OGw3dw?oc=5",
+     "tarih": "2026-12-01T00:56:42+00:00",
      "guvenilir": false
     }
    ],
@@ -3155,6 +3173,58 @@
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
+   "id": "1f664c969329",
+   "baslik": "İş Bankası ve DenizBank'tan ödeme sistemlerinde işbirliği",
+   "marka": "İş Bankası",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-11-23T08:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/finans/is-bankasi-ve-denizbanktan-odeme-sistemlerinde-isbirligi/705754",
+     "tarih": "2026-11-23T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Haber Ege",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdGhWQ3JMcG9EaEk1OXc4dzlIX3hsOERqMjRUS19UcHZBeV9yc3BhazU1Mmx0MFd5UFhRdnVxTlpFOEJGTklSMHNJVjJTNzlpNjdRanFoUTY5amtYYlkybmJ6VHFsbmltOVM1VjNyRWIzTE9lMmlCMlc3OVNGZjQyclJkQkt5M0RnWEtVV3dCajNYOWRmdmJzUFg3NGd4R1NTaktyOVVieUxkeUU?oc=5",
+     "tarih": "2026-11-23T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Banka Dünyası",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85NlpYdnBYWUF5eTlnN3RtR3l2UkpjUzhlc0ozRmpaNkFnc1FUWDVvajlOT0RWZFpDZURxSVoyODNFS1o3ZFI3aEVBN1doZE0yNFR1MG5hT01Ld3VTUUt3cVdubWtSQldJWkJMMXZNSQ?oc=5",
+     "tarih": "2026-11-23T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Fuar Dergisi",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWldWSVRydHNpNXpRN1JYUk96NlIxX2NRSlJMcGlOZUxENnR3dUg3akRNVnJpVTl6VzR1UjZhUTBaWUYwNjdLWUxrYk5uWmphdFlkSThDU1h4VThaZVVkV1ZER1hsSk5VZGZRUGx5UUNNams2anduWFdFQ3ZEeE9FTTFBQlN0MW9HUG4yV1I0aXdRZXNCeXh4eHYtWVpUZy0tdUpPN2MzdDc2NW1aX281Szl1RHNGa1dhbXh5NTMtM1lYM1czanNaQ1gwTGVReENma2NxQVVrUHpJLWc?oc=5",
+     "tarih": "2026-11-23T10:07:10+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDN0YnlmeE1SUVYwMjVXY2R3TE05YUI0ZlctNTFwcXpodHhiaHRINmNfUWRaUzJiREF4VFJzcy1vdW1jLUNNemNTd3BsZ3NCVzVhaHFnaUxoSldESkwzN1pieGlVdldqX1YxQ3U0b3FLQm5Tc2E5Y0dWcFIyekRwazRPWVNINkpIMTJRdkpJSzgya2hoX2otbw?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Manşet Haber",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTm5GYXVvYWdtaVYza0hOdGRhenRQd1BDRGZvcko5OEZfWDZyOGFtZEdESXA0bGN2ZU1FcU5KSERMUXRlSnhYR2J5ZlZ6TEM2T1liX0tza3hxMkdoYVgwV1ZENzFzc2RlNzF3VFRFZHNMc0dpTjR1SC02aGlxelpBMGl3?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/23/thumbs_b_c_e34445ae2b3e730cba0e8160999eac61.jpg",
+   "yorum": "Türkiye İş Bankası ve DenizBank, Maximum kartının 25. yılı kapsamında ödeme sistemleri alanında işbirliği anlaşması imzaladılar. Anlaşma ile DenizBank kredi kartları 6 Aralık'tan itibaren Maximum'un 500 binin üzerindeki üye iş yeri ağında taksitli alışveriş yapabilecek. Kart sahipleri ayrıca MaxiPuan kazanıp bu puanları harcama ve Maximum'a özel kampanyalardan faydalanma imkânı elde edecek. İş Bankası Genel Müdürü Cahit Çınar, bu işbirliğinin teknolojik altyapı ve yaygın erişim sayesinde ödeme sistemlerinde daha geniş bir etki alanı yaratacağını belirtti. DenizBank Genel Müdürü Recep Baştuğ ise yeni işbirliğinin bankanın ödeme sistemleri stratejisinde yeni bir dönemi başlatacağını ifade etti.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
    "id": "27d6a753531d",
    "baslik": "Piyasanın enflasyon beklentisi artarken, hanehalkının geriledi",
    "marka": "Gündem",
@@ -4162,50 +4232,6 @@
    "neden": "",
    "gundem": false,
    "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "476a06bcae20",
-   "baslik": "Asgari ücrette hesaplar değişti: Beş senaryoda maaşlar ne kadar olacak?",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-14T16:26:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/foto-galeri/ekonomi/asgari-ucrette-hesaplar-degisti-bes-senaryoda-maaslar-ne-kadar-olacak-galeri-847627",
-     "tarih": "2026-11-14T16:26:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/11/14/yeni-proje-2026-11-14t193301-145d_cover.jpg",
-   "yorum": "Merkez Bankası'nın enflasyon tahminlerini güncellemesi, asgari ücrette zam hesaplarını yeniden gündeme taşıdı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "f539434a0e24",
-   "baslik": "Bloomberg/Baziki fon krizinin görünmeyen etkisini anlattı: Harcamalar da etkilenecek",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-14T15:54:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/bloombergbaziki-fon-krizinin-gorunmeyen-etkisini-anlatti-harcamalar-da-etkilenecek-haberi-931293",
-     "tarih": "2026-11-14T15:54:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/14/bloombergbaziki-fon-krizinin-gorunmeyen-etkisini-anlatti-harcamalar-da-etkilenecek-hfha_cover.jpg",
-   "yorum": "Bloomberg Türkiye ve İsveçli ekonomist Selva Baziki, fon krizinin şirketler ve hanehalkının harcamaları üzerindeki etkilerini değerlendirdi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
