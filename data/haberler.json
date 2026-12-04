@@ -1,7 +1,73 @@
 {
- "guncelleme": "2026-12-04T06:17:59.055385+00:00",
+ "guncelleme": "2026-12-04T15:18:18.242841+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "ba5d37aae82d",
+   "baslik": "AA Finans'ın PPK Beklenti Anketi sonuçlandı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-04T13:42:23+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/aa-finansin-ppk-beklenti-anketi-sonuclandi/4147998",
+     "tarih": "2026-12-04T13:42:23+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_0388de8bd5b914fa0c2010ee9214ef48.jpg",
+   "yorum": "AA Finans, 20 ekonomistin katıldığı bir anketle TCMB'nin 10 Aralık PPK toplantısı için beklentileri açıkladı. Anket sonuçlarına göre 19 ekonomist politika faizinin sabit kalacağını, bir kişi ise %100 baz puan indirilerek %35'e düşeceğini öngörüyor. Katılımcıların medyan beklentisi faiz oranının %36 olarak sabit kalması yönünde. TCMB, Ekim ayında faiz oranını %100 baz puan indirerek %36'ya çekmişti. Bu beklentiler, tüketici kredileri ve taksitli alışveriş maliyetleri üzerinde etkili olabilir.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "3e28c32238c6",
+   "baslik": "Ekonomistlerden yıl sonu faiz tahmini",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-04T13:37:50+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/ekonomistlerden-yil-sonu-faiz-tahmini-3932400",
+     "tarih": "2026-12-04T13:37:50+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://im.haberturk.com/l/2026/12/04/ver1796391470/3932400/jpg/1920x1080",
+   "yorum": "AA Finans, 10 Aralık'ta TCMB'nin Para Politikası Kurulu toplantısı öncesinde 20 ekonomistin katıldığı bir beklenti anketi düzenledi. Katılımcıların 19'u politika faizinin sabit kalacağını, bir kişi ise %100 baz puanlık bir indirimle %35'e düşeceğini öngördü. Medyan tahmin %36 olarak sabit kalma yönünde.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "6380fbc93cef",
+   "baslik": "Bireysel kredi kartı büyümesinde sert fren",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-04T07:53:43+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/bireysel-kredi-karti-buyumesinde-sert-fren-3796553",
+     "tarih": "2026-12-04T07:53:43+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/04/ver1796373186/3796553/jpg/1280x720",
+   "yorum": "BDDK ve MacroHub verilerine göre bireysel kredi kartı bakiyelerindeki büyüme, Eylül sonrasında belirgin bir yavaşlama gösterdi. Ekimde %45,7 olan yıllık büyüme hızı, Kasımda %36,7’ye geriledi. Daha önce 2025'in Haziran‑Temmuz döneminde %77,1 ve 2026 Mart’ta %59,2 gibi yüksek seviyelere ulaşmıştı. Son haftada hafif bir artış gözlense de büyüme hâlâ Ekim seviyesinin altında seyrediyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "217bfa921640",
    "baslik": "Morgan Stanley TCMB faiz indirim beklentisini öteledi",
@@ -467,6 +533,12 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcXdhWVBtb3NHTHNfNkVyMkZpRzRWeG1TUUNyRVdvck1CVHdGTVdRa21uUmo1RlZZYTZjRmxlU3NyU2I4TXBjZjdHUkZqUHdvdkNjcy04SXJDRG85WEQxLUZ2Vnpud3RTd20wNXR6Z3lQTk1FU0RyYnkwbmhSRU5FWERjQ1pxTVRReDZvOWxGT1gxcHlENGNMRDVHSWIzaDZWbHFOZHNSWjRHaUNxSmFFU2loNU9vSloxbUF1NDhrSUrSAcABQVVfeXFMUHF3YVlQbW9zR0xzXzZFcjJGaUc0VnhtU1FDckVXb3JNQlR3Rk1XUWttblJqNUZWWWE2Y0ZsZVNzclNiOE1wY2Y3R1JGalB3b3ZDY3MtOElyQ0RvOVhEMS1GdlZ6bnd0U3dtMDV0emd5UE5NRVNEcmJ5MG5oUkVORVhEY0NacU1UUXg2bzlsRk9YMXB5RDRjTEQ1R0liM2g2VmxxTmRzUlo0R2lDcUphRVNpaDVPb0paMW1BdTQ4a0lK?oc=5",
      "tarih": "2026-12-03T12:40:54+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "gdh dijital",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVV6aVBZNFJfSGI2X29UVUIwMlZFN19CQXhuMWlGbWNscGtpbkVfUENDMzJxaV9DWkVTNXBuUjZ4VTZvQndmRmhNWXluT1RyN3pvOVVDa3YzcG5kOGlLeFV3ODdVZHZ6ZnRNWnBBYTk4a0xaaURoMWpKT2FNc01xX2I2V0ZwLURVcVU0empWWEJ2Qk9iLXZITVNnaGZaTWVRdjdUOVNjdEdfS2htRzcxMWJDaVlpRm8?oc=5",
+     "tarih": "2026-12-02T13:48:05+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/03/04/rekabet-kurulu-merzigo-holding-ve-yek-teknolojiye-yonelik-sorusturmayi-sonlandirdi-mues.jpg",
@@ -853,6 +925,12 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUFVkWFFmcTJqMGRycjJXM3JRWHo5NHBTTlljcVBjRGF4V3N6Xy1Rc2VBS2ZmN3BvRDdudDVfckNjNTd3ZWVYMk1GX0szc0lrbE94M0hnS0JyMExwclREM3MwOFNnQWpCU3JiZWVvZmUxbmFqWDZwckVONU5jOGxHeVJNV0kzT2RyOHN4Rjd5Q0J4cklQMGJEa1dJN0tMbTh3bFpHLUFaWE56TkFjOFNGUEVCQmRyRjJQaEZN?oc=5",
      "tarih": "2026-12-01T09:16:05+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Mersin Haber",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHhYWXY4YjFLVTJub09tV1Y1ZU94eDJsVmthSTBMMTh0UEFhM0xDeWZwVDFIYVY3TElDcjZlZ2hWVHNhYWxnX2lBa3p5cUlsQXQ3VnJuN1c0T2xLYXhTc25uNjVETUNoUXNLVHN1cUpMNWdZcmRuUjlDeUsxQmlCSFdfbnFESHZsUVR5Z3hySkJkenh2LUVjOXRHMGlyQU56RkxaT1d3NGxUQQ?oc=5",
+     "tarih": "2026-12-01T08:08:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://im.haberturk.com/l/2026/12/01/ver1796140493/3931582/jpg/1200x628",
@@ -994,6 +1072,12 @@
      "ad": "Anadolu Ajansı",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWHdXbjRtWW1pMklyT1NPTzVlNTBNak9ZbEpDUlJ5bk9BMVljSnVvNnBsUWhxTVVmdXdjMGd1VXl0MnEtSmtaaU9jdnhhSi04dER3WUJJRjU5dUdvbC1YVHVmNlg5Y0lSMEU2R1NLZWNHTGNnSlcwTkpjRElCUTBvSnpjalRKRVFWMExFc09LTWh3ejViWnBv?oc=5",
      "tarih": "2026-11-30T15:24:09+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Mall Report",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTYyaTRnVU05a2JicHRjVEpqbmdDUGVscTJmWnNzeDlxU00yUTNhaEl6eHkyNEFiYm5lMU5FWmhNNU5sRXk1VHk4UEV1OXdwaWdyaVh5RGxNMldvVG1xcGxJSjF0VFlPaFFxWUxoc0JfeGJXc3J6OUYwXzl5OEZtWXVVYnUtMGRtOUFqaEM4c1BlU2tSNzZKaGg0c180Z1paY1lET1Vn?oc=5",
+     "tarih": "2026-12-01T14:08:20+00:00",
      "guvenilir": true
     }
    ],
@@ -1930,6 +2014,34 @@
    "neden": "",
    "gundem": true,
    "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "655762fdd7ce",
+   "baslik": "İş Bankası Maximum Mobil'i yeniledi",
+   "marka": "İş Bankası",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-11-26T14:02:57+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/finans/is-bankasi-maximum-mobili-yeniledi/705857",
+     "tarih": "2026-11-26T14:21:23+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "FintekWins",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1veUd3bnF2ajYxQ2RhS2RQbHEzQ2JtOUR4RU9TcDdmUXY5RFkzdVFuQU0wYktxcGw2N2NOVHpqUERud2t1ZmV1MWZZYjFJc1pNNzJ4eFgzb21oRzRHTmxGU1hOQjBvckpVM2hrMlM1cw?oc=5",
+     "tarih": "2026-11-26T14:02:57+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/26/thumbs_b_c_7d22ad21aedc34ac6dae88113a5fd80b.jpg",
+   "yorum": "Türkiye İş Bankası, kart ve kampanya yönetimi uygulaması Maximum Mobil’i yeniden tasarladığını duyurdu. Yeni sürüm, tek bir cüzdan üzerinden kart yönetimi, temassız ödeme, QR kodlu ödeme ve taksitlendirme gibi özellikleri içeriyor. Kullanıcılar uygulama üzerinden farklı temalı kartları seçebiliyor, kampanyalara katılarak MaxiPuan ve indirim kazanabiliyor. Aralık ayı boyunca uygulamayı güncelleyen müşterilere ek %10 MaxiPuan fırsatı sunulacak.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -3567,6 +3679,34 @@
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
+   "id": "c9a1de119716",
+   "baslik": "GG Arena by Teknosa'da final heyecanı başlıyor",
+   "marka": "Teknosa",
+   "kategori": "elektronik",
+   "oncelik": 1,
+   "tarih": "2026-11-20T08:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/ekonomi/gg-arena-by-teknosada-final-heyecani-basliyor-2985555",
+     "tarih": "2026-11-20T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "https://www.ensondakika.com.tr/",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjhGbVhpb0M2YnNnbk5zVFNPeElCZllOYVpiemNCQ19QRXpHcWNTaFBXbkhZanRRblFFbWVKWnRMV0M0OXU2eFNnS21wd0lDRi1nVzBsSnF5bFdkT3dOQlVHeXFzTGwwRllCRWQ1OUlmRl9iU0lpQkIxRzZMLWVxNWwtcXI4TzY4OVZiVU5aamNfRk1YUHc?oc=5",
+     "tarih": "2026-11-20T12:25:17+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://image.dha.com.tr/i/dha/75/0x0/6b003c45f847d0e09f4f3dcc.jpg",
+   "yorum": "Teknosa, düzenlediği GG Arena by Teknosa League of Legends turnuvasının ikinci sezonunda final maçını 28 Kasım’da ESA Espor Arena’da gerçekleştirecek. Finale katılan takımlar ücretsiz giriş yapabilecek ve şampiyonluk ödülü olarak 250.000 TL değerinde Teknosa hediye çeki verilecek. Etkinlik, genç tüketicilere ve oyun tutkunlarına markanın ürün ve kampanyalarını tanıtma fırsatı sunuyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
    "id": "c0a6d377fc5d",
    "baslik": "Arçelik'ten yapay zeka destekli yeni Imperium Mini LED televizyon serisi",
    "marka": "Arçelik",
@@ -4063,28 +4203,6 @@
    ],
    "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/14/bloombergbaziki-fon-krizinin-gorunmeyen-etkisini-anlatti-harcamalar-da-etkilenecek-hfha_cover.jpg",
    "yorum": "Bloomberg Türkiye ve İsveçli ekonomist Selva Baziki, fon krizinin şirketler ve hanehalkının harcamaları üzerindeki etkilerini değerlendirdi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "6a37dd502666",
-   "baslik": "Milyonlarca kart kullanıcısını ilgilendiriyor, para puanlar için geri sayım",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-14T11:01:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/milyonlarca-kart-kullanicisini-ilgilendiriyor-para-puanlar-icin-geri-sayim-haberi-931248",
-     "tarih": "2026-11-14T11:01:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/14/milyonlarca-kart-kullanicisini-ilgilendiriyor-para-puanlar-icin-geri-sayim-m6n6_cover.jpg",
-   "yorum": "Ekonomim, yıl sonuna kadar kredi kartı ve sadakat programı kullanıcılarını uyarıyor; 31 Aralık akşamına kadar harcanmayan para puanlar, mil ve ödül bakiyelerinin sıfırlanabileceği belirtiliyor ve kullanıcıların bakiyelerini kontrol etmeleri isteniyor.",
    "neden": "",
    "gundem": false,
    "onem": 3,
