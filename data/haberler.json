@@ -1,7 +1,119 @@
 {
- "guncelleme": "2026-12-03T05:31:44.806883+00:00",
+ "guncelleme": "2026-12-04T06:17:59.055385+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "217bfa921640",
+   "baslik": "Morgan Stanley TCMB faiz indirim beklentisini öteledi",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-04T05:36:19+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/morgan-stanley-tcmb-faiz-indirim-beklentisini-oteledi-3796522",
+     "tarih": "2026-12-04T05:36:19+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/morgan-stanleyden-tcmb-icin-yeni-faiz-tahmini-indirim-beklentisi-mart-ayina-kaydi-haberi-849853",
+     "tarih": "2026-12-04T05:46:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/yucel-tonguc-erbas-degerlendirdi-faiz-indirimi-rafa-mi-kalkti-haberi-935307",
+     "tarih": "2026-12-04T05:51:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/04/ver1796362603/3796522/jpg/1280x720",
+   "yorum": "Morgan Stanley, Kasım ayı enflasyon verilerinin ardından, Türkiye Cumhuriyet Merkez Bankası’nın (TCMB) Aralık ve Ocak aylarında faiz indirimine gitmeyeceğini, indirimlerin Mart ayından itibaren 150 baz puanlık adımlarla başlamasını öngörüyor. Banka ekonomisti Georgi Deyanov, bu sürecin ardından 2027 yılına kadar faizlerin kademeli olarak düşerek %27,50’ye, 2028 sonunda ise %24 seviyesine ulaşacağını belirtti. Bu görüş, JPMorgan ve Deutsche Bank’ın aynı beklentileriyle uyumlu.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "b9063626470f",
+   "baslik": "SPK, Alarko Carrier’da yüzde 42,03’lük payın devrine onay verdi",
+   "marka": "Alarko Carrier",
+   "kategori": "iklim",
+   "oncelik": 3,
+   "tarih": "2026-12-03T21:41:19+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Paratic Haber",
+     "url": "https://paratic.com/spk-alarko-carrierda-yuzde-42-03luk-payin-devrine-onay-verdi/",
+     "tarih": "2026-12-04T06:01:45+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Foreks.com",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVjg1aDFTUFd2ajRVaHpSNDlZNHFCVkM4TnJYZ1NZMjF5NEhqd3FtTTQ2ZE5rSU9ub214RFNHbk9fVnBxTEpBUWc4Tm5ERmJiZzNoNDBuRE05Z1Y2a0ZJQ2VHR0xaTDdXR185aW9Pb2pFQWt1ZXk0MTFyanl3UHFFNjhHdnRZTFBheVZ5SVFTUWFDMVNfc1FYZk1MS2FJY1VTR1RVRkZ0aXNrTlBuN1BkRjVYdnFSTDBxblJWQnNtM0hEUVNBYm1TSm44RkRONnl4X3Q1OXJUamVsZGxNaWd6a3RkM3lTcl9feGtWVHdZTVAydw?oc=5",
+     "tarih": "2026-12-03T21:41:19+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://img.paratic.com/dosya/2026/12/spk-alarko-carrierda-yuzde-42-03luk-payin-devrine-onay-verdi.jpg",
+   "yorum": "Sermaye Piyasası Kurulu (SPK), Carrier HVACR Investments B.V.’nin Alarko Carrier sermayesinin yüzde 42,03’üne karşılık gelen 4.539.130,25 TL nominal değerli paylarının borsa dışı satışı veya devri için Pay Satış Bilgi Formu’nu onayladı. Onay 04 Aralık 2026 tarihinde duyuruldu.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "5781930e6fcb",
+   "baslik": "Lüks mücevher devi Kering, Çin'de saf altın mücevher pazarına giriyor",
+   "marka": "Sektör: kuyum",
+   "kategori": "kuyum",
+   "oncelik": 3,
+   "tarih": "2026-12-03T10:59:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "CNBC-e",
+     "url": "https://www.cnbce.com/sirket-haberleri/luks-mucevher-devi-kering-cinde-saf-altin-mucevher-pazarina-giriyor-h43220",
+     "tarih": "2026-12-03T10:59:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/10/23/kering-stock-reuters-kiip.jpg",
+   "yorum": "Kering, mücevher markası Qeelin aracılığıyla Çin pazarına 24 ayar saf altın koleksiyonu sunmayı planlıyor. Şirket, orta vadede ülkede 30 mağaza açarak pazar payı elde etmeyi hedefliyor. Bu adım, grupun mücevher iş kolunun gelirini ikiye katlama stratejisinin bir parçası olarak değerlendiriliyor. Kering, Çin'deki 24 ayar altın mücevher pazarının %80'ini oluşturan yapıyı göz önünde bulundurarak büyüme planlarını şekillendiriyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "b85c2552f1d7",
+   "baslik": "Rehn'den bu ay için faiz artışı sinyali",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-03T08:03:10+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/rehn-den-bu-ay-icin-faiz-artisi-sinyali-3796393",
+     "tarih": "2026-12-03T08:03:10+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/hindistandan-beklenenden-sert-faiz-artirimi-enflasyon-kritik-siniri-asti-haberi-849858",
+     "tarih": "2026-12-04T06:12:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/03/ver1796285074/3796393/jpg/1280x720",
+   "yorum": "Finlandiya Merkez Bankası Başkanı Rehn, Kasım ayında enflasyonun yüzde 3,7 seviyesinde kalması ve Orta Doğu’daki savaşın devam etmesi nedeniyle Aralık ayında faiz artırımının gerekebileceğini belirtti. Rehn, 2027 yılı için net bir faiz yol haritası vermenin belirsizlik ortamında faydalı olmayacağını vurguladı. AMB’nin 16‑17 Aralık toplantısında üçüncü kez faiz artırımına gidileceği bekleniyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "8abaf2f50efb",
    "baslik": "Rekabet'ten BSH'ye soruşturma",
@@ -142,6 +254,226 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "087846003322",
+   "baslik": "Bosch ve Siemens'in üreticisi hakkında soruşturma: Beyaz eşya fiyatları incelenecek",
+   "marka": "BSH",
+   "kategori": "beyaz",
+   "oncelik": 2,
+   "tarih": "2026-12-02T12:28:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "CNBC-e",
+     "url": "https://www.cnbce.com/sirket-haberleri/bosch-ve-siemensin-ureticisi-hakkinda-sorusturma-beyaz-esya-fiyatlari-incelenecek-h43133",
+     "tarih": "2026-12-02T12:34:11+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Sözcü Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjZMdlE4LUxaMjJScVlWS21lcU56R0o1bHhDWWtZMVpvQmtPbUZXUTZKZTJzdjJuOWFud2hmczhpOWloVDBnd0Zyb3NVRGFuZkhSb1VDRTJuWUZZcmUtS1hTbzJWYXBsU3F1Mkxsa21KbVNuazJ3OGtUV1QxOUg3ZnhEVmZiSE1LUDBYNm41V2t2MnRaS0E?oc=5",
+     "tarih": "2026-12-02T12:40:23+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Paratic Haber",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeVctMDVsYUZsVXE0MjBISEZDYy1mel9rbDRYMDhXbWNoVkN2UDBraFpPM3ZlaVZ0WTVaUmJXdWc3SGRzZFZNSHlGd2ZwbFJ4bTcwWjNFcmhReWZLcWIybEZkZ1pITmR4T3BkdkJsUlp3SENOOE94UHBlTGxTZ0FxNw?oc=5",
+     "tarih": "2026-12-02T14:44:26+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "tv100 Haber",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTkJ0SDZoblNPcnNwU3ppRThlaUFLa21sUm84Tlc4Qm9IbnBPd0d2enVtQzVfWk9tcG1QbGpNTkVkdlN2SnZxakpvcVFMWnExMDhrTzExb3FoQURVNi1RTFZIOG8xaW1jU25VUVFYbC00b25NYXdkbVVnNWNEeWxLVkV4SVlKcHp5N2UyWjU5Y3NLMHE3TVVQbHFPMmZwLTdnWGYxaTVXM0UzV3dxM0o3RWdLVWZvZ2FkNTBHVDJnd2gtNTlFTk1GNEJSbVIwcU9j?oc=5",
+     "tarih": "2026-12-02T12:28:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Medyatava",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWVBReWhfVHlIMTYtTTBzUzhKLUV1SDZDdkZzVXZwTi1manFxSnAtdzA0eW9uQW9PSHpaYm11QVZURlFaN3d5a3BoT3Rvbm5od05FeGtfM0JrN0xPOWVGUTdlWGthdzBRSnNFbVNCMmRfNjA0VkR6djRGVE9TdDFjUVNhSXpheVZnX3NBWU1zQWJZaV9YM3dPcHVnQUh6a1BuaWJtVHoyMkFSY2ZtQk5Zbjh4QmI1N2VMNG5zbjVYSjZnUS1WN1VHcDdhVE1YZkpIdFhrSlpoNzZrc2V6YVk0T01vS1g2cnRCQmxFdEk1bkt3aWV6?oc=5",
+     "tarih": "2026-12-02T12:30:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rTGk0OVNPUDZxSXVTSnZERjF4VXNPTnNQenFSZHA1aWpFMkpDZml4VjFlUlkyajc2aTBVa0o1Wm96ZDJFZVR6UHExQUprWXQ3dTJoclZuUjFGNTA2Uy1uTlhyV0dlRnZNbTBlVkIxWEZuZmlMdDdmcw?oc=5",
+     "tarih": "2026-12-02T12:44:14+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Cd19udmdtaG9heW53SW5Leno2NkFUTlNhZmtzb1dCYkRHTmp5LXVXWjZIUUhxdFZKMnUzcFZjY2cyTVZOT0ZnY3pDczJkQTJpVUN4cUJTd3JBSDVTMHBVLTVFdWgwQVpyeDRXQjF2bVc0QQ?oc=5",
+     "tarih": "2026-12-02T12:58:52+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberler",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVy0xbmpjTFNDcXpvYm9LRUxGSEI5dUp3V1cxZDk1TFFGdGMzN0tVZkJQRFB3aURYbzdSVW5meHJGdGtXUV9XQllFVnVOblN0bDU5NTlGbFVYdGF0VkVETEs4WjkwNWRRVm9fQmVCbGdBZnp2Qm1fdE1FZFBYcE9JSWtvbTNPY0J0TmtOMDRBVmFvcWVZN00zWDF6SVE?oc=5",
+     "tarih": "2026-12-02T13:03:37+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "İş'te Mersin",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUJWT2JXY2NIZDJxTFltQW5nd1ZOT2RfSmFSRldDYjVyU1F3SUpteTlUMG56WWtQNVg1STE0QnlkM2FMVHh6VlpNeTZWd19pdjM2czhMNUJ6RExEakNwSkphemhtV3RkTzNCR2ltNlhpT2RueThKUF82SVdRc1VWVldKaTRRYzczM1EwT1Q5OEVId0NHUHF5SmdrU0PSAaIBQVVfeXFMTTRBMnlxNWdqWFZkYnhuNkdLckJ5U2FHQVNXSVd0R3FiS2VlU29iYmRMY21uelhMeTc5SWo2QWk4azY5TGtyLWQzOE9EbVNoZVU5VHpBeEsxcC1RMy1WVjgzY0hRaHE2czRZWjNSREtFN0pTRTl1VVd5SGtac2JteDhpejFfT1J5bkJ5TFpOYUpDVHFYMlZ6TGtGaVFsdUE1OVhR?oc=5",
+     "tarih": "2026-12-02T13:09:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Tek Referans",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGw4T3k5RnJ2M0FvbmlrVm9odURrMWJHWVVObFh1RkRWeGIzNmt3WldHTWRfNTkycHhRanBNVndicTNhMTh0UzJIYnhtVldjclBYdUVpUjIyMUdzdFJuaVpyaEx6TFBwdjRTMjNNVk1LcEs4Q1pQY2txa3ZkeHc2N3ZMZm9vV1E0cU1DcHZOYlNndVB1MlVPR0RiSVJrWUdqMkRoX25qeDY2eFZUTzdIbldR?oc=5",
+     "tarih": "2026-12-02T13:11:27+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMndSRFdySFpJdm9tYjZ3dUhJOXBWckhMb3g1dktTMllNQ09fdHFwYXBwMmR4YWZPVHRSMFh4S2YwVHpIeUJ0MDFpQ3NtbmtUX2RuUjdZaXM4b0tPeHBEVGw1RHV1c3NCVGowczY4YkgtZ1ViQkpHb20xbENxVmpjTjBJTTRIZV9iM0hLLUw3OVF0NFJBSTBDTF9jUnVtZw?oc=5",
+     "tarih": "2026-12-02T13:15:36+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Sanayi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRWhCdVZBRmhKUDNFRDVMLXg2RWoyMFZjY2F1bjBfRVZQNXcxZ25TTy1fcFBTMm8zd3k4UmRrckY2M3dNVUtlbmZfZGJFM0dISlNwYTJLSHdpdDdHYlZ3UEtjVG5XM1lhT0JzRDhwLWZQbmpsbU9TbzljZVJNeUVlamluQ0JVeGkwSVFybHg1TzBxYmRrcWRQS0kwWFh4N0Q3cFAxTXVpamJvc0RN?oc=5",
+     "tarih": "2026-12-02T13:19:22+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Çukurova Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjFqMG1uTUE2ZDZIcjZpenBNams3bkItT2Fjc0ZZZ1VKQ3d4Y09jRDdmOFFuOFY5ZnNlTUNPY3c5dTBFTFBOQk85MUJWeXJ3clBvaGhBR2hzd3FoTzJjdjdUWDRhbXpnbGhZa0xOMk9Dd0lFeC1YMlFqa0pFQU1NckRQY2V2LVRBc0tMVjAyWE9UZw?oc=5",
+     "tarih": "2026-12-02T13:23:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yıldırım Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWXJYVGFyVUxkTG0wLUdSR1hHTVRxOHc5SUhFTTN5emxqV0NXeXRIVmhHTkZzTlVDWXRJYWlyVExWWVF5UEdLY3NWZEF1ck8xSlhmRV9obVpGLVNCVjBNYWFBZjROUHJfQXZzRENzT1R6WkgzandQSm5NYWFJVWtBSEZiZi1jcjcyOHlaNkVwN3I?oc=5",
+     "tarih": "2026-12-02T13:32:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bursada Bugün",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSjlnZmZVMHhLeDJRV2ZBb2I3OVk2YUxXZWFpZGtYc3k0Z0wzRkxLQ0N3RmpjYXFHSmo3UXl1WnNWeDRsaS1qV01zSFRST2tFdlZsTXJSWGxweVhybTZQVUNNanlfVjJLNmc2aFpfV3Q5eU9MNHo4Z0ZqYXJOV2tkbVE5MUNmUnpNSS1JeWhHNzN0STQ5QkNtYTQtblNPMzJxTFdISU9TQXlEZmZxV1BEZDlpdGI0azlOQU9CSDJwcnFPZ2vSAcYBQVVfeXFMUFVoeS1MQ3B2eXRaaDU1UnFGUmcyWDRsOTJlaHppQ2UxMkg3Z011VE1TM1JCSDZYcS1ETGMwN3ROa0dWX1R3N1ducDFnYTN6OXc1U215UFhQZDVjVm5PSFFHSVVBYUNHX1p2Zzc2cFFZVFkwUDZBYjNtaDA3TTdrcFRnR0NRN0ZmNm9sbnQ1NUVSelNOX2JBeUIta2tNLWxmTHkycWZObC1vUTJ1UUk4ZEtxelk1MVNZTlZ5NGdVVFRiQnNnXzJR?oc=5",
+     "tarih": "2026-12-02T13:47:21+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "EKOTÜRK",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ3JJei1DWkdJN3FGOFRlSzZSWUEtTTR4LUNpV1R6VEYxNEJoWE0tM2ZRX0hWQjlYUmtac29LSTlvVUxrLXBudVZkcWZXOFM1Y0JxcEhicEk3RmZOdG02S2FEMVhuX0dQT3QyTmQ3YXF4R3VQNE5VZUYxeVJjSl9jRzZvdw?oc=5",
+     "tarih": "2026-12-02T13:55:39+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Nirvana Haber",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvYXFicEJ2Zi1EeW4ybW5xRVJ3dEVmQzRpM2lFZE4zeW8zM2hVQWljSW1HUmZ1dkVESjRFSldnWGtYdy1yMXF1Um9iNDVWTTdtWnNaVjEwLU9XVVRjeHc0M3lFYjg0TmVkT2RscWZIb1UxT0J6UWhDTHV1TW9sUQ?oc=5",
+     "tarih": "2026-12-02T14:04:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Kamudanhaber",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjZjbHhxdTNWQU95ZnFucEtld1hBX09WejMwWDQyWk8tTTVCV2s4cWQyYW9zd2h3V3VRTndZT1JiRUxGVUt3YVlzMXhMRS1HSEptN1EzaDdQR19EWGdLR0xlYkNKRzJTbWR1TUZ5RWFOdHctbGM0RWhGSWdWZ3I4MlhwT01BdC1Ecmp5TndUSTRrbWdTWUZSWi1Dbw?oc=5",
+     "tarih": "2026-12-02T14:05:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Taka Gazete",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMngzMlNBU09CdGd4SWpoWTBLMGtnY05OZDdlbmtQUEc5VFRxdHBfNWhTdmx2bVNScENYTk9paWVkbE1KUjVPYUU2a1RHaEtEa21wMm1DeS1zWWtXLUlPelBkQklfLTViam1QWjl6V1NvaDZMd0xMYmU1S21DSUZzSi1CbmxRVWJtNll2d3hoZ1VfRHY1aW1uNQ?oc=5",
+     "tarih": "2026-12-02T14:12:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Bakış Gazetesi İzmir",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUlDeTVGdFQ1NE5nOXZ5emJSa0VTZUwzMjZXMnhkT2lWbk1nUXJKTmlzd196Rm1PVGNhckFwR29WUUl0S1VYdHY1bE9tN0JEVFJkdV8ta2llNFNuamlhVkd4VXFHR29BQ3gwSlcyWVNTY3lySlU1T1kzXzlPMTNOWjBwa0xIVW9rX05v?oc=5",
+     "tarih": "2026-12-02T14:24:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Gerçek Haberci",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNnJmR3ZGUEpwb1Rtbi1TeVB6WS0xNldWWDFDaDVUdGNhSm1jVGJSMHdacl9lWl9XUmZ4VlV3YV9uMkRwYXZIRGhVVzVxS3FQV1lZY2lVN1lWZ2otbk1neC1sbklMOWtzaHRIMFJZRkdmdTNJWFZSeG9WeURmNndXa3RhUVVlNjhGVXNxLW1QMUYwWW4wVkhEZzVGTm5xNHFPbW8wVDEtbkdVc0HSAasBQVVfeXFMTTZyZkd2RlBKcG9UbW4tU3lQelktMTZXVlgxQ2g1VHRjYUptY1RiUjB3WnJfZVpfV1JmeFZVd2FfbjJEcGF2SERoVVc1cUtxUFdZWWNpVTdZVmdqLW5NZ3gtbG5JTDlrc2h0SDBSWUZHZnUzSVhWUnhvVnlEZjZ3V2t0YVFVZTY4RlVzcS1tUDFGMFluMFZIRGc1Rk5ucTRxT21vMFQxLW5HVXNB?oc=5",
+     "tarih": "2026-12-02T15:18:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "İnternet Haber",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUJxSGpaTElIRlFtbnVjNFRfbkxORVVMQWZNUjFFWF9INzY0ZkFjdmRFeTJFQS0xd09JenpsX2xNZXdCdW5aeWJyY25kOHN5YnhUWlhQZE91SGpUdVdJbXAyc2pnM1ZyN3dpY0NKTmtOSUxoMW9hR19nVlcxeEw3ZzhCeEs0ekdNbEtHR1h3VnpwQlA2aUxVd3dNdmJiMWt2WEFLMkxjeFJMZkVVRFlibUJyQ1lNTmZl?oc=5",
+     "tarih": "2026-12-02T15:25:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Birlik",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV29XUlo5bVplZHRfeWoxTHNEOFJGVUhIZFVHWEVRcjIxUnRoTnJjMVlZcEZ2MUhUakJtSERnMmswUWNrZWp2TVd2WTZTcE9FYkxNVEJyQW92WHpTVC1fQ25DdkhLYWhHdXE0V3FKdlJaV2J5Y2hMNEVzVjVzMzV6czJubFpJRFBIcUFWSktoSERqYjc0RDdwMDVSVHV3MG40Zm4yNmdoQlhaQ00?oc=5",
+     "tarih": "2026-12-02T15:49:28+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Milli Gazete",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnNKei0ybnAzUUdOVzhDVDdqUksxSWw3RF9reHhXX3hWWHM0RmhvNFgyS1I1TS15N1UwbkdhUURnWV9KNVpKbkZsZDBWaXlnMlQwem83MTJQYUdxR3lfS1ZCNzBTTlRXQzM4RnJXZXVTTENOQVk1Nmt3TVdhN2NEbVhiekkzc0hFeEg1aUV5TVdYenBPWTY4RGh4WFVES0hPdGt0SGl5bzE5dWNWTDRwZTJJRzlaWTA?oc=5",
+     "tarih": "2026-12-02T15:50:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "DonanımHaber",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2FBSk1kSm1lNDY4VG5CWV9DSERfV2xkT3Ywa1lxVFdyWDdwekhkSTFKQlZLdmxVWHFIc1VpVlNXQmtDWGdrNk1qTVF6MngydF9xWFN2bmZPN2dNcWY4Vms1ckE4VUFsYVNGM3lWU1k4X3pnenFuR2xfS1gxcWNCM3VwMzZLQVJTWi1Cd0xWRXp3QQ?oc=5",
+     "tarih": "2026-12-02T16:15:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "12punto",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOTEzdi1iQ0I0QUNRc1lBZVdneEJGLVFGa01JWm1wWEdEY01XdVR0YXRYRXROR21BNHNyZ1BrUWx2MDE5bWg2VGFTRDJ3LXNZc3RlNEJBTnFkOVJqV01OWGNoSzZhTFlTSjQzR3hSTUhnamJhT09xaTBmSTFKaC1wU3dFU05ZSzZSNncyd3ZuUk5KeTNzdlFjdnRManhwNnFYTnJfTEF2YmUyVnBNMXg4X0xFSFlaMm8wMzVaa2ZQU05TRkU?oc=5",
+     "tarih": "2026-12-02T16:23:05+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "ShiftDelete.Net",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OY0VNQUtfLS1oS1h2TVJaTjVOWFZTR05PcDRXa3JOVERmTmJtd2VNOTlmY1d0Um4tWGZIc0Z6RFhzdGJoRXBENl9TbE9kY1hPRlplOHhpVDc0b2tYZFFIeXNTOVFYeDU4TTdzNzR5TFE2VTRmdWlfaA?oc=5",
+     "tarih": "2026-12-02T16:44:54+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "BankaVitrini",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXdld0ZWZFZkbHJmU0d6Zmg5ejhTM2lSczFEeUI2VWdySTdXMTc4R0FVVERzbHJ4TjBIWkVHN0RuX0pXdkV6cXFRQ0x0QXNvY29tTDFtNG9YU0ltbFhiYlJjWDJOV2JucTkxYWpQMEhhS2t3aV83VWhzRVRwRmhrcnNn?oc=5",
+     "tarih": "2026-12-02T20:33:34+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Halk Seçiyor",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdnpXU282dDkwTF9wNzdfbndsaURQa0Z6NUZUZ2VfRmhRZGFVZVFHX0VhZlRqX2NVaUhKZmlQckZpaEg4aWJ5Z0JYeXZDaG1NVUR6VEJRT01NcFdiY1owN015ZjlzNWVYUGwtVUVZQ2pCekdYazFEM3ZiNUE5LUQzZXVnVllaVWlqNDZCbDFCbnFidmU1Ql83UFNlTUtEcVpaU3pSUlhTMTlwUHJPbU1qLU9UWG5KMnNLYm50NkdHaGg5NktZM2k4UFJnNnB3N211cmc?oc=5",
+     "tarih": "2026-12-03T01:55:59+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Teknoblog",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pT01tRFA4bjhsX1A0blBhRmpheDkwcWVsdmwyT1VFeVlxb3d0Y1FpVjVwMlJwdXlNSFA3OWhnek93cGVYZnRHaTN3TXJpM3Q5SjB6dzVfejJlQl9zSnNYSmNzaWFlUF9pVzY0N1lqdTA?oc=5",
+     "tarih": "2026-12-03T05:02:23+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "istanbulhaber.com.tr",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVFLVnlwQkhLNC1BUmNXb29hY1B3QXUxNDJYLW9qSXFOdlNPN19IREdxQXhfekxCNHZFX0xHa05rZG81TXNuZUVCRmFqbThLdzRtTFpMa1JBaUJCVTdjbVhWUmFJV0FwdDFCYVBzT1BJQ3dLMmVlZWZYNTFpbWxUa0RJNzR5OVRaVDNIUzRmUXl6WEpiWnJtd3hMUk8?oc=5",
+     "tarih": "2026-12-03T05:37:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bisektör",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WTFpydDBkblZOdmFWOFU2eU1tTmlGT2h0SHZOYVhSb0xCRVk2RnFXd1Z5anhuQlpvVXlCMkZjWlRQRnlCdlRzM2M3ZTYwNFh2ZGhjSDloRklXai0yeWlmc1RvMmdIUGp1?oc=5",
+     "tarih": "2026-12-03T07:56:59+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Adapazarı Akşam Haberleri Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUWRiMmFTQXBybURqX0NsVHh4Njh5Z3FOSHpLeUtYZDB3U0o1SkI3ZVRubWdaTVQySGRQSmxIVEZxTmdkWEtEVzN4TktNSWIwQnZZSFpGeTZTN3BuNHBoUENmRkVSSmVCa3JKNjJ0dHRmQjZvNzltLVdLalZrdmZ6NFBwOGV2djNNcGQzdVNZV0lLVGFySDBMaXJXWlc3U1JDWnA2N0YyMHREdmdVMWdqekRKd2ltN1J2eWZrdkVB0gHDAUFVX3lxTE5xdlNjdEVFZHNQRHNKMnpwUTVveVpzZDUwcFFjWGt2ZV9yY2VmaXY3Qm5QVFJfN0J1TzR1YmNPQURqRXVvbTJYY1ItYnI5bXFvODBPTlF6dm8wUXUwWS0yb3c3X1JIMmFZeGE3Sm4yZThycGhsTHZreWhXenlNTU5icnVtNTc0elI1bUtBVVJnWFd5clVHbEg4bnpzQWQzMHJab3B2WUZCa2cyVWtoSUd2OEZNYk45bjAzMVBMRFI4cFNSTQ?oc=5",
+     "tarih": "2026-12-03T12:40:48+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Adayorum",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcXdhWVBtb3NHTHNfNkVyMkZpRzRWeG1TUUNyRVdvck1CVHdGTVdRa21uUmo1RlZZYTZjRmxlU3NyU2I4TXBjZjdHUkZqUHdvdkNjcy04SXJDRG85WEQxLUZ2Vnpud3RTd20wNXR6Z3lQTk1FU0RyYnkwbmhSRU5FWERjQ1pxTVRReDZvOWxGT1gxcHlENGNMRDVHSWIzaDZWbHFOZHNSWjRHaUNxSmFFU2loNU9vSloxbUF1NDhrSUrSAcABQVVfeXFMUHF3YVlQbW9zR0xzXzZFcjJGaUc0VnhtU1FDckVXb3JNQlR3Rk1XUWttblJqNUZWWWE2Y0ZsZVNzclNiOE1wY2Y3R1JGalB3b3ZDY3MtOElyQ0RvOVhEMS1GdlZ6bnd0U3dtMDV0emd5UE5NRVNEcmJ5MG5oUkVORVhEY0NacU1UUXg2bzlsRk9YMXB5RDRjTEQ1R0liM2g2VmxxTmRzUlo0R2lDcUphRVNpaDVPb0paMW1BdTQ4a0lK?oc=5",
+     "tarih": "2026-12-03T12:40:54+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/03/04/rekabet-kurulu-merzigo-holding-ve-yek-teknolojiye-yonelik-sorusturmayi-sonlandirdi-mues.jpg",
+   "yorum": "Rekabet Kurumu, BSH ve Çetinler hakkında beyaz eşya ve elektrikli ev aletleri fiyatlarına müdahale iddiasıyla soruşturma başlattı. Soruşturma, iki şirketin ürün sağladığı mağazaların satış fiyatlarını kısıtlayıp tüketicilere indirim sunmasını engelleyip engellemediğini inceleyecek. BSH’nin Bosch, Siemens, Profilo ve Gaggenau markaları, Çetinler’in ise Electrolux ve Relux markalarıyla faaliyet gösterdiği belirtildi. Sonuçta fiyat rekabetinin güçlenmesi ve tüketicilerin daha uygun fiyatlarla alışveriş yapabilmesi hedefleniyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -415,6 +747,12 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQV9NT2xYUDhVVmZsRXgwYThxMGNxRF9MWjJjdGZKUGszWHZtczMwdkxSMnBLN0ozT2hRUHAtSUtJbXlNM2p0R3BVTG1jcWRPNkJMa3RuQzdfekVjeTdnblZQNUhacjhPSndlTVVOdnNXZ0JiazFiMzg4eWNyU0czY2FqajZyZlRuMFZ3YzAyYnphT1FfU2VUblZEbkRXVTFFOVNBNmZWNlhjMm8zUTItYk5TczdYM2Fqd3fSAboBQVVfeXFMTkFfTU9sWFA4VVZmbEV4MGE4cTBjcURfTFoyY3RmSlBrM1h2bXMzMHZMUjJwSzdKM09oUVBwLUlLSW15TTNqdEdwVUxtY3FkTzZCTGt0bkM3X3pFY3k3Z25WUDVIWnI4T0p3ZU1VTnZzV2dCYmsxYjM4OHljclNHM2Nhamo2cmZUbjBWd2MwMmJ6YU9RX1NlVG5WRG5EV1UxRTlTQTZmVjZYYzJvM1EyLWJOU3M3WDNhand3?oc=5",
      "tarih": "2026-12-01T14:02:12+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "EKOTÜRK",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEI5akVHWmdFS2NGdWNxd3dpZFRNTEpvWlBsX3RmR0J1M3lYd29ETnFMdHQxVW1kcGZrXy10SC03d3VaaXNBd3Qwa0RJSHJsUjJiMFM5eV9PMWZDRFZIWlZXa3BlZ3JuODNpVzlhTlJaLVEwajFucU1DelRlNzFVX0xzczlBM2VxSVZHUEYyN2xvczd3MU5VSWQwTUxoZy1KMm4w?oc=5",
+     "tarih": "2026-12-01T17:23:06+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": null,
@@ -651,6 +989,12 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWVWSDZOUmpnMDVoVjhWR1RCTDJ4S3hLd1NSWnZnTnpBSTFzQmRXV3RFLVAydjNORFZuMHAyV0tzbVVrTTc4MV9YZ2djckUzRmZ5T1VXQzlCQXBQQkxlcXFmVE9kMjA3djRfTnYtNzZ5MXcwTGxpWmgwSzlZd1Z5bS0ySWtvZjRlRkw0aUNJWGtQd1d4VkNMVVJnSWdCR08yOHFfTmVmYm5xUFlITVdiR2xzdTd5V1FXMHfSAb8BQVVfeXFMUHVUbGVVLTA4VUEtOExORHZoUlN3Z3JNVkZpOFFfRWZzY3BfVllBbmNwcXhOQnJGWld5THhRQjZXQkFYbldOVzZWWDRtdXVjLVhJN0ZLa2s4MkNtd0lGcXk0V2F4MzczemtJcUs3a2RDNnpEY3dNOVlJTklsdVhILWlPa3l5SldEYVRZMEhkaThQT3lxNG9RUHlPYjdQMUhxNmNra1NDWmdGTkVBNnFqUWhvei13MzJfbGlwSHA5RU0?oc=5",
      "tarih": "2026-12-01T08:30:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWHdXbjRtWW1pMklyT1NPTzVlNTBNak9ZbEpDUlJ5bk9BMVljSnVvNnBsUWhxTVVmdXdjMGd1VXl0MnEtSmtaaU9jdnhhSi04dER3WUJJRjU5dUdvbC1YVHVmNlg5Y0lSMEU2R1NLZWNHTGNnSlcwTkpjRElCUTBvSnpjalRKRVFWMExFc09LTWh3ejViWnBv?oc=5",
+     "tarih": "2026-11-30T15:24:09+00:00",
+     "guvenilir": true
     }
    ],
    "gorsel": null,
@@ -2529,6 +2873,12 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzB1UVhBWXF0N1NMUWVqb1l0NmdydWpwWjM1cmFjZHhVUS1oX1ctczF5YWd4WmpVOFVjMzA1SVNYN24xSUFBd2FyVTR3MUc0V3JtaDlfYTd0LU1TWng2cGxPNE1zTlFBMFVlRU5PQ082VjhHLUo5cHpFZXNvMDA5eWp6OHlTdDN5NjhVZFYtejhvVnA5bXJUQl9fMm45Zw?oc=5",
      "tarih": "2026-11-26T17:47:15+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Bigpara",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYlRfZ1Znay1WazRCaHVtYzZ0Y0phcHBTdkF6NHNKT1BRRlRjanZoOF9Odnlqd0lKc0FpOFhjSUtvRzBLTjZBdDBxRnFIWnFxQjduTVVGcjlwaWdYeEhZOHZmTURxaDNwS1NxRk1TbkgweG12R2FsblkwWjhuUDBrN0NrU0xXTDlsdng1bWNYRkp0enRpTkZSOFBMejV3NlQtdElUdXpvVEpjbERKQ1BJWA?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/mondijpeg-EDXGD5BNQkWd9f_QpMx6vg.jpeg?w=1270&h=675&mode=crop&scale=both",
@@ -3195,6 +3545,28 @@
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
+   "id": "3a51b7a50577",
+   "baslik": "Arçelik’ten oyun performansıyla öne çıkan yapay zekâ destekli Imperium Mini LED serisi - Teknoloji ve Bilim Haberleri",
+   "marka": "Arçelik",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-11-20T08:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/arcelikten-oyun-performansiyla-one-cikan-yapay-zek-imperium-mini-led-serisi-3928772",
+     "tarih": "2026-11-20T08:00:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://im.haberturk.com/l/2026/11/20/ver1795168483/3928772/jpg/1200x628",
+   "yorum": "Arçelik, yapay zekâ destekli Imperium Mini LED televizyon serisini tanıttı. 65 ve 75 inç modelleri, yüksek parlaklık, Dolby Atmos ses gücü ve 4K 144 Hz yenileme hızı gibi özelliklerle oyun ve multimedya deneyimini geliştirmeyi hedefliyor. Seride AI Picture Quality, AI Super Resolution ve AI Audio gibi yapay zekâ tabanlı görüntü‑ses iyileştirmeleri bulunuyor. 20 Kasım’a kadar lansmana özel 5.000 TL indirim uygulanacak.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
    "id": "c0a6d377fc5d",
    "baslik": "Arçelik'ten yapay zeka destekli yeni Imperium Mini LED televizyon serisi",
    "marka": "Arçelik",
@@ -3716,278 +4088,6 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "655a6f14e06f",
-   "baslik": "Alarko Holding’in Alarko Carrier alımına Rekabet Kurumu onayı",
-   "marka": "Alarko Carrier",
-   "kategori": "iklim",
-   "oncelik": 3,
-   "tarih": "2026-11-13T19:08:01+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Paratic Haber",
-     "url": "https://paratic.com/alarko-holdingin-alarko-carrier-alimina-rekabet-kurumu-onayi/",
-     "tarih": "2026-11-13T19:22:02+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Rota Borsa",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQUJxZTgwRGZyYXRwTVVXZHVUM1piTVpzeEU0OXlYV05LakR6M3FzenBzd29haEU2LUZUbzlVYnFnbUQzQUEtVl9ydXdEYTQxWnZJSGotVG83TU1CVHRPd1JiaGptZXlUY212eXk3eUlPZWlPVi1NQ2Zjam1HbDNMSmdn?oc=5",
-     "tarih": "2026-11-13T19:08:01+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Borsatek",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4YkRTdjJYVnRUVnNzb3lPTlBtRmd5TW9nX0NnUkFhbTQzQ0E1ck5meDZhVDBIVkFHVHVYQldEby1zbDNJVC1hLWtKclh3dklEYzlrdUxwMWVYWVh3clNhVzNqc0k5NXJQaWtWYUhTWQ?oc=5",
-     "tarih": "2026-11-13T19:01:40+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Patronlar Dünyası",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOR2U0aVVFVmVIWFRHelpzREdIcHQ2emxhU2U3enFHclNpN0Y5U3ZOekdBSUdtODI0d2lDLTFRX2FHZTZpUHI1WlJzaGIzRndndWx1Yk1FQ3ZhY2FrY3F3cVlGWnZKX3NiTFRRQVp5TFJyMzJhbzlpMnptamFNc1R6ZHQ1UWh1TnlIMmRjQ21TejFIa1AxRUlLSnJySjBSWkk4VFUzTXNjbkp2QlRQR1F4X2hmWHhyT0ZxbUpjS01Tem10RmltX05IcV9kRUEtdHpkVFBKNjdHSVRHMVZQRlQ2dTJuWXA3T2g3dG9OemZ4ZWRtNV9EdS0zNjREdzRqbGhjWUNRMDloTQ?oc=5",
-     "tarih": "2026-11-13T20:50:44+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "YatırımX",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRUFHQVZjVElEcmx6OHItVUZSbTNzZVJHMEVYN1pObk9kdHhweXp0Y0tSWXQ0QVpnTEVPNW5ib0JqUWEzTzdfaS1XdTI0LWJiclFsSWF2OFo0eC1rYUxiUDY0YUZSdEI5clh3TlBhUFZYOFRnREp6MlMzQXlMTmg4VEhiUmVGVVFpX05iTDFzNzZrZDd3UVFnekxYejlULTdEVGN4c2lsYVhuaHNIQldXSVdIRXE?oc=5",
-     "tarih": "2026-11-14T06:03:52+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Investing.com Türkiye",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcXVLTGw4WmVSOG5nZkRsWGdwcjg2UnNHTzgzeE04UUlPVzR2VF92Vk9zME5YNm0wOU12dF9oTVpFdEhBdHVyVDUyM2lBYWNjNFB1NGxoanBVeUtTNzRwemdOY0F2dmtzUUN5TjcxbjhKeV9LdGN0bXR4U1h1SGRtMFZKX0l5bWl4Z0xSRE56VTJHdEh5SG1oNl9nakt2MTlHS3ZaN0NFam5SVkpETTVMLUU5U1hHYVZGVW0tbzdPSjM2QQ?oc=5",
-     "tarih": "2026-11-16T08:05:14+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://img.paratic.com/dosya/2026/11/alarko-holdingin-alarko-carrier-alimina-rekabet-kurumu-onayi.jpg",
-   "yorum": "Alarko Holding, Alarko Carrier Sanayi ve Ticaret A.Ş.'nin %42,03'lük hissesini satın alma işlemi için Rekabet Kurumu onayı aldı. İşlem, Alarko Holding ile Carrier HVACR Investment B.V. arasında 7 Ağustos 2026 tarihinde imzalanan bağlayıcı pay alım sözleşmesi çerçevesinde gerçekleşti. Onay, 13 Kasım 2026 tarihinde Kamuyu Aydınlatma Platformu (KAP) üzerinden duyuruldu.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "e97f6a17da78",
-   "baslik": "Piyasanın enflasyon beklentisi yükseldi",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-13T10:02:36+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/piyasanin-enflasyon-beklentisi-yukseldi-3927090",
-     "tarih": "2026-11-13T10:02:36+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/11/13/ver1794564156/3927090/jpg/1920x1080",
-   "yorum": "TCMB, 70 katılımcıdan oluşan Kasım ayı Piyasa Katılımcıları Anketi'ni yayımladı. Ekim ayı TÜFE artışı beklentisi %1,18'den %1,09'a geriledi. Yıl sonu enflasyon beklentisi %30,04, 12 ay sonrası %24,04, 24 ay sonrası %18,02 olarak yükseldi. Dolar/TL beklentisi yıl sonu için 51,6146, 12 ay sonrası için 60,7654 seviyelerine çıktı. Politika faizi beklentileri ise ilk toplantı %35, ikinci %34,30, üçüncü %33,37 ve 12 ay sonrası %28,90 olarak belirlendi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "26bd7cd70b67",
-   "baslik": "Malatya'da telefon alacaklar dikkat! Bu ücret 70 bin TL'ye dayanıyor",
-   "marka": "Sektör: cep telefonu",
-   "kategori": "telefon",
-   "oncelik": 2,
-   "tarih": "2026-11-13T09:40:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bu Sabah Malatya",
-     "url": "https://www.busabahmalatya.com/malatyada-telefon-alacaklar-dikkat-bu-ucret-70-bin-tlye-dayaniyor",
-     "tarih": "2026-11-13T13:27:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Kesin Karar",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oNERhN05LZ0JFVV9aQWpFWlpMTGZXTm9adWF4S2xBbVlHZW5LcElrZEV5VWVJVXBER2hPRmhqc29Scmx0TU5KMk9LSXJ5U3d2bTJEcnZVZ3RiOFFzQWNVX2NIczJSQjBDMUMwZG45ck9GRmpDZl9jMNIBeEFVX3lxTE1oNERhN05LZ0JFVV9aQWpFWlpMTGZXTm9adWF4S2xBbVlHZW5LcElrZEV5VWVJVXBER2hPRmhqc29Scmx0TU5KMk9LSXJ5U3d2bTJEcnZVZ3RiOFFzQWNVX2NIczJSQjBDMUMwZG45ck9GRmpDZl9jMA?oc=5",
-     "tarih": "2026-11-13T09:40:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Taşköprü Postası",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONUxya1FjX0lzTy13aHVuUGZqN1JodnpONFRIRGlzeWh6TWkyUWZobVI2a1VXU2xFbXhYbEN3TE4xUnlTX0l3U2t3Vk5LSTFjcVlSU1hOb3EyTVpVVUJWRnQzay10X2lndXd1eXBFRnpJeGw4T2NpUlFoYzgwa3pubmpLdmpSZ0NNMDBUWUpoSzlqWlZpWEZsekplQQ?oc=5",
-     "tarih": "2026-11-13T09:43:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "ABC Haber",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaDNXTzBVMk5UbWZmTWdGRmNMMTZFTGw1VXI2QmdrQUVSclR4TUR4NWRSYkZ4RTRTWFBFS01yWVhVQlp1M2NKZm9FVi1xUXNQLXl5NGpObVFiLVRWTldEcG0yZGgzRG1haGZGUkZxSTdJTTIzTkJHWEpNWTZyRi1NamNWOHV1Q3d2eDl6RzlyTHg5dVlwMUE2TDVjaHU?oc=5",
-     "tarih": "2026-11-13T21:37:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Elmas 67",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hSFExWVc5SFJBMl9lazFGTEljWXhaZjB4bW9YUEpXOTVOVTRkQ2dYWkptRHRKWVBoaFZWMUpmMXNhdU1aaHlyRXVEb19sbWFzUXdPMFdOYVdHaTM0?oc=5",
-     "tarih": "2026-11-15T08:21:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Son Dakika",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbG5sTFJsY21ONHJlTWVmcjM0ak1LY1k2bjlBaGJIeUZZN1NibFNtUnpjSXhJd1NuQU8yZkxuQ1JxRFhXMFc2NWFDa3dnOHZsYXNSSUd6Zk41YXRhSEpmOWluLVNvVzNrRDdNLU1LdlFadkd0b0tTczVQM3NjbWtfcGdNcHpIX3Q2RUxRcS1XSXd6VmVSXzFGenhMUGllN2lQaUHSAZwBQVVfeXFMTW52b3ZpYS1qZURUUUhWTVoxRl96VUV3TkgyLVNFeGQxLTRpb0EtUFVWeW1CdmZxaG1DWVQwNGJ0X0pyY0pGejA3ZGVLblB3WGlXbGhRNG5TZDhZMjdPRjRoME4wVVFOWjRqTk9qenplQjVXSUc4Z242Z0ZqTFg2eE14MFZTUl9CdXdPbEEyZ1ZSeGZBNDJGTnNGZE96?oc=5",
-     "tarih": "2026-11-13T07:00:55+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Personel Sağlık Net",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWXJrUFVFakZfZnc3dkRfdWsyVmt6WVY2NnN4RW9PRTRYMG5kb01PWlhpRU5PWXlaUmdPbUwtNEtQS0dMcWptSEhpSF9FSVVkbEUxWjVyLUVNekhhVFlIeEhvRWgtQlZRcjZER3BMWHF6SmVUMGJPWmZtcFFmN2phVGpwTC04ZlFkNHNFYkhieF9TaVotNlluaA?oc=5",
-     "tarih": "2026-11-13T09:30:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://busabahmalatyacom.teimg.com/crop/1280x720/busabahmalatya-com/uploads/2026/11/malatyada-telefon-alacaklar-dikkat-bu-ucret-70-bin-tlye-dayaniyor.jpg",
-   "yorum": "Malatya'da yurt dışından getirilen cep telefonlarının IMEI kayıt harcının 2026 yılında 54.258 TL iken, %27,83'lük yeniden değerleme oranıyla 2027'de yaklaşık 69.358 TL'ye yükselmesi bekleniyor. MOBİSAD Başkanı Mustafa Kemal Turnacı, ücret artışının iç piyasadaki satışları destekleyebileceğini ve yurt dışı telefon getirmenin ekonomik avantajını ortadan kaldıracağını belirtti.",
-   "neden": "",
-   "gundem": true,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "4ac5fc55a8eb",
-   "baslik": "HSBC Türk bankaları için görünümünü pozitife yükseltti",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-13T08:32:58+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/hsbc-turk-bankalari-icin-gorunumunu-pozitife-yukseltti-3794559",
-     "tarih": "2026-11-13T08:32:58+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/13/ver1794558810/3794559/jpg/1280x720",
-   "yorum": "HSBC Global Investment Research, Türkiye bankalarına yönelik görünümünü nötrden pozitive yükseltti. Rapor, politika faizindeki normalleşmenin net faiz marjlarını destekleyeceği beklentisini gerekçe gösteriyor. Türk bankalarının, Polonya ve Güney Afrika bankalarına kıyasla daha cazip değerleme koşullarına sahip olduğu vurgulandı. HSBC, bölgesel olarak da bankacılık sektörünün toparlanma sinyalleri verdiğini belirtti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "faf049d8b32c",
-   "baslik": "Türkiye'de 12,5 milyon adet akıllı telefon satışı bekleniyor",
-   "marka": "Sektör: cep telefonu",
-   "kategori": "telefon",
-   "oncelik": 2,
-   "tarih": "2026-11-13T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Gazete Oksijen",
-     "url": "https://gazeteoksijen.com/ekonomi/turkiyede-12-5-milyon-adet-akilli-telefon-satisi-bekleniyor-295933",
-     "tarih": "2026-11-13T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORVlEQkhyWF9YOWpwUnpGdUdyM3NhWHljaFV3bzhENG1XU19EU0MwdGxkclV6Qk96cFY5dW5qbUVRcGVaLTdZSUZJNVlreTlZNWhXN2ZybjNlTzMzUjVHWGxhbWRzNndpTE4wR09TekJUOTZkR0JBcUxlV1VjMkp4emF6RGM4MkZaZDlsUVY4a3NsNmNHS2NOdVlOZno?oc=5",
-     "tarih": "2026-11-13T08:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Türkiye'de 2023 yılında 12,5 milyon akıllı telefon satılması bekleniyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "c9279525351a",
-   "baslik": "S&P, Arçelik'in kredi notunu düşürdü: 2027 için dikkat çeken tahmin",
-   "marka": "Arçelik",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-11-13T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "CNBC-e",
-     "url": "https://www.cnbce.com/borsa/sp-arcelikin-kredi-notunu-dusurdu-2027-icin-dikkat-ceken-tahmin-h41700",
-     "tarih": "2026-11-13T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "EKOTÜRK",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90VmRYRWY2ZzU0M1NWYlNzemd2cnJPMzZtSXhpeTRvc21rb28zbVRtVDlDREZVd2NKMEdINTFVWjhlV2FEblVDTVhiYk5QYjY1aXlQWjVqTmNUTzY1S0VER2Z5SUJlZVVvNkVmZ2JZX2toOFBWRFNF?oc=5",
-     "tarih": "2026-11-13T08:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/06/24/arcelik-beko-europe-pay-devri-icin-imzayi-atti-5emi.jpg",
-   "yorum": "S&P Global Ratings, Arçelik'in uzun vadeli kredi notunu B+’dan B’ye düşürürken, görünümünü negatif olarak korudu. Kredi kuruluşu, zayıf tüketici talebi, fiyat baskıları ve yüksek finansman maliyetlerinin şirketin finansal performansını olumsuz etkilediğini belirtti. Şirketin 2026’nın ilk dokuz ayında reel gelirleri %12, FAVÖK’ü %29 azaldı; üçüncü çeyrekte gelirlerde %14, FAVÖK’te %47 düşüş yaşandı. Uluslararası pazarlarda satışlar %18, Türkiye içinde ise %4,5 geriledi. S&P, Arçelik’in 2026 yılı gelirlerinin 595‑597 milyar TL, düzeltilmiş FAVÖK marjının %4 altında olacağını ve serbest nakit akışının negatif gerçekleşebileceğini öngörüyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "48792a9f1d73",
-   "baslik": "Küresel telefon pazarı küçülüyor, Türkiye için büyüme bekleniyor",
-   "marka": "Sektör: cep telefonu",
-   "kategori": "telefon",
-   "oncelik": 2,
-   "tarih": "2026-11-13T06:47:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/kuresel-telefon-pazari-kuculuyor-turkiye-icin-buyume-bekleniyor-haberi-930997",
-     "tarih": "2026-11-13T06:47:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01VHhkVzQxTE9yZXNxZGFpaW1RWXVCV3l2V0FEaG16Qy1EWEJLWmE1cE1WXy1vc21TQ1JfZXRxNUZ0ZnhYZGZnSVI0eXNOVVN0TGNyUWtyRERaSXNCbW5TOHpNSGJQODlLWHZMazVkZ3l6dnJyX0tKZEZxbnRodmM?oc=5",
-     "tarih": "2026-11-16T03:32:40+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Küresel cep telefonu pazarı daralmaya devam ederken, analistler Türkiye pazarının büyüme kaydedeceğini öngörüyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "7e4dc27f685e",
-   "baslik": "ING'ye göre TCMB'nin mesajları Aralık'ta faiz indirim beklentilerini destekliyor",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-13T06:22:55+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/ing-ye-gore-tcmb-nin-mesajlari-aralik-ta-faiz-indirim-beklentilerini-destekliyor-3794526",
-     "tarih": "2026-11-13T06:22:55+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/tcmbnin-kasim-ayi-piyasa-katilimcilari-anketine-gore-tufe-yil-sonu-artis-beklentisi-yuzde-30-04e-yukseldi/4123672",
-     "tarih": "2026-11-13T07:24:03+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/piyasanin-enflasyon-beklentisi-yukseldi-3927090",
-     "tarih": "2026-11-13T10:02:36+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/13/ver1794551006/3794526/jpg/1280x720",
-   "yorum": "ING Bank, Türkiye Cumhuriyet Merkez Bankası’nın (TCMB) enflasyonun ana eğilimindeki iyileşmeye dair mesajlarının Aralık ayında 100 baz puanlık bir faiz indirimini destekleyeceğini belirtti. Bankanın başekonomisti Muhammet Mercan, TCMB Başkanı Fatih Karahan’ın enflasyonun ana eğilimini olumlu yönde değerlendiren açıklamalarını vurguladı. Mercan, bu gelişmenin TCMB’nin Aralık ayında ek bir faiz indirimi yapma beklentisini güçlendirdiğini ifade etti. TCMB’nin 2026 ve 2027 yıl sonu için öngördüğü enflasyon oranları sırasıyla yüzde 29,5 ve yüzde 21 olarak revize edilmişti.",
-   "neden": "",
-   "gundem": true,
-   "onem": 5,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
