@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T13:42:34.971558+00:00",
+ "guncelleme": "2026-12-05T21:59:31.900848+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
   {
@@ -655,6 +655,12 @@
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQczVXNU4za3Z2cDgyRnZOZy1FbF8tOWpxLXNhS1QzQUUyV1picU5Yc2ZTSHFIY1RJdWVqTFIteEJVWGh6NzJrN3YzekdCa1BweVc1NHV3UUNSYV9Zb205OTg4OUN0Wk9YaUFpZW1IVnh4QnZuOGJCWEdBa3pyNlE4MTRZYmhwWEJCSHQyY09tVU5KbDhRVno4UFphSmprN3NvdEtwM1U4SXVhWm55NVFuSHBPaFpjemprOHo1VkNVZVdHSEFUWlNGdFRLdHVfUQ?oc=5",
      "tarih": "2026-12-02T20:00:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Ekonomi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUU3cVA5alBuakpFT0FfV0h6YTA2d2FnVUdIUVF1WDFsY0NtZXo5SnRNX2xoS0ZLSWlQVVczQnNmcWc3ZTNpVFQxemlwNkIzcGtrY3BEbFA5ZlQzQkd5TXhZY3lBaFNJYnd0VU5aWTl5RDdGVXlDSzlWc3dLc3ZSRGw5RmN2RXNVcEJDTHBCZUd1MExY?oc=5",
+     "tarih": "2026-12-02T07:10:52+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/06/10/arcelik-stok-istock-1-kn09.jpg",
@@ -848,6 +854,12 @@
      "ad": "EKOTÜRK",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEI5akVHWmdFS2NGdWNxd3dpZFRNTEpvWlBsX3RmR0J1M3lYd29ETnFMdHQxVW1kcGZrXy10SC03d3VaaXNBd3Qwa0RJSHJsUjJiMFM5eV9PMWZDRFZIWlZXa3BlZ3JuODNpVzlhTlJaLVEwajFucU1DelRlNzFVX0xzczlBM2VxSVZHUEYyN2xvczd3MU5VSWQwTUxoZy1KMm4w?oc=5",
      "tarih": "2026-12-01T17:23:06+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Para Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVMwRFcxMEF0ZWRWXzhsRjdRTFhsMk1kZkRpWjZFd2daQllRUmVxcVVnZDBuOE41WXItNzNoUkdqZl9KenVxOEFBTGROdlZMVlliUEJFVW1tZkN4WkM5dlp6emxBMmgzNVBjYm1lNXNVeTk0cEFsdEVlbjdLN25IM1hVMDhOWGRHYVVSUjc3UzVITDJZXzRORlRkX3VNbmZIMXFFSVFuTHNta3FTWHlXU1Fn?oc=5",
+     "tarih": "2026-12-03T12:00:00+00:00",
      "guvenilir": false
     }
    ],
@@ -3091,6 +3103,18 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYlRfZ1Znay1WazRCaHVtYzZ0Y0phcHBTdkF6NHNKT1BRRlRjanZoOF9Odnlqd0lKc0FpOFhjSUtvRzBLTjZBdDBxRnFIWnFxQjduTVVGcjlwaWdYeEhZOHZmTURxaDNwS1NxRk1TbkgweG12R2FsblkwWjhuUDBrN0NrU0xXTDlsdng1bWNYRkp0enRpTkZSOFBMejV3NlQtdElUdXpvVEpjbERKQ1BJWA?oc=5",
      "tarih": "2026-11-24T08:00:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Milli Gazete",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR2tRRUhvQUNtYzFWYTRVSWdBcF9SaTZWOUpXVlVvdmlSdDhGX2l5YjRBYXhOMXg3ZjdRVDVTNWZ4SDB0cEpfbDIzUjNUWUZIQy1DRmwwLWtZUTFweGJ2REVoUVdSRlR5QWNYeXEyLUlBazJyeE5GNDBqRGJmd2ZTb1dzb3prMHJRUnNoaEhlYWJmOEI5TXBmbUxnMm5HVG4wQW8wUWpsaw?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Kamu Son Dakika Haberleri",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc3BuWVFjT3BUbmFoUlJJcjJuODJ1OUFVYWI4MUVXQl92T1FoWWY2ZktoQmhoQTY0QUhEY3ZveG9LeUFkRDE3VVhQQ2M0WklwSk1MX1FUOHdiWmtjWFJrZTJqb3I3WHUxSUY0cF95YXNhSFpwdGVWYmIwR1NmMnRYUHU4cTYzd0t1ZjZuUTItSQ?oc=5",
+     "tarih": "2026-11-24T12:09:13+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/mondijpeg-EDXGD5BNQkWd9f_QpMx6vg.jpeg?w=1270&h=675&mode=crop&scale=both",
@@ -3494,6 +3518,12 @@
      "ad": "Bloomberght",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDN0YnlmeE1SUVYwMjVXY2R3TE05YUI0ZlctNTFwcXpodHhiaHRINmNfUWRaUzJiREF4VFJzcy1vdW1jLUNNemNTd3BsZ3NCVzVhaHFnaUxoSldESkwzN1pieGlVdldqX1YxQ3U0b3FLQm5Tc2E5Y0dWcFIyekRwazRPWVNINkpIMTJRdkpJSzgya2hoX2otbw?oc=5",
      "tarih": "2026-11-24T13:47:13+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Manşet Haber",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTm5GYXVvYWdtaVYza0hOdGRhenRQd1BDRGZvcko5OEZfWDZyOGFtZEdESXA0bGN2ZU1FcU5KSERMUXRlSnhYR2J5ZlZ6TEM2T1liX0tza3hxMkdoYVgwV1ZENzFzc2RlNzF3VFRFZHNMc0dpTjR1SC02aGlxelpBMGl3?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
      "guvenilir": false
     }
    ],
