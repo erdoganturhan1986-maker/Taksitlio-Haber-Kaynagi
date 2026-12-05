@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T22:42:25.497173+00:00",
+ "guncelleme": "2026-12-05T13:42:34.971558+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
   {
@@ -36,6 +36,12 @@
      "ad": "Habertürk",
      "url": "https://www.haberturk.com/ekonomi/ekonomistlerden-yil-sonu-faiz-tahmini-3932400",
      "tarih": "2026-12-04T13:37:50+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/gozler-fed-in-faiz-kararinda-3796693",
+     "tarih": "2026-12-05T08:15:57+00:00",
      "guvenilir": true
     }
    ],
@@ -551,6 +557,30 @@
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMmg3X0p1ZEdobmZzZVVNNHJpdUlPOFZDd3BxeEM4RVRmcFF1M1NPcmlQOE4ySE44ZGI5NTVtMkpack9CelJFbC1DcDBscmhCZnBlYzJyQVdadC11X1BPUkFoQUdUSjJ6WFBaV20tVFpHM0U4Mi12UzROVkxCUUVaLTRaOVZhSkp5OXdzRU1jM0FmNExPbmR0SmhRNWlvVi1WVEJTN1pMUWwySUF3VV9TbDlZbzR4MzlQTGdMZFpqeVExeUtaNFFmM0JZU0M?oc=5",
      "tarih": "2026-12-02T14:43:08+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Üreten Ankara",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3FXZFdza0d6Sm1kQUdHNW5USVRySElGNXhxdW1GZVpjMjRoUERQcGJ0bVVGRUxGWmMybFBteDFNZVI2LUpaQ0NRQmpQRi1sTWNrQVhybThtaFJ6cFlSNU9qNVB0MkZkNmpQY1h0U0FYM0Z1bW1QM3dPX1ZxMjFiYWhYaGgxcjZ4Y0VwREZ3MFN0VktQ?oc=5",
+     "tarih": "2026-12-02T16:13:56+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONV93NGxJVFlRQVJmd0szZnliOEJxckJQQTFGdGRpTko4WUhmSlEtVEVxY2h0c21ISGZhemhGOGRuenN2WVlHMnNsTzRSTUgwR0MxZ2F1SlY1ZHFFaGs3QVpPUG4zajc4OHBVQlBMQ1JITjZJVE1xcVlFV0RYbVd6emt3UFF6NThBN0xMcXRGZWttR2Fo?oc=5",
+     "tarih": "2026-12-02T16:30:32+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "İş'te Gündem",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjRrVWtmYm5PNjdtcG5QRDZqNVI4OXlUU3IzeTNCU0NSTV9jWlB5em1uNnR4OFJfM2pON1lwYTZ4d19CT0pCT3dhSkx5T2pPdnVuNEdPNjh0WmF6TjNSMVJQN3RNNF9FbUlEZUV1bVJQVUMyVDVmcVJrLWxnZ2RrUnlGdmdNaGNBRUlsYTBPVG11ZmFOd0JSYTU1dw?oc=5",
+     "tarih": "2026-12-03T05:53:44+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Teknolojioku",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnBIQ2JxcXVaZ3hfN3gzWEFUSmVwY3I2QmlwM184dkRVRjdFUTgwNXlzUzRGNTZtV0Q4ZGpiUko0b1ltSXFtVFVveUNpQ19CTXJQVFo4Mi1LTjRubG5vejJGREIzNGZoZUd6dGtieGxrTTNfWVliVEZsdHUyYUFGOXlsLVJjN09UODNPY2M5eXRWRW45MzBDSjd1WTlrQ0xJTFMxbnBPQ19abm9SbWRfTHl3?oc=5",
+     "tarih": "2026-12-03T08:00:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/03/04/rekabet-kurulu-merzigo-holding-ve-yek-teknolojiye-yonelik-sorusturmayi-sonlandirdi-mues.jpg",
@@ -577,6 +607,58 @@
    ],
    "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/02/garanti-bbva-turkiyenin-buyume-tahminini-dusurdu-faiz-beklentisini-acikladi-6has_cover.jpg",
    "yorum": "Garanti BBVA Araştırma, ekonomik aktivitenin beklentilerin altında seyretmesi nedeniyle Türkiye'nin 2026 büyüme tahminini aşağı yönlü revize etti.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "5c6ea64dfe5b",
+   "baslik": "Arçelik'ten 293 milyon dolarlık satış: Japon ortaklıkta dönem kapandı",
+   "marka": "Arçelik",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-12-01T15:51:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "CNBC-e",
+     "url": "https://www.cnbce.com/borsa/arcelikten-293-milyon-dolarlik-satis-japon-ortaklikta-donem-kapandi-h43055",
+     "tarih": "2026-12-01T15:51:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRVNZblplY19va256WFZZdDh1ajVhMjZmVjhuUmRxcHNjWHIxWmthZXJRUlYyYTdTYTZXWk9UOHpHX1Mzc0tJV3p3UzRXcWhiN3EtMWJXUkpCbklGeUdQTFlGWDFBWkF2eDFfZlk5c0pxWF82RnRKWTJiMHczYU42V3ktbUZzRDJXQmN1VklMTExCblNPR1hmVnRPUGlCNmlXTjgxWVBUY1BrYTdiRUx6aGRTNlk5aWh4cW9TTkY2eHQ?oc=5",
+     "tarih": "2026-12-01T16:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN1ZrNko1T3UzYlc5SWRENW9TYUlhdDR3Q0dCcUpNQ1BjbUVJbnF3MzNkQ1IxTnJjSFBYQUNvTXQxRFhSQl9leGh6NW5xNmhiYnpTZkI3NVgyVXFmeFd6ODhXOTBjNThsSUZ2YjE3cU9FNG5WNFNXdjltZllzMlZfUUhDekRHdW5VZVA1OEFpSQ?oc=5",
+     "tarih": "2026-12-01T17:58:12+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDZJQklWUmVXSUNzMm5vU3JIWnJaM1E4cXRtYU1pM19qaUZUd0ZUS0dsR1ZVTjhpelVkdDV6cUhmYTAxU1lUSURERkY3by1laE83dlVZUTlQbkltZDRRcHhHS1hINVQ0Sy1MZzkyRjFZdUItdG5hSm9FWndQVVF5MElCa1BSbjNOYlMwRnA1VFFSLXo4ZEswU2dPb0V5UFp3R0NEVWh2R0dudGl3eWc?oc=5",
+     "tarih": "2026-12-01T18:21:48+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Investing.com Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWxKdUtEMzJ1Ym5pZnRjdG9QZFYzdGs1SUgxYnJUTllUWGpPbTc2ejktaTZqeFBvNXp0dVpPcUZ0d0ctSWJlanpNZGNGLXVXVFBrSGdZLS1renZsWFlnT01IWjRwWU9fdGZNejY4Nml3Q0xTR0Zua2lRWWNvaGZQSHQ0aFF2LU9XU05WQVp4eUlfOHJ0M0tpT2RVMDI4QTU3NnAyQUViRU53UWJXVlBXZ1djcktaUQ?oc=5",
+     "tarih": "2026-12-02T07:31:01+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Para Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQczVXNU4za3Z2cDgyRnZOZy1FbF8tOWpxLXNhS1QzQUUyV1picU5Yc2ZTSHFIY1RJdWVqTFIteEJVWGh6NzJrN3YzekdCa1BweVc1NHV3UUNSYV9Zb205OTg4OUN0Wk9YaUFpZW1IVnh4QnZuOGJCWEdBa3pyNlE4MTRZYmhwWEJCSHQyY09tVU5KbDhRVno4UFphSmprN3NvdEtwM1U4SXVhWm55NVFuSHBPaFpjemprOHo1VkNVZVdHSEFUWlNGdFRLdHVfUQ?oc=5",
+     "tarih": "2026-12-02T20:00:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/06/10/arcelik-stok-istock-1-kn09.jpg",
+   "yorum": "Arçelik A.Ş., bağlı ortaklığı Arçelik Hitachi Home Appliances B.V.’deki yüzde 60 hissesini satmayı tamamladığını KAP’a bildirdi. Satış, Hitachi Global Life Solutions’ın Nojima Corporation aracılığıyla dolaylı kontrolündeki Kadenova Corporation’a gerçekleşti. Toplam satış bedeli 292.958.198 dolar olup, 234.459.815 doları 1 Aralık 2026’da tahsil edildi, kalan 2.498.383 dolar dört iş günü içinde alınması bekleniyor. Satış bedelinin 56 milyon dolarlık kısmı taksitli olarak ödenecek; Haziran 2027’de 12 milyon, Haziran 2028 ve 2029’da her biri 18,7 milyon dolar ve üçüncü yıl dönümünde 6,6 milyon dolar alınacak. İşlemle Arçelik, ortak girişimdeki hisselerini tamamen kaybetti ve Arçelik‑Hitachi ortaklık sözleşmesi sona erdi.",
    "neden": "",
    "gundem": false,
    "onem": 3,
@@ -4079,156 +4161,6 @@
    ],
    "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/06/10/arcelik-stok-istock-1-kn09.jpg",
    "yorum": "Arçelik, 16 Kasım 2026 tarihinde Kamuyu Aydınlatma Platformu’na yaptığı açıklamada, yurt içinde tahvil veya finansman bonosu ihraç ederek 40 milyar TL’ye kadar borçlanma aracı çıkarma planını duyurdu. İhraç, halka arz edilmeksizin tahsisli satış veya nitelikli yatırımcılara yöneliktir ve bir yıl içinde bir veya birden fazla seferde gerçekleştirilecek. İhraç tutarı piyasa koşullarına bağlı olarak belirlenecek.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "297d70c1e26a",
-   "baslik": "2027 enflasyonunun risk haritası",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-15T11:06:21+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/2027-enflasyonunun-risk-haritasi-3794677",
-     "tarih": "2026-11-15T11:06:21+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/15/ver1794740822/3794677/jpg/1280x720",
-   "yorum": "TCMB, 2027 yıl sonu enflasyon tahminini %21 olarak güncelledi. Bu tahmin, Orta Vadeli Program çerçevesinde petrol ve gıda fiyatlarındaki gerileme, iç talebin zayıflığı, sıkı para politikası ve dezenflasyonu destekleyen maliye politikası varsayımlarına dayanıyor. Enflasyonun risk haritası, bu varsayımların gerçekleşip gerçekleşmeyeceği üzerine odaklanıyor. Rapor, 2027 enflasyonunun seyrine ilişkin öngörüleri ve potansiyel risk faktörlerini içeriyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "99898626a78f",
-   "baslik": "Her AVM'de mağazası olan teknoloji devi Çinlilere satıldı",
-   "marka": "Sektör: elektronik perakende",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-15T05:56:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Sözcü Gazetesi",
-     "url": "https://www.sozcu.com.tr/her-avm-de-magazasi-olan-teknoloji-devi-cinlilere-satildi-p381436",
-     "tarih": "2026-11-15T05:56:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Haberler",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnpjX0VYNDlfeUlhVWp6X1hDSGlyTFZseXNWeHJhcjdsS2JVN3NDY3NUWDZVenRJV2c0WHRuZXRHTi1iMnk1UGVOWmRwaTV0cWpFZmJBRWpQdGl3X1pGS21INVBWVjE1cUNpLXRWSjNxaldpU2lBeTZmQ0ptbGZHcFVkRzZfa1pDVnRROTZFQ3F5VEk2ZEhLd9IBmAFBVV95cUxOVnpjX0VYNDlfeUlhVWp6X1hDSGlyTFZseXNWeHJhcjdsS2JVN3NDY3NUWDZVenRJV2c0WHRuZXRHTi1iMnk1UGVOWmRwaTV0cWpFZmJBRWpQdGl3X1pGS21INVBWVjE1cUNpLXRWSjNxaldpU2lBeTZmQ0ptbGZHcFVkRzZfa1pDVnRROTZFQ3F5VEk2ZEhLdw?oc=5",
-     "tarih": "2026-11-15T07:22:11+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Korkusuz Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRUxzTVBzajlpTk9LTW8xRlRsbks3MWJTR1VUZjVJNWM4Ry0wQnhneFFZcXpwZl92amYtRVQ4ei1EQ2djdHNfOUFNcFR6RmpfbmlOWWhZLUVvRjhSV0tLaHNQWWpUTmNzSE4xcWY0T0VoMEFjRHBBNE9FRklDZkNpNGYxUzlhRmhPTHFjZ1dRclFibWc?oc=5",
-     "tarih": "2026-11-15T08:38:54+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Bursada Bugün",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSUYzaTJuNGVSUVl6dzJDMVhMMjdnNHlFMnJCQ2VuTGNIQWRsNWZZWHJGTXZNQ2pPQUY5UFNmc3hWc3NmYnVYbG1oaTdPanBKbVVWRmVKVFBTeWRFRl9KR21EWWQ5THU1LXZkcXAxencxSWVVQUo3TGFoUDRLTVZXUFQ3WHlIenNVVElfajg0SjRrUmM1emw0T1c2OFJFUWVXVmcwUzk3UEFIZ3Y2LW1oVVNWbERRQnY5SmdvSXFR0gHAAUFVX3lxTE82NzBzU2x6bGpkWDZqNWRod0xwR2hUbVRtdFU0U1dLWmFzd25KUnkxckZhZlNVNzdzdnRHZXQtR3h4UnlYQkdRWE9ZWlNDVFl6NDFSVWJkVDBvNWhxYkhoV0FtSDdpQ3lCT2hkSElnS0RDbHFhalVKYVdScURfUWhDamJmWXFWVDRXbG1oMnBoZmNRM09IRFowQURnTHVjUHFsRHlvQ0xydlFlVzdtc0c4ZXdpa21wbmxhUDZLTlJfRA?oc=5",
-     "tarih": "2026-11-15T11:41:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Kocaeli Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcmI1Vy1OMVUyZ3hnWjh1blllYXUwOWt0MUN1UU5RRTRLakNZU3NKdFdnZ3NkZGoya3NhSDhoN05xc0lKczFXZ25tcWJ3RlptYk9faXZJM05HdVlIdFFWelVFWVZpZ0k0WGNJUTlhNlVfdWtBSWk2S2l3dmVNcnItUVl1TFBTSW5Td0Zid2ZuMFgyMXhMOTNzSldpV2VHVkZnZ003UjdfQVpsN3JNQ29PR3A1ZkxfbHV3a3VIQVZTNkRvM2VEQnBhQlNxYmPSAcwBQVVfeXFMTnJiNVctTjFVMmd4Z1o4dW5ZZWF1MDlrdDFDdVFOUUU0S2pDWVNzSnRXZ2dzZGRqMmtzYUg4aDdOcXNJSnMxV2dubXFid0ZabWJPX2l2STNOR3VZSHRRVnpVRVlWaWdJNFhjSVE5YTZVX3VrQUlpNktpd3ZlTXJyLVFZdUxQU0luU3dGYndmbjBYMjF4TDkzc0pXaVdlR1ZGZ2dNN1I3X0FabDdyTUNvT0dwNWZMX2x1d2t1SEFWUzZEbzNlREJwYUJTcWJj?oc=5",
-     "tarih": "2026-11-15T11:50:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yıldırım Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjBwR0lhaWVfZGUybGViV0duQkxUV1cyS1RMdnZtYWVkeFRzT3VxZjN4UkpoQVh4S0haRkR1RmpQMm5HSG4wSGVmNmZQZFB6Y0VfVllROXQ4eGxYV1pLNDd3Xzcxc3JqTUlQb3liLVNUeVludm8wZExTZjJMNm5odXV6bEt0bmlsbW15N3hTcWFiWVZ4?oc=5",
-     "tarih": "2026-11-15T16:23:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Finans Gündem",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeUY4VlpGMXgyN2lka2JId2FVclpXMzUtdGIyaDBmRzl1dmNWN0pqcE5OWWdtYXItUVdjQ2ZFU0UxM1ZNeU05UFJZQkFtQ3NXRWFNRm1hQm0zSGlKcms5dUVLQ0RVQ09hYlFMWG5pZE5KNVZKWnN1LW9JbEZVaTE1ZTU4SQ?oc=5",
-     "tarih": "2026-11-15T15:32:02+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Son Dakika",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGZFR1llWkU5ZXRuTUlyRWttSmZrQXMySXB2Z0hsOEc3bWhMZldZeWpObElCNGZObTh1MWVQUmgwNXBkalRpdUhMZDRqUTRoZEhWakkycWJFcUJhVjBUQ0J2eEN1alBkSDZUeDUwNDRHWDNKTUxQWVFzOGlZTjd1UkF3b3M5NndsWlR3eUw5QkR1SkpqMmZPdXJCVzlRWXl20gGYAUFVX3lxTE14UDYyTW94UjRmcmFFVWNwcS1MSUhDM2wzcnZ4Z0NQbl9Sb2FXY2t4bGszbWpDcGE5ajd1VGJNSmJqNG1vZ1Ewem1nWTdRQTlLczlkWlE4cmY3Y2prRXI5XzdGY2poeWlfY1NDMVZWN25WcUxrVnJpMzM2TFN1ZnM3Y21xc0xwY3B0UTA2YVJnTnB3eUZ0TVNk?oc=5",
-     "tarih": "2026-11-15T07:22:11+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Aydın Ses Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczkxVUZBMThodFlLUFRyV1ZtU3p6S2Y0R0JfV2I2NV84amtkbGhQbWpzc2U0YlJIbF93aHhTY3dCbFhDbWd6bFJiTFNIRDVYNWpDT0pMY0w3VVd2SnBlOFdMY2otNWU5SDFBZHhhVnBiWmhoc3NNdnBtT1ZSRndRbmZmbmcyVDRKelZzVTFmOWNPTzdUaG1pbHMtMFVLZzZ0RVIwTnJR?oc=5",
-     "tarih": "2026-11-17T08:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/yeni-proje-37jpg-xkKreh1rdEy5-qGHUPEISg.jpg?w=1270&h=675&mode=crop&scale=both",
-   "yorum": "Almanya merkezli Ceconomy'nin çatı şirketi MediaMarkt, Çinli e-ticaret devi JD.com tarafından satın alındı. JD.com, hisse başına 4,60 euro teklif vererek Ceconomy'nin %59,8 hissesini devraldı; Convergenta'nin %25,3 hissesiyle toplam %85,2 kontrol sağlandı. İşlem 1,34 milyar euro (yaklaşık 1,5 milyar dolar) bedelle tamamlandı. Bu devirle JD.com, Avrupa’da 1000’den fazla fiziksel mağazaya erişim elde etti ve MediaMarkt, Saturn ve MediaWorld gibi markaları da bünyesinde bulunduruyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "7f825604be2d",
-   "baslik": "Türkiye'de her AVM'de mağazası var... Teknoloji devi Çinlilere satıldı",
-   "marka": "Sektör: elektronik perakende",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-15T05:56:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Sözcü Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVFXQXdvUW10UlNrbUMwLVpRWDUxOEdVYnNDeWtCTDdNdzFnN2ZubzlvWlktNHNQMGJic3huT1E5bU5YdUMySFZ5dzRhOEVDbk5waC1iLVZlTElaQTF0SnFYdVgtQ1huM2tNZU1ReEtNWnR6YmVzQ2NKaVhmWEZuU2JKQjRnRW9zZDhiVThLb0dYcFNJ?oc=5",
-     "tarih": "2026-11-15T05:56:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/turkiyede-her-avmde-magazasi-var-teknoloji-devi-cinlilere-satildi-haberi-931408",
-     "tarih": "2026-11-15T15:29:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Haberler",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnpjX0VYNDlfeUlhVWp6X1hDSGlyTFZseXNWeHJhcjdsS2JVN3NDY3NUWDZVenRJV2c0WHRuZXRHTi1iMnk1UGVOWmRwaTV0cWpFZmJBRWpQdGl3X1pGS21INVBWVjE1cUNpLXRWSjNxaldpU2lBeTZmQ0ptbGZHcFVkRzZfa1pDVnRROTZFQ3F5VEk2ZEhLd9IBmAFBVV95cUxOVnpjX0VYNDlfeUlhVWp6X1hDSGlyTFZseXNWeHJhcjdsS2JVN3NDY3NUWDZVenRJV2c0WHRuZXRHTi1iMnk1UGVOWmRwaTV0cWpFZmJBRWpQdGl3X1pGS21INVBWVjE1cUNpLXRWSjNxaldpU2lBeTZmQ0ptbGZHcFVkRzZfa1pDVnRROTZFQ3F5VEk2ZEhLdw?oc=5",
-     "tarih": "2026-11-15T07:22:11+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Korkusuz Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRUxzTVBzajlpTk9LTW8xRlRsbks3MWJTR1VUZjVJNWM4Ry0wQnhneFFZcXpwZl92amYtRVQ4ei1EQ2djdHNfOUFNcFR6RmpfbmlOWWhZLUVvRjhSV0tLaHNQWWpUTmNzSE4xcWY0T0VoMEFjRHBBNE9FRklDZkNpNGYxUzlhRmhPTHFjZ1dRclFibWc?oc=5",
-     "tarih": "2026-11-15T08:38:54+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Bursada Bugün",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjcwc1NsemxqZFg2ajVkaHdMcEdoVG1UbXRVNFNXS1phc3duSlJ5MXJGYWZTVTc3c3Z0R2V0LUd4eFJ5WEJHUVhPWVpTQ1RZejQxUlViZFQwbzVocWJIaFdBbUg3aUN5Qk9oZEhJZ0tEQ2xxYWpVSmFXUnFEX1FoQ2piZllxVlQ0V2xtaDJwaGZjUTNPSERaMEFEZ0x1Y1BxbER5b0NMcnZRZVc3bXNHOGV3aWttcG5sYVA2S05SX0TSAcABQVVfeXFMTzY3MHNTbHpsamRYNmo1ZGh3THBHaFRtVG10VTRTV0taYXN3bkpSeTFyRmFmU1U3N3N2dEdldC1HeHhSeVhCR1FYT1laU0NUWXo0MVJVYmRUMG81aHFiSGhXQW1IN2lDeUJPaGRISWdLRENscWFqVUphV1JxRF9RaENqYmZZcVZUNFdsbWgycGhmY1EzT0hEWjBBRGdMdWNQcWxEeW9DTHJ2UWVXN21zRzhld2lrbXBubGFQNktOUl9E?oc=5",
-     "tarih": "2026-11-15T11:41:22+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Kocaeli Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcmI1Vy1OMVUyZ3hnWjh1blllYXUwOWt0MUN1UU5RRTRLakNZU3NKdFdnZ3NkZGoya3NhSDhoN05xc0lKczFXZ25tcWJ3RlptYk9faXZJM05HdVlIdFFWelVFWVZpZ0k0WGNJUTlhNlVfdWtBSWk2S2l3dmVNcnItUVl1TFBTSW5Td0Zid2ZuMFgyMXhMOTNzSldpV2VHVkZnZ003UjdfQVpsN3JNQ29PR3A1ZkxfbHV3a3VIQVZTNkRvM2VEQnBhQlNxYmPSAcwBQVVfeXFMTnJiNVctTjFVMmd4Z1o4dW5ZZWF1MDlrdDFDdVFOUUU0S2pDWVNzSnRXZ2dzZGRqMmtzYUg4aDdOcXNJSnMxV2dubXFid0ZabWJPX2l2STNOR3VZSHRRVnpVRVlWaWdJNFhjSVE5YTZVX3VrQUlpNktpd3ZlTXJyLVFZdUxQU0luU3dGYndmbjBYMjF4TDkzc0pXaVdlR1ZGZ2dNN1I3X0FabDdyTUNvT0dwNWZMX2x1d2t1SEFWUzZEbzNlREJwYUJTcWJj?oc=5",
-     "tarih": "2026-11-15T11:50:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yıldırım Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjBwR0lhaWVfZGUybGViV0duQkxUV1cyS1RMdnZtYWVkeFRzT3VxZjN4UkpoQVh4S0haRkR1RmpQMm5HSG4wSGVmNmZQZFB6Y0VfVllROXQ4eGxYV1pLNDd3Xzcxc3JqTUlQb3liLVNUeVludm8wZExTZjJMNm5odXV6bEt0bmlsbW15N3hTcWFiWVZ4?oc=5",
-     "tarih": "2026-11-15T16:23:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/15/turkiyede-her-avmde-magazasi-var-teknoloji-devi-cinlilere-satildi-zbw4_cover.jpg",
-   "yorum": "MediaMarkt'ın çatı şirketi Alman Ceconomy, Çinli e-ticaret devi JD.com'un kontrolüne geçti. JD.com, bu sayede Türkiye'deki MediaMarkt mağazaları da dahil olmak üzere 11 ülkedeki binden fazla mağazaya erişim elde etti. Türkiye genelinde MediaMarkt, 32 şehirde 106 mağaza ve yaklaşık 4.000 çalışanıyla büyük bir perakende ağı oluşturuyor. Satışların ve mağaza yönetiminin yeni sahibi JD.com, Çin'in e-ticaret gücünü Türkiye pazarına taşıyor.",
    "neden": "",
    "gundem": false,
    "onem": 4,
