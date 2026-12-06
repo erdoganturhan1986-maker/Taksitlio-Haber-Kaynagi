@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-06T13:53:54.818181+00:00",
+ "guncelleme": "2026-12-06T22:01:58.272617+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "0616b847f436",
+   "baslik": "Bireysel taşıt kredisinde 21 milyarlık reel kayıp",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-06T21:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/sektorler/otomotiv/bireysel-tasit-kredisinde-21-milyarlik-reel-kayip-haberi-850089",
+     "tarih": "2026-12-06T21:00:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/asd1-kjsv_cover.jpg",
+   "yorum": "BDDK verilerine göre, bireysel taşıt kredileri Kasım'ın son haftasında 43 milyar TL seviyesinde kalmış. Geçen yılki kredi hacmi enflasyon oranında artarsa 64,2 milyar TL'ye ulaşması beklenirken, gerçekleşen reel daralma 21,2 milyar TL olarak ortaya çıkmış.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "c4ce75d76812",
    "baslik": "Kasımda e-ticarette yakalanan ivmenin yıl sonu kampanyalarıyla aralıkta sürmesi bekleniyor",
@@ -1458,6 +1480,28 @@
    "neden": "",
    "gundem": true,
    "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "04f1a91bf325",
+   "baslik": "Teknosa iş ortaklarıyla “Birlikte Güçlü” mottosuyla buluştu",
+   "marka": "Teknosa",
+   "kategori": "elektronik",
+   "oncelik": 1,
+   "tarih": "2026-11-27T13:55:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Gazete Oksijen",
+     "url": "https://gazeteoksijen.com/yasam/teknosa-is-ortaklariyla-birlikte-guclu-mottosuyla-bulustu-297576",
+     "tarih": "2026-11-27T13:55:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": null,
+   "yorum": "Teknosa, \"Birlikte Güçlü\" mottosuyla iş ortaklarıyla bir araya gelerek ortaklık temasını güçlendirdi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -4216,70 +4260,6 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "08e7e85188a2",
-   "baslik": "Arçelik'ten SPK'ya başvuru: 40 milyar TL'lik borçlanma hamlesi",
-   "marka": "Arçelik",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-16T15:24:50+00:00",
-   "kaynaklar": [
-    {
-     "ad": "CNBC-e",
-     "url": "https://www.cnbce.com/borsa/arcelikten-spkya-basvuru-40-milyar-tllik-borclanma-hamlesi-h41944",
-     "tarih": "2026-11-16T15:39:48+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Dünya Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ1pnWG5rRTlYcDdlc1R2VFlxd280eC1jN0tyOTdBem9meWZEc0ozRnZCbW1xUDMxMTFUNG8yb2laZEo1TFZvaDhibVRlN2VsT21TdjRqNlBFc00wcWtvV2ViVHM0ZlM0YU9ONmJOcjJmZ1lMMVdjeEgzQXBuY1dfYVlfOXlYaFhxTHZleUpZUFNIbVJIc2IyYWFLeDZ1UU4xS1piTURHVlBiNkJVT2c?oc=5",
-     "tarih": "2026-11-17T07:38:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Rota Borsa",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4ySi1YN1VHc09MMHFoaFZiTDRrT2FBSTBCLWpsWklUZDBWdTBuYUY0a0RoZXhoaFZZRl9nbG9BbWV1QmVRTE9HdDRCVE1fczZrYzZGOHA0MFVBN3NnX25uNGlLaEhGdw?oc=5",
-     "tarih": "2026-11-16T15:24:50+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Hisse.net",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeW5vMGZCbDFCOHF1WjBTRmZ2UVo4c0JiTzEzTS1UQU5jYXdwSVhqTUYyVUlUdklqQ2FkZ2pYMHRHVHJzVEhUcHhjZ0FSS0ZFNzJRS2FuczZUVGcyLWg2cVg3bHE1dWVja3U3WU5rajVkTi1jV2hLYWhGNEJlZWZWZTdnY0xqUmhzOGlN0gGQAUFVX3lxTE1GbUY1UVBCVFhkY0F0OWlTd29yamJxV1BTU2Nmd05ZX3QzX2F4dFQxZTlkODM1WlI3OUR2M1RLZEktYzkySDdrbDNGRGJsSlludDJmX2NXclVpbjFITi1pSG9SVXdneVhxRUdfdlVVckk1OW1JMHRwYWZGSnRycHo3dHp5SHo2TWJFRUJ1S3JzRw?oc=5",
-     "tarih": "2026-11-16T16:15:42+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "YatırımX",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOREN3c29LNVJNc09FRFpHRnVUV2g5T2w3eWptQXFPVnp1TnpIa1llUUFTVlhWeTQwVHp6MnNqRExlV29GOHJuRldIeEZhQ0hFaHlVdV9BSlQwWkJRRFFjNWJUNzJpZWozbUNHb3Zpa05WamNRc3d1MnJDT09oTEtEeDl3T3RsbkpjRXlqZTJYSlNSV09CZXIzVzhIeTFLOFpYZ2FPX0lVNmw?oc=5",
-     "tarih": "2026-11-17T08:13:35+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Investing.com Türkiye",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSERhcUNCU0syZXRHajd6WW16RFBHUnhHZjhMTHg5ZGxRamVoU0c2RjQzU2dCTTBtY3B4c1ZJaENyblFuOXhfT2UzT3RKT0FGX2VjaVlvOElzMjlBYnZlNG5ka1ZyNXFuVmZtTlZhMWJoNl9vUGV0d2tHdXMybWZKRF9FLWI5WmJ6aDB4YVZXOU53SFBSbUVNNHRPVHRrYmVnRFc5cW9uUVJkMGpvRHBsRFU2WHo?oc=5",
-     "tarih": "2026-11-17T09:38:01+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "EKOTÜRK",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFc3VWxxXzJBRDFRV0EwTURNVmY0Qnk1aGZqMEM1WGNpRmdwRWtpSG0yLTg1Yy01azNHS3FYUS13Y0NRcG5EcUtqaDJLRlJwNXQ4dWoxcXB0My0wRGMtcFRXTTRUTTZac3RfMlpsb0k2N0RQY0FiV3EyOHR6aU5OT1VCWXdFWWFHYzhOZ2x1WDBydWc?oc=5",
-     "tarih": "2026-11-17T10:32:28+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Manisa Kulis Haber",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVplUkotT1NZczZCOFdoT0JVS3U2djdESUZ2bmpURXNpQ3dVTmMyZHdBWGZyZ1ZvZGtNdWw5VVBpclhFNVpxdEk4UUFMWUxPLUJLNFl3cGZkXzN4d0tBOXgxYWlEYUZ4N3UyRGljRjNKV0dBUVhGel81dFNvVWxpeGRWQ25LeWk5?oc=5",
-     "tarih": "2026-11-19T17:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/06/10/arcelik-stok-istock-1-kn09.jpg",
-   "yorum": "Arçelik, 16 Kasım 2026 tarihinde Kamuyu Aydınlatma Platformu’na yaptığı açıklamada, yurt içinde tahvil veya finansman bonosu ihraç ederek 40 milyar TL’ye kadar borçlanma aracı çıkarma planını duyurdu. İhraç, halka arz edilmeksizin tahsisli satış veya nitelikli yatırımcılara yöneliktir ve bir yıl içinde bir veya birden fazla seferde gerçekleştirilecek. İhraç tutarı piyasa koşullarına bağlı olarak belirlenecek.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
