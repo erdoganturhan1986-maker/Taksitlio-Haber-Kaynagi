@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-05T21:59:31.900848+00:00",
+ "guncelleme": "2026-12-06T13:53:54.818181+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "c4ce75d76812",
+   "baslik": "Kasımda e-ticarette yakalanan ivmenin yıl sonu kampanyalarıyla aralıkta sürmesi bekleniyor",
+   "marka": "Gündem",
+   "kategori": "ev",
+   "oncelik": 2,
+   "tarih": "2026-12-06T08:11:12+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/kasimda-e-ticarette-yakalanan-ivmenin-yil-sonu-kampanyalariyla-aralikta-surmesi-bekleniyor/4149340",
+     "tarih": "2026-12-06T08:11:12+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_2aa02a49fd2c20ba566e026a8bda57d6.jpg",
+   "yorum": "Kasım ayında e‑ticarette gözlemlenen büyüme ivmesinin, yıl sonu kampanyaları sayesinde Aralık ayında da devam etmesi bekleniyor. Bu beklenti, perakende satışların ve kredi kullanımının artmasına zemin hazırlayabilir.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "ba5d37aae82d",
    "baslik": "AA Finans'ın PPK Beklenti Anketi sonuçlandı",
@@ -581,6 +603,12 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnBIQ2JxcXVaZ3hfN3gzWEFUSmVwY3I2QmlwM184dkRVRjdFUTgwNXlzUzRGNTZtV0Q4ZGpiUko0b1ltSXFtVFVveUNpQ19CTXJQVFo4Mi1LTjRubG5vejJGREIzNGZoZUd6dGtieGxrTTNfWVliVEZsdHUyYUFGOXlsLVJjN09UODNPY2M5eXRWRW45MzBDSjd1WTlrQ0xJTFMxbnBPQ19abm9SbWRfTHl3?oc=5",
      "tarih": "2026-12-03T08:00:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Memurlar.Net",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWVUN0s4anl2UFVqVkF0YXFCeUpmRGh3dVFGSmxhZTQ4RlRITzZSOG51R3RkQ2tJb01WUHhZYU5RVHdUaGhnaUlzSmtXYzZ1cUFHOXBsN2NYVk9yTVpLT0xyb2VHQk9KQnIwVGhYVElQZEJWQk9ZNlY2Ung5cW5JdG5fSVBrczE3YVVoZFFtR2dpUk9XZnlHRVFFRXd2NWZ5YjdEeUtB0gGuAUFVX3lxTFBzeEhEeEVpT0MxNk5FdERPOGhHQUQtMjJKUmgwWWs5QzBKTHdROGh0TWNJOE03SnFaNDN0bC1EU1dtRUhzSml1QTdXdmVyT0lNWDExbW5GbjlkVmw1WFRnWjVPcjBFODlvNkROdmhHZTJzYk1wdmlYa1Zpa25MYW9jS3hOajlXWmpzWU5BdjFNUXhiQ3ZvaldnLUhobjNKSW1rXzk4RTR1cHJNa1lUUQ?oc=5",
+     "tarih": "2026-12-02T13:12:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/03/04/rekabet-kurulu-merzigo-holding-ve-yek-teknolojiye-yonelik-sorusturmayi-sonlandirdi-mues.jpg",
@@ -660,6 +688,18 @@
      "ad": "Ekonomi Gazetesi",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUU3cVA5alBuakpFT0FfV0h6YTA2d2FnVUdIUVF1WDFsY0NtZXo5SnRNX2xoS0ZLSWlQVVczQnNmcWc3ZTNpVFQxemlwNkIzcGtrY3BEbFA5ZlQzQkd5TXhZY3lBaFNJYnd0VU5aWTl5RDdGVXlDSzlWc3dLc3ZSRGw5RmN2RXNVcEJDTHBCZUd1MExY?oc=5",
      "tarih": "2026-12-02T07:10:52+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Paranın Yönü",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWNlMVg1WTR2Z2hPZFNvY3hMa0NYTnRaRlZrb0sxLU1qOWhFenpVeVlBZlVWZUVlZzJodlhxOW1RQlZ2UzJTdGtyTEJJaFRRQmZPUDZVTU5TMnFzWk9RTDJCZjdic3ZUWTRWT3FvRXJJRE1pMWRjUDMzRDNrdHJ4ZDZ0ODY2anl4ajFjTWVNWHJwSWRabUJQRlRSek0wTEU?oc=5",
+     "tarih": "2026-12-02T07:08:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Sanayi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVFdzUnJ0S2h3M2VSTk5NTjQxNzhxaVZMQ294dWVSUzIwSGNJOFdhRVNjY3lIZVlsTnBHX2xtUlpTMU5Nd0hsWFpiT2VaLXJyWUU2QlFqdW44MHRTTmxYcWpNdm55X0lTdE9lODlGTUFtWTk0YUFneDgzTk1fS3RqV1JoTFZQUmNkTUJtVUxVd2xxalU?oc=5",
+     "tarih": "2026-12-02T11:28:13+00:00",
      "guvenilir": false
     }
    ],
@@ -2028,6 +2068,12 @@
      "ad": "Yeşil Afşin Gazetesi",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2YtdGZ2bGV0aWpvSjN3X2MwVTVwelpQa2tUZXdnM25vblVQdlVtTDZ3Qm9ZSGlFSUExbVBIXzdaLWUyUkFuajF4TEtuMTN3Ukp1OUx2WjNvT0NLMndZMExhTnU1eDEwTXZBOXo5M2lUcjRSVVRITVBXMnhpMVJYMEJoeXYtcUk?oc=5",
      "tarih": "2026-11-30T08:41:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber.com",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2xaRnF1UC10QjFVNWNWOVpLQzI5RWZGcHFPWnJHS0tfUjc0TTltTGpkdXJxa0hpc1FwdXlvSjRBczVLNlJMNWRNQ09LTWVBWm8tc1JsT09VM1NGUHRSRzFkejk3LXA3eFV0UGdaVUlXNTJRUWlkTmFScE5uR0IzMGdsYlhYSkl0SGdSdGdQZDdoNnZGLXNVUllfRUZyMlZ6TlE?oc=5",
+     "tarih": "2026-11-28T19:04:23+00:00",
      "guvenilir": false
     }
    ],
@@ -4127,6 +4173,46 @@
    ],
    "gorsel": "https://img.paratic.com/dosya/2026/11/jcr-eurasiadan-yatas-degerlendirmesi-kredi-notu-degismedi.jpg",
    "yorum": "JCR Eurasia, 17 Kasım 2026 tarihinde Yataş'ın uzun vadeli ulusal kurum kredi notunu A+ (tr) seviyesinde teyit etti. Not görünümünün ise önceki değerlendirmede olduğu gibi durağan bırakıldığı bildirildi. Değerlendirme, Yataş'ın kredi risk profilinin değişmediğini gösteriyor. Şirket, yatak ve ev tekstili sektöründe faaliyet gösteren köklü bir marka olarak bu kredi notunu koruyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "1f330b0da51a",
+   "baslik": "Arçelik'ten 40 milyar TL'lik borçlanma hamlesi: Gözler SPK'da",
+   "marka": "Arçelik",
+   "kategori": "beyaz",
+   "oncelik": 2,
+   "tarih": "2026-11-17T08:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya Gazetesi",
+     "url": "https://www.dunya.com/finans/haberler/arcelikten-40-milyar-tllik-borclanma-hamlesi-gozler-spkda-haberi-847902",
+     "tarih": "2026-11-17T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Investing.com Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSERhcUNCU0syZXRHajd6WW16RFBHUnhHZjhMTHg5ZGxRamVoU0c2RjQzU2dCTTBtY3B4c1ZJaENyblFuOXhfT2UzT3RKT0FGX2VjaVlvOElzMjlBYnZlNG5ka1ZyNXFuVmZtTlZhMWJoNl9vUGV0d2tHdXMybWZKRF9FLWI5WmJ6aDB4YVZXOU53SFBSbUVNNHRPVHRrYmVnRFc5cW9uUVJkMGpvRHBsRFU2WHo?oc=5",
+     "tarih": "2026-11-17T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "YatırımX",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOREN3c29LNVJNc09FRFpHRnVUV2g5T2w3eWptQXFPVnp1TnpIa1llUUFTVlhWeTQwVHp6MnNqRExlV29GOHJuRldIeEZhQ0hFaHlVdV9BSlQwWkJRRFFjNWJUNzJpZWozbUNHb3Zpa05WamNRc3d1MnJDT09oTEtEeDl3T3RsbkpjRXlqZTJYSlNSV09CZXIzVzhIeTFLOFpYZ2FPX0lVNmw?oc=5",
+     "tarih": "2026-11-17T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Manisa Kulis Haber",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVplUkotT1NZczZCOFdoT0JVS3U2djdESUZ2bmpURXNpQ3dVTmMyZHdBWGZyZ1ZvZGtNdWw5VVBpclhFNVpxdEk4UUFMWUxPLUJLNFl3cGZkXzN4d0tBOXgxYWlEYUZ4N3UyRGljRjNKV0dBUVhGel81dFNvVWxpeGRWQ25LeWk5?oc=5",
+     "tarih": "2026-11-19T08:00:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": null,
+   "yorum": "Arçelik, 40 milyar TL tutarında bir borçlanma hamlesi gerçekleştirdiğini duyurdu.",
    "neden": "",
    "gundem": false,
    "onem": 3,
