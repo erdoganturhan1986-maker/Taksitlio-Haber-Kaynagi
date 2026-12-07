@@ -1,7 +1,109 @@
 {
- "guncelleme": "2026-12-06T22:01:58.272617+00:00",
+ "guncelleme": "2026-12-07T16:09:33.973444+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "f25a4d628737",
+   "baslik": "JPMorgan Türkiye tahminini güncelledi: Faiz indirimi için yeni tarih verdi",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-07T10:04:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/jpmorgan-turkiye-tahminini-guncelledi-faiz-indirimi-icin-yeni-tarih-verdi-haberi-850151",
+     "tarih": "2026-12-07T10:04:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/jpmorgan-dan-tcmb-icin-mart-tahmini-3796942",
+     "tarih": "2026-12-07T13:16:19+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/merkez-bankasi-faiz-karari-ne-zaman-yilin-son-ppk-toplantisi-10-aralik-ta-3933025",
+     "tarih": "2026-12-07T13:26:23+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/08/28/tcmb-xlcq_cover.jpg",
+   "yorum": "JPMorgan, Türkiye için faiz indirimi beklentisini Aralık‑Ocak döneminden Mart ayına kaydırdı. Banka ayrıca Merkez Bankası’nın döviz piyasasına yaklaşık 20 milyar dolar müdahale ettiğini ve TL mevduat stopajında indirim ihtimalini gündeme getirdi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "63d27ce6546a",
+   "baslik": "Türk mobilya sektörü küresel pazarda rekabetini artırmak için sürdürülebilir üretime odaklanıyor",
+   "marka": "Sektör: mobilya",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-12-07T08:51:36+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://aa.com.tr/tr/ekonomi/turk-mobilya-sektoru-kuresel-pazarda-rekabetini-artirmak-icin-surdurulebilir-uretime-odaklaniyor/4150188",
+     "tarih": "2026-12-07T08:51:36+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/07/thumbs_b_c_0f2ab2f3cc3b97df7f6d2157c76e1dc5.jpg",
+   "yorum": "Türk mobilya sektörü, küresel pazarda rekabet gücünü artırmak amacıyla sürdürülebilir üretim odaklı stratejiler geliştirecek.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "d8e0490f1702",
+   "baslik": "Kış kapıya dayandı, kombi ve petek bakımına talep arttı İhlas Haber Ajansı",
+   "marka": "Sektör: ısıtma ve soğutma",
+   "kategori": "iklim",
+   "oncelik": 3,
+   "tarih": "2026-12-07T07:13:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "İhlas Haber Ajansı",
+     "url": "https://www.iha.com.tr/istanbul-haberleri/kis-kapiya-dayandi-kombi-ve-petek-bakimina-talep-artti-527642442",
+     "tarih": "2026-12-07T07:13:55+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "DHA | Demirören Haber Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1hUYmZ5aVA1OWZrd0Z3c1V2ekxNTnRYWHJ3UlE2VWhfNjdBR1p3RkVaZWhGR0VrYjVYdG5ET3l5ZVdvcHVNbkg4bDVwSVdHX0tUelhOWFhTSE85TXdoVnA4TzJzMWRUcDlkN0hwUndYWTZMOUlpVkN3UjFlT0VaLVN4anlxT1pwa0hzSWJoVk52MGxjQzA2REJRS09JM3Z6SHZF?oc=5",
+     "tarih": "2026-12-07T07:31:34+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Mersin Haber",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KSU9ndmw3Q2UySHhQdW5mRHZoa29sRjRXakRudXZrT3lvQW5pb0tnXzNwai1pM3J2Y0FXS1g0Yk1RX0FYWlB6Mk1oSThER0NWU3hNcTFGY9IBV0FVX3lxTE5KSU9ndmw3Q2UySHhQdW5mRHZoa29sRjRXakRudXZrT3lvQW5pb0tnXzNwai1pM3J2Y0FXS1g0Yk1RX0FYWlB6Mk1oSThER0NWU3hNcTFGYw?oc=5",
+     "tarih": "2026-12-07T07:13:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "dikGAZETE.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVHVvWDVLYUl5UHlaTjBNdVNvQmVZeWRlUFNXc3E4SWoxN3hCZXZqMUJ4b1F2UTRYNTdiQ0FPRUd6WV9iSkFreHRxc3VaVU5tRlM3cTF0cWtVUWFSTzJuX0x3X1dnYk5iZ2pZbnQ3ZXYxZVIwTkFKbE84Q0V1S3FXQmVZQkV6cmxWN1NqNl90ZHFseUI4d0VsMkIxbFJxSmJHbHFweGdOckdFSVE?oc=5",
+     "tarih": "2026-12-07T07:13:55+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "İşçi Haber",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWp2S0IxQUFDcDM4VlB6a3RRVF9OZ0d0RXZmeTlleHJkWEZjZWxpenA2LUNMUkRQMTU4ZjA1cEplbm1tb1JPenlkNVZDWlZ5WS1maDNiR3NTVENMM3k0RTVRenFvMW9uMUVleGFJNm5JMWRRVFBKdVRpWkdUNHhtcFVKRlM5SlhrdWNTcTJ1ek9sZGpyc0tidFRfSElkam1XWUdmYlByOHg?oc=5",
+     "tarih": "2026-12-07T07:30:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://cdn.iha.com.tr/Contents/images/2026/12/07/20261207aw848481-0.jpg",
+   "yorum": "MediaMarkt Türkiye, havaların soğumasıyla birlikte kombi ve petek bakım paketine olan talebin arttığını bildirdi. Şirketin verilerine göre, bakım paketinin kullanım oranı son 6 ayda %27'den %73'e yükselmiş. Paketler 1 yıllık ve 2 yıllık seçeneklerle sunuluyor; iki yıllık paketlerde bakım hizmeti yılda bir kez gerçekleştiriliyor. Satın alma sonrası 24 saat içinde aktifleşen paket, 3 taksit fırsatıyla tüketicilere sunuluyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "0616b847f436",
    "baslik": "Bireysel taşıt kredisinde 21 milyarlık reel kayıp",
@@ -631,6 +733,18 @@
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWVUN0s4anl2UFVqVkF0YXFCeUpmRGh3dVFGSmxhZTQ4RlRITzZSOG51R3RkQ2tJb01WUHhZYU5RVHdUaGhnaUlzSmtXYzZ1cUFHOXBsN2NYVk9yTVpLT0xyb2VHQk9KQnIwVGhYVElQZEJWQk9ZNlY2Ung5cW5JdG5fSVBrczE3YVVoZFFtR2dpUk9XZnlHRVFFRXd2NWZ5YjdEeUtB0gGuAUFVX3lxTFBzeEhEeEVpT0MxNk5FdERPOGhHQUQtMjJKUmgwWWs5QzBKTHdROGh0TWNJOE03SnFaNDN0bC1EU1dtRUhzSml1QTdXdmVyT0lNWDExbW5GbjlkVmw1WFRnWjVPcjBFODlvNkROdmhHZTJzYk1wdmlYa1Zpa25MYW9jS3hOajlXWmpzWU5BdjFNUXhiQ3ZvaldnLUhobjNKSW1rXzk4RTR1cHJNa1lUUQ?oc=5",
      "tarih": "2026-12-02T13:12:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Sabah",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVZFd0YyejdNTXppS0dUT0NSUW5Jd2VfUUZqSl9xaFJMcGg2bkVFYm1fRXFYM2VvdjlNbmtCMEhNWEhEY0lqYTA2ZGpZeERSRS1qbUxFazBvbmQ0UFRyeGl6SVFJU1YzY0VwVzdNV3BFOFlSV2lSLVlqaTgxcjVmUEdjck56bTlLNXpzUGdfR000SE10QVRCS3lmSkxDSy05ZmfSAacBQVVfeXFMT3hNWml0NzVXN0Vfb3dxWnk1MFZ2RkJjWjdwSlpWb09obXl1bDFlU29EUzNlVGZyU2xkOFhpTzY3U0pqT1loRWZCNk5MWnVjS0N2SFc1WFJVMk5WYVFYRWY3bDNQd2VmVUFNMFV6OVhGcG5YU3Z3RjR3YXdJWWY0cm9OR1pvb0wwSUJUbEJPQm5rZ2U4SlMxVGRxVy1sRHRiTEdVRG1PZHc?oc=5",
+     "tarih": "2026-12-05T04:02:59+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "KARAR",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDJmSTdxcUZhdzFlLVFJYzNjeFVEeU5lbkIzdmxUUUFnNVVrYWxQUWxWQmZsZjgxdHQta21sVmZZQ0l3NWxhc2FJNFBJQkFHWVl0NE9TY3FjMEtKQWxWZGtlZjRnVzJCbEc4WC1rRjRWZGlWSzlEXzJiMU1LdXhMZXdZdC0tWklTVUtSSkx3WjNtb09qRlhvdU50X25uVGJNN24zb1UxZWtzQTA?oc=5",
+     "tarih": "2026-12-02T13:38:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/03/04/rekabet-kurulu-merzigo-holding-ve-yek-teknolojiye-yonelik-sorusturmayi-sonlandirdi-mues.jpg",
@@ -657,6 +771,28 @@
    ],
    "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/02/garanti-bbva-turkiyenin-buyume-tahminini-dusurdu-faiz-beklentisini-acikladi-6has_cover.jpg",
    "yorum": "Garanti BBVA Araştırma, ekonomik aktivitenin beklentilerin altında seyretmesi nedeniyle Türkiye'nin 2026 büyüme tahminini aşağı yönlü revize etti.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "03f7f1157abb",
+   "baslik": "Türk beyaz eşya devinden 293 milyon dolarlık satış: Japon ortaklığı sona erdi",
+   "marka": "Sektör: beyaz eşya",
+   "kategori": "beyaz",
+   "oncelik": 2,
+   "tarih": "2026-12-01T16:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/turk-beyaz-esya-devinden-293-milyon-dolarlik-satis-japon-ortakligi-sona-erdi-haberi-934666",
+     "tarih": "2026-12-01T16:00:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": null,
+   "yorum": "Türk beyaz eşya devinin 293 milyon dolarlık satış gerçekleştirdiği ve Japon ortaklığının sona erdiği bildirildi.",
    "neden": "",
    "gundem": false,
    "onem": 3,
@@ -2739,6 +2875,52 @@
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
+   "id": "a6112efebebb",
+   "baslik": "Arçelik ve ODTÜ-ROMER'den fiziksel yapay zeka alanında stratejik iş birliği",
+   "marka": "Arçelik",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-11-25T08:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/arcelik-ve-odtu-romer-den-fiziksel-yapay-zeka-alaninda-stratejik-is-birligi-3930085",
+     "tarih": "2026-11-25T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb05VMHRyR0lJT0RrUFVsSlRKRm5PTGxaWnlpZThPQ0FIUGpydjhfZHNBbnB0MC03OXI1bWtiYUJGVDNKSGxGanlQd3hseTNfLWpvRGQtQ3pRTzNiUG4zWFM3QzR4RURCUFlBVl9oQUt6djRPZldadElvckF2ZzhILWdqV3VBeW1KQ3VTazJ2NEdPdDJiSXhjbFRySlJPUWdmXzIxdjhfUQ?oc=5",
+     "tarih": "2026-11-25T08:28:08+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Aksiyon.com.TR",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaFRqQkc2NTBUUnFuX2p6NXdnNUFLbWZjZS1XRXEyUFpfMFVzZk13OEw4LVpmTFZldnNqaUhmYW5rTDEyM3VqdUhnQXkyOERoczJvSVhOMjdaalAwdUc0aGc4YnNZX1ppOEhhNktycVhKV2tGc1RNbnZhM2JnZ2ttdVdoeVhVUE14b01CRE01OEtVYmdXeVk5blBxZkJxQUppY1NCa2ZXd1g2ek5kYnI2Vi0zbVFDdkHSAbwBQVVfeXFMTW5uMzEyMXp4WmJXLVdVSHF3Y1BFR09MOWpJSFEyQ2JvVDA1cnBzaGFzMlBQYkt6QmpPT3ozOE13eVpkREVqS2FYUWp4d3V3TEF1bERvbGw4cGhtQWVhZVlvTjVHVXMwYTEtTnZvT1BiRGloVlVZQTdhMndGVHhxb1hjZHdWdmxTM0ZSTXB4X0d5aUl4emttMjFsc3FSLWhqRm9NZmtXSm15RFRycHVmUXk2LU96YjFrM1poYi0?oc=5",
+     "tarih": "2026-11-25T11:54:25+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber Ege",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMHF3TGtSandRYjBidk1icGYzYi1HMVhrZERPQWhUQVhJRHI5Q3NXXy1YQVh0S0x5SnVBcDBkaVc3YXM0Y0dCNHZvSEM5TWxNaU9hdE1xRkdvN0ZwcWZfZUprZ2NfNktUaW9oQ2dhb0FnMWxpYmVZdUg0UTBfMllmeXh2cTlMOVhxMFM0c04wMnVrTjJNYmdLNWgwaklPZVVjRkNiZDVZV0pGQWlJajZYTnlFWkJiajdr?oc=5",
+     "tarih": "2026-11-25T17:43:36+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Alparslan Diyarı",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeS1TbDlydTdtQlJNZW1tb18zdTJydGw0Q19Ib0M1dFlQaW1ueERRd09KajI2RXpMNEJfNEl6SmVNdmQ2YmFiTlhETThxc0dCUmNjNmp1N0lWall6Znd2UU1Pa1ppaW5yMVRXbFZGVGJycTNvYTE3VUg3bF9INl9jUXNyR3ZNME1mbEVRUE1IdlNhWlE4cFNjUnhR?oc=5",
+     "tarih": "2026-11-25T22:27:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://im.haberturk.com/l/2026/11/25/ver1795615075/3930085/jpg/1200x628",
+   "yorum": "Arçelik ve ODTÜ‑ROMER, ev robotları alanında stratejik bir iş birliği başlattı. ODTÜ‑ROMER’in akademik uzmanlığı, Arçelik’in ev teknolojileri ve ürün geliştirme deneyimiyle birleştirilecek. Ortaklık, bilimsel gelişmeleri günlük yaşamı kolaylaştıran akıllı robotik sistemlere dönüştürmeyi hedefliyor ve prototiplerin test edileceği Home Robotics Arena’yı kuracak. Proje, Türkiye’de derin‑teknoloji ve üniversite‑sanayi iş birliğine örnek teşkil etmeyi amaçlıyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
    "id": "fca8b3171441",
    "baslik": "TCMB, dolar/TL swap ihaleleri açtı",
    "marka": "Gündem",
@@ -3411,6 +3593,12 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTm5GYXVvYWdtaVYza0hOdGRhenRQd1BDRGZvcko5OEZfWDZyOGFtZEdESXA0bGN2ZU1FcU5KSERMUXRlSnhYR2J5ZlZ6TEM2T1liX0tza3hxMkdoYVgwV1ZENzFzc2RlNzF3VFRFZHNMc0dpTjR1SC02aGlxelpBMGl3?oc=5",
      "tarih": "2026-11-24T08:00:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Haberton",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jQV9scGV4WS1nT2JudWFrTG1IQVpVamZKLXlncnlpLVVWS1BpTDlsWk85WDE4NEpKQjZfZ25qNmZHWXVfNWpuaFRZeE9Tbk9rbGhzQU5DX0s0dTFMV0dZbEx6dGpwZDlvSHo1WjJJUV9lN3Y4NXc?oc=5",
+     "tarih": "2026-11-23T08:00:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/23/thumbs_b_c_e34445ae2b3e730cba0e8160999eac61.jpg",
@@ -4057,6 +4245,28 @@
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
+   "id": "7ed2125c4516",
+   "baslik": "Yeni mobilya alma devri kapanıyor! Eskinin modası yeniden evlere dönüyor",
+   "marka": "Sektör: mobilya",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-11-19T08:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Sabah",
+     "url": "https://www.sabah.com.tr/yasam/yeni-mobilya-alma-devri-kapaniyor-evlerin-yeni-gozdesi-ikinci-el-esyalar-7704936",
+     "tarih": "2026-11-19T08:00:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://iasbh.tmgrup.com.tr/b9a908/1200/675/9/0/1200/669?u=https://isbh.tmgrup.com.tr/sbh/2026/11/19/yeni-mobilya-alma-devri-kapaniyor-evlerin-yeni-gozdesi-ikinci-el-esyalar-1795067264666.jpg",
+   "yorum": "Yeni mobilya alma devri sona eriyor ve eski mobilya tasarımlarının yeniden popülerleştiği belirtiliyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
    "id": "27b8914f17a9",
    "baslik": "Finansal İstikrar Komitesi'nde kredi ve kredi kartı gündemi",
    "marka": "Gündem",
@@ -4195,68 +4405,6 @@
    ],
    "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/18/thumbs_b_c_af838edff81013df76bf75ffb9c4d568.jpg",
    "yorum": "Arçelik ve Beko, Milli Eğitim Bakanlığı’nın “Eğitim Neferlerine Minnet” kampanyası kapsamında öğretmenler ve bakanlık personeline seçili ürünlerde yüzde 25’e varan indirim sundu. Kampanya, beyaz eşya, ankastre, televizyon, su sebili, iklimlendirme, klima ve havalandırma gibi ürünlerde yüzde 10, küçük ev aletlerinde ise yüzde 25 indirim sağlıyor ve 30 Kasım’a kadar geçerli. İndirimden yararlanmak isteyen öğretmenler, MEBBİS üzerinden doğrulama kodu alarak Arçelik ve Beko’nun belirttiği internet adreslerine kayıt formunu doldurmalı. İndirimler, markaların Türkiye genelindeki yetkili satıcıları ve online satış kanallarında uygulanacak. Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürü Ömür Fatih Karakullukçu, kampanyanın öğretmenlerin emeklerine duyulan minneti göstermek amacıyla düzenlendiğini belirtti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "4a6fb7b31eea",
-   "baslik": "JCR Eurasia’dan Yataş değerlendirmesi: Kredi notu değişmedi",
-   "marka": "Yataş",
-   "kategori": "mobilya",
-   "oncelik": 3,
-   "tarih": "2026-11-17T15:42:23+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Paratic Haber",
-     "url": "https://paratic.com/jcr-eurasiadan-yatas-degerlendirmesi-kredi-notu-degismedi/",
-     "tarih": "2026-11-17T15:42:23+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.paratic.com/dosya/2026/11/jcr-eurasiadan-yatas-degerlendirmesi-kredi-notu-degismedi.jpg",
-   "yorum": "JCR Eurasia, 17 Kasım 2026 tarihinde Yataş'ın uzun vadeli ulusal kurum kredi notunu A+ (tr) seviyesinde teyit etti. Not görünümünün ise önceki değerlendirmede olduğu gibi durağan bırakıldığı bildirildi. Değerlendirme, Yataş'ın kredi risk profilinin değişmediğini gösteriyor. Şirket, yatak ve ev tekstili sektöründe faaliyet gösteren köklü bir marka olarak bu kredi notunu koruyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "1f330b0da51a",
-   "baslik": "Arçelik'ten 40 milyar TL'lik borçlanma hamlesi: Gözler SPK'da",
-   "marka": "Arçelik",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-11-17T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya Gazetesi",
-     "url": "https://www.dunya.com/finans/haberler/arcelikten-40-milyar-tllik-borclanma-hamlesi-gozler-spkda-haberi-847902",
-     "tarih": "2026-11-17T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Investing.com Türkiye",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSERhcUNCU0syZXRHajd6WW16RFBHUnhHZjhMTHg5ZGxRamVoU0c2RjQzU2dCTTBtY3B4c1ZJaENyblFuOXhfT2UzT3RKT0FGX2VjaVlvOElzMjlBYnZlNG5ka1ZyNXFuVmZtTlZhMWJoNl9vUGV0d2tHdXMybWZKRF9FLWI5WmJ6aDB4YVZXOU53SFBSbUVNNHRPVHRrYmVnRFc5cW9uUVJkMGpvRHBsRFU2WHo?oc=5",
-     "tarih": "2026-11-17T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "YatırımX",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOREN3c29LNVJNc09FRFpHRnVUV2g5T2w3eWptQXFPVnp1TnpIa1llUUFTVlhWeTQwVHp6MnNqRExlV29GOHJuRldIeEZhQ0hFaHlVdV9BSlQwWkJRRFFjNWJUNzJpZWozbUNHb3Zpa05WamNRc3d1MnJDT09oTEtEeDl3T3RsbkpjRXlqZTJYSlNSV09CZXIzVzhIeTFLOFpYZ2FPX0lVNmw?oc=5",
-     "tarih": "2026-11-17T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Manisa Kulis Haber",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVplUkotT1NZczZCOFdoT0JVS3U2djdESUZ2bmpURXNpQ3dVTmMyZHdBWGZyZ1ZvZGtNdWw5VVBpclhFNVpxdEk4UUFMWUxPLUJLNFl3cGZkXzN4d0tBOXgxYWlEYUZ4N3UyRGljRjNKV0dBUVhGel81dFNvVWxpeGRWQ25LeWk5?oc=5",
-     "tarih": "2026-11-19T08:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Arçelik, 40 milyar TL tutarında bir borçlanma hamlesi gerçekleştirdiğini duyurdu.",
    "neden": "",
    "gundem": false,
    "onem": 3,
