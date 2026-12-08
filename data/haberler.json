@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-08T05:23:48.624240+00:00",
+ "guncelleme": "2026-12-08T17:07:20.133471+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "f9d9fd3250b5",
+   "baslik": "Ercan Sarıkaya: \"Asgari ücretin artmasıyla birlikte iğneden ipliğe birçok şeye zam gelecek\" Kayseri Mobilyacılar Odası Başkanı Ercan Sarıkaya: \"İstikbal ve Bellona ucuza satıldı\"",
+   "marka": "İstikbal",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-12-08T12:14:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Habertürk",
+     "url": "https://yerel-haberler.haberturk.com/kayseri-haberleri/ercan-sarikaya-asgari-ucretin-artmasiyla-birlikte-igneden-iplige-bircok-seye-zam-gelecek-119545789",
+     "tarih": "2026-12-08T12:14:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://im.haberturk.com/yerel_haber/2026/12/08/ver1796732169/119545789_640x360.jpg",
+   "yorum": "Kayseri Mobilyacılar Odası Başkanı Ercan Sarıkaya, asgari ücret artışı ve kredi kartı taksit kısıtlamalarının mobilya talebini olumsuz etkilediğini belirtti. Üretim kapasitesinin yüksek olduğunu, ancak ihracatta düşük kaldığını ve tasarımların dış pazarlara uygun olmadığını ifade etti. Odada son üç yılda üye sayısının 2.000'den 1.760-1.770'ye düştüğünü, 250 civarında üye kaybı yaşandığını raporladı. Sarıkaya, hammadde fiyatları, kira ve taksit sınırlamaları nedeniyle tüketicilerin ihtiyaçlarını karşılayamadığını ve alternatif taksit yöntemlerine yöneldiklerini vurguladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "f9962626a268",
    "baslik": "Bellek çiplerine yüzde 20 zam: Bilgisayar ve telefon fiyatlarında yeni risk",
@@ -190,6 +212,12 @@
      "ad": "724ege.com",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOemVQdzNiVVI5QmN6ODd6REZKLTlETDYzZlFCOXJuSTlOUW5zTThIWlR1aThMblRPMVZMUXBaMnZYWTk0VkpTRmNRbGcxZGhVbF9COUswVU1idVR0VUk0TFpRX2Q2OV9mNzBXU2ZFaFZaUzhTT08wS3Z4V1lvRFhPaGMyTnNHMlBLWmZJ?oc=5",
      "tarih": "2026-12-08T05:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Aksiyon.com.TR",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2V3SnhxT0tZdF9MeVUyeWs4T3p4VjJQTTJkMDlleUx1TFNJY0dWdWs4NFVaMU5lWDE0TWxRdzlLN2ZnTktmRjNUVW5KT01Ua0x1OVptTHNQTTV3cmRfWTJOaHoxUzRvRGtMdmhaTlRycmw4bjFTNW1qemtxUWZBSlBwelB2eEpEVEdTa0ZxeFVMTGpEOWRJNWMxdkhhMmx0QzA0QnZua3ZydlFialJISmNDVjR2c1psZ1lj0gG7AUFVX3lxTE1vZXdKeHFPS1l0X0x5VTJ5azhPenhWMlBNMmQwOWV5THVMU0ljR1Z1azg0VVoxTmVYMTRNbFF3OUs3ZmdOS2ZGM1RVbkpPTVRrTHU5Wm1Mc1BNNXdyZF9ZMk5oejFTNG9Ea0x2aFpOVHJybDhuMVM1bWp6a3FRZkFKUHB6UHZ4SkRUR1NrRnF4VUxMakQ5ZEk1YzF2SGEybHRDMDRCdm5rdnJ2UWJqUkhKY0NWNHZzWmxnWWM?oc=5",
+     "tarih": "2026-12-07T07:21:15+00:00",
      "guvenilir": false
     }
    ],
@@ -4360,150 +4388,6 @@
    "neden": "",
    "gundem": false,
    "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "27b8914f17a9",
-   "baslik": "Finansal İstikrar Komitesi'nde kredi ve kredi kartı gündemi",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-18T12:37:43+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/finansal-istikrar-komitesi-toplantisinda-kredi-ve-kredi-kartlari-gundemi-3795007",
-     "tarih": "2026-11-18T12:37:43+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/18/ver1795005514/3795007/jpg/1280x720",
-   "yorum": "Finansal İstikrar Komitesi, Hazine ve Maliye Bakanı Mehmet Şimşek başkanlığında 18 Kasım 2026 tarihinde bir araya geldi. Toplantıda dünya ve Türkiye makroekonomik görünümü, finansal piyasa gelişmeleri ve sermaye piyasası adımları ele alındı. Özellikle bireysel krediler ve kredi kartı politikaları değerlendirildi. Komite, sürdürülebilir büyüme için finansal istikrarın korunması gerektiğini vurguladı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "d6eec569b637",
-   "baslik": "Arçelik ve Beko’dan Öğretmenler Günü’ne Özel İndirimler",
-   "marka": "Arçelik",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-11-18T09:26:03+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Mall Report",
-     "url": "https://mallreport.com.tr/arcelik-ve-bekodan-ogretmenler-gunune-ozel-indirimler/",
-     "tarih": "2026-11-18T09:26:03+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlZlU2NiUHJVSGdkbDF0akJ4bU5rYkQ5N2RHaHpFZm9fVDJGaks4U0RyeV9EbGVRWFpTQXg3LUhNWDRfdWNmdkxLVWhMWFFaZGFvc3BHYU1lSmszUllyRWpqRTJESjhILTcteWJOTzcxemZ2Qi10dlRlTnB2ZW9OQU03S1lVZVdTS0pIbGlpMGlTaGpfdFhmczh1MFBObVg3czNIQnhB?oc=5",
-     "tarih": "2026-11-18T10:09:39+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Medya Gazete",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWNkMWJsWWE5WWlxRkd5LWR0eVZuQkZxOHdfNG5Zb2g3cWhCN0ZmOGQ1Y1BPdUcxRUdmSWJXMTdZWnRfYnFjNXRrTElvd3gwY3FURmNVQWpmTWdfZVhDbkRNWGZPMnRwcW9WUjZVWjdXSnNPMTJlalVMME9pNEJyUlhuN0djRVlsQjY3N1Z3OTB0WG8?oc=5",
-     "tarih": "2026-11-18T11:04:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Son Mühür",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSXFWUFVLVXVxWUNyUVNwZ0lYM3pIdWNZTE90RDludk5yNFY0Z1lHYjMxS0xUX0psUC1vMWJwdW13cG54TnJYUnBvWjhud2Rodk9VQjFQWmJnVXNKaTdEV2xIMlNOTXVGZmVmdnVNcTFaeWEzeDA3c29NU2MxaXB2aGRjUXJLd1plSFpmT1puTzlpQQ?oc=5",
-     "tarih": "2026-11-19T08:34:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Kanal 46",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXJ6ZHpvdmFmRzdfaWFFeGxPWHIwUWhSX000WnlLMV9PXzl0MlNub3c2MllSeGpQLThfWEZEWnRWTTJIWHdaMGpxR3hqVlVVUDRlWjd1WE5IVjhZeFFXOXFLemw5UTlxZUd5VDZoREl0MkMxYTFOOXE3NU9seHQxZnE5OFowbXlYaVJzWjlRLU1SM25UaDB4Ym9hd1l0aTlxaVlEdmZvUVE4cnVZSmc?oc=5",
-     "tarih": "2026-11-19T09:47:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Son Mühür Haber",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSXFWUFVLVXVxWUNyUVNwZ0lYM3pIdWNZTE90RDludk5yNFY0Z1lHYjMxS0xUX0psUC1vMWJwdW13cG54TnJYUnBvWjhud2Rodk9VQjFQWmJnVXNKaTdEV2xIMlNOTXVGZmVmdnVNcTFaeWEzeDA3c29NU2MxaXB2aGRjUXJLd1plSFpmT1puTzlpQQ?oc=5",
-     "tarih": "2026-11-19T08:34:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "724ege.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEVENDFtOXVFeTZqYmQ3SEFsRERMeUJSUW42eVg2NjlNbWR3d283b1RWRFJuMnpiMUdOaDk5U25ZWjBwNGFra0pLUlV2dHNGUkZvUWtEOGpieUNhLVBRTlFTU3JSRFFYM2lfdVB6LVpZdnZraW13S2NiS0dDOHdnU1lSSGduOXprUVBMdmZCVTdndmI2ZUE?oc=5",
-     "tarih": "2026-11-19T08:34:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Milli Gazete",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNlJxYTA4cl85TG4yRExRZkFDR2Y5dDhLbVdKNXF6VWl1ZTRlSWtVU3dIdXhFdzJOaktUMUsySzVvQXJYcUpSN1Nwdlc3aEgxSWJ4c0ZSYk95MHRiRXIxa2VKSlRUSVlLeElUbjdYdFA3QmVvZW9sbHVOa3Zmcnppa1EwZl9ZWEpVdDJqNFlKSjh1ZEtHT3FhTlJMc0psc1pVb29fMGNrdEFDSWNCeUFVX1NPOWFGWE9NOFB6LVlKUXVoQU5hb2ow?oc=5",
-     "tarih": "2026-11-19T15:13:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Mebpersonel.Com",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0M1ckdGQXFLQnJRdU9yTGpEUlNYYmJac1NEdDY0TmRxTDloTmI2MTQyWGwzNldMdl9nbklsYVdNcVNUT0ZscXNlYU1NMllBS2VjRlJJMVNoQVRkdWVfZTVKaFczRW1JYkthQUZ3TklhdzJLenRpRXVmSzg1WlZsRlg0RnpaMjJOWFgwamFJYzNMbWg0aktGYzRJeUw?oc=5",
-     "tarih": "2026-11-15T19:32:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://mallreport.com.tr/wp-content/uploads/2026/11/1794990782_Beko-scaled-e1794993866848.jpg",
-   "yorum": "Arçelik ve Beko, Millî Eğitim Bakanlığı iş birliğiyle 24 Kasım Öğretmenler Günü için özel indirim kampanyası başlattı. Kampanya kapsamında 30 Kasım tarihine kadar öğretmenler ve bakanlık personeline seçili beyaz eşya, ankastre, televizyon, iklimlendirme ve küçük ev aletlerinde %10‑%25 arasında indirim sunuluyor. Katılım hakkı, bakanlığa bağlı resmi okullarda ve kurumlarda çalışan öğretmenler ile idari personellere veriliyor. Şirket yetkilileri, kampanyanın öğretmenlerin ev yaşamını teknolojiyle kolaylaştırmayı hedeflediğini belirtti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "4b7a28f0d38b",
-   "baslik": "Arçelik ve Beko'dan Öğretmenler Günü'ne özel kampanya",
-   "marka": "Arçelik",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-11-18T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/teknoloji/arcelik-ve-bekodan-ogretmenler-gunune-ozel-kampanya/705675",
-     "tarih": "2026-11-18T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Mall Report",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeTNpMjF3SjN3ZjNDUlZPYVhTNlpSM2R5NzN5ZGlBWURKNlZ6UGtUTWF2N1FfZXV4a0ZnYnNXeS02bC1xX2I3YzIxbEF1cDd4amJvUEVoV21aenBQRDJrMXg3dG5VUW5UdkxIUjRDOXV6YmJ1VzZDdmlmb0Job2s0SmhrTzllekE?oc=5",
-     "tarih": "2026-11-18T09:26:03+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Medya Gazete",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWNkMWJsWWE5WWlxRkd5LWR0eVZuQkZxOHdfNG5Zb2g3cWhCN0ZmOGQ1Y1BPdUcxRUdmSWJXMTdZWnRfYnFjNXRrTElvd3gwY3FURmNVQWpmTWdfZVhDbkRNWGZPMnRwcW9WUjZVWjdXSnNPMTJlalVMME9pNEJyUlhuN0djRVlsQjY3N1Z3OTB0WG8?oc=5",
-     "tarih": "2026-11-18T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Son Mühür Haber",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSXFWUFVLVXVxWUNyUVNwZ0lYM3pIdWNZTE90RDludk5yNFY0Z1lHYjMxS0xUX0psUC1vMWJwdW13cG54TnJYUnBvWjhud2Rodk9VQjFQWmJnVXNKaTdEV2xIMlNOTXVGZmVmdnVNcTFaeWEzeDA3c29NU2MxaXB2aGRjUXJLd1plSFpmT1puTzlpQQ?oc=5",
-     "tarih": "2026-11-19T08:34:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Kanal 46",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXJ6ZHpvdmFmRzdfaWFFeGxPWHIwUWhSX000WnlLMV9PXzl0MlNub3c2MllSeGpQLThfWEZEWnRWTTJIWHdaMGpxR3hqVlVVUDRlWjd1WE5IVjhZeFFXOXFLemw5UTlxZUd5VDZoREl0MkMxYTFOOXE3NU9seHQxZnE5OFowbXlYaVJzWjlRLU1SM25UaDB4Ym9hd1l0aTlxaVlEdmZvUVE4cnVZSmc?oc=5",
-     "tarih": "2026-11-19T09:47:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Milli Gazete",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNlJxYTA4cl85TG4yRExRZkFDR2Y5dDhLbVdKNXF6VWl1ZTRlSWtVU3dIdXhFdzJOaktUMUsySzVvQXJYcUpSN1Nwdlc3aEgxSWJ4c0ZSYk95MHRiRXIxa2VKSlRUSVlLeElUbjdYdFA3QmVvZW9sbHVOa3Zmcnppa1EwZl9ZWEpVdDJqNFlKSjh1ZEtHT3FhTlJMc0psc1pVb29fMGNrdEFDSWNCeUFVX1NPOWFGWE9NOFB6LVlKUXVoQU5hb2ow?oc=5",
-     "tarih": "2026-11-19T15:13:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/18/thumbs_b_c_af838edff81013df76bf75ffb9c4d568.jpg",
-   "yorum": "Arçelik ve Beko, Milli Eğitim Bakanlığı’nın “Eğitim Neferlerine Minnet” kampanyası kapsamında öğretmenler ve bakanlık personeline seçili ürünlerde yüzde 25’e varan indirim sundu. Kampanya, beyaz eşya, ankastre, televizyon, su sebili, iklimlendirme, klima ve havalandırma gibi ürünlerde yüzde 10, küçük ev aletlerinde ise yüzde 25 indirim sağlıyor ve 30 Kasım’a kadar geçerli. İndirimden yararlanmak isteyen öğretmenler, MEBBİS üzerinden doğrulama kodu alarak Arçelik ve Beko’nun belirttiği internet adreslerine kayıt formunu doldurmalı. İndirimler, markaların Türkiye genelindeki yetkili satıcıları ve online satış kanallarında uygulanacak. Milli Eğitim Bakanlığı Destek Hizmetleri Genel Müdürü Ömür Fatih Karakullukçu, kampanyanın öğretmenlerin emeklerine duyulan minneti göstermek amacıyla düzenlendiğini belirtti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
