@@ -1,7 +1,51 @@
 {
- "guncelleme": "2026-12-07T16:09:33.973444+00:00",
+ "guncelleme": "2026-12-08T05:23:48.624240+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "f9962626a268",
+   "baslik": "Bellek çiplerine yüzde 20 zam: Bilgisayar ve telefon fiyatlarında yeni risk",
+   "marka": "Gündem",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-12-08T04:41:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/bellek-ciplerine-yuzde-20-zam-bilgisayar-ve-telefon-fiyatlarinda-yeni-risk-haberi-850216",
+     "tarih": "2026-12-08T04:41:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/08/01-ana-gorsel-dnsb_cover.jpg",
+   "yorum": "Yapay zekâ yatırımlarının artırdığı talep nedeniyle bellek çipi fiyatları yükseliyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "0a08b903001c",
+   "baslik": "JPMorgan'dan TCMB için Mart tahmini",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-07T13:16:19+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/jpmorgan-dan-tcmb-icin-mart-tahmini-3796942",
+     "tarih": "2026-12-07T13:16:19+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/07/ver1796649422/3796942/jpg/1280x720",
+   "yorum": "JPMorgan’ın Fatih Akçelik imzasıyla yayımladığı rapora göre, Türkiye Cumhuriyet Merkez Bankası bir hafta vadeli repo ihalelerini geçici olarak durdurdu ve efektif fonlama maliyetini %36’dan %39’a yükseltti. Bu durum, likidite açığının TLREF oranını %37,9’a taşıması ve 300 baz puanlık bir sıkılaşma anlamına gelmesiyle ilişkilendirildi. Raporda, TCMB’nin şubat ayında repo ihalelerine yeniden başlayacağı ve Mart ayında faiz indirim döngüsüne dönülmesinin önünü açabileceği öngörülüyor. Ayrıca, TL mevduat stopajının düşürülmesi gibi ek önlemlerin gündeme gelebileceği belirtiliyor.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "f25a4d628737",
    "baslik": "JPMorgan Türkiye tahminini güncelledi: Faiz indirimi için yeni tarih verdi",
@@ -34,6 +78,46 @@
    "neden": "",
    "gundem": false,
    "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "c606de5e913d",
+   "baslik": "Daikin Türkiye Yetkili Servisler Zirvesi'ni KKTC'de gerçekleştirdi",
+   "marka": "Daikin",
+   "kategori": "iklim",
+   "oncelik": 3,
+   "tarih": "2026-12-07T09:06:36+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/genel/daikin-turkiye-yetkili-servisler-zirvesini-kktcde-gerceklestirdi/706068",
+     "tarih": "2026-12-07T09:06:36+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "www.yapi.com.tr",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1lUaFpXS0ZoaXdvN3JSeTVuamlpNDlMS2NveEhQeEZpMmM5cEpmNHlTbFlfMWNuY25CdmZPRlgyb1Ftd2d6RUtITjlXVGpUZERLQm9NSE44VTI3MzFid2tTdmVuMi1zY1MyMm0ybUdpejI4aUFuVXM3THExVzhZMi1RdFBoRVl2ZXduYXUtUC1wcVll?oc=5",
+     "tarih": "2026-12-07T10:32:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Cumhuriyet",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNE9FOUhTcXVKNngzcVNXWVJqY3c2SEk3dC1RWWR3ZGExTmlRd1JIX0EyMzd0eXFZQ3MzTzVqZDNrcWJnTWtlQ0FOem9Pck9iVDMwR1VvSkJmZEtZam1RNFVnenF0S19oTkhPMEJ3aGI2T3E3V051ZldxYWRXNkx1NXZvb0N1ODNpdXpCVXl0eHBJSEZEVHRiUFlNaVpCaHJoYzZ1TkhsUG4yVHItTjg4eGRWanZLQ0lU?oc=5",
+     "tarih": "2026-12-07T15:14:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTdsNFpwdFM1ZnlDdFdScjluNXFPejE1aVhFcXhYODZPaWlDRkZLVWJDLVhuTHJaRV9uMGN3UkFDWnFfWDIwZTBQdUU3bmdRNlNJT3lLaEJudE1zWWFXREN4MWUwclBvYWpDUzVIQ2h4Z1RWRjhqWDBpUDVBRU41TEwyMXROT3ZScjRyUDl6RW5VTjJlbFc4ZXhrZXNsRS0xU2c?oc=5",
+     "tarih": "2026-12-07T19:36:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/07/thumbs_b_c_3eceb90b9385c3643c243d067211d08b.jpg",
+   "yorum": "Daikin Türkiye, Kuzey Kıbrıs Türk Cumhuriyeti’nde düzenlediği Yetkili Servisler Zirvesi’nde yaklaşık 600 servis temsilcisini bir araya getirdi. Zirvede hizmet kalitesi, güven temelli iş ortaklıkları ve dijitalleşme vurgulandı. Şirket, servis ağının teknik yetkinliğini artırmak ve enerji verimliliğini korumak amacıyla eğitim programları sundu. Etkinlik, iklimlendirme sektöründeki dönüşüm ve müşteri beklentilerine uyum sağlama stratejilerini ortaya koydu.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -94,6 +178,18 @@
      "ad": "İşçi Haber",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWp2S0IxQUFDcDM4VlB6a3RRVF9OZ0d0RXZmeTlleHJkWEZjZWxpenA2LUNMUkRQMTU4ZjA1cEplbm1tb1JPenlkNVZDWlZ5WS1maDNiR3NTVENMM3k0RTVRenFvMW9uMUVleGFJNm5JMWRRVFBKdVRpWkdUNHhtcFVKRlM5SlhrdWNTcTJ1ek9sZGpyc0tidFRfSElkam1XWUdmYlByOHg?oc=5",
      "tarih": "2026-12-07T07:30:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Afyonhaberturk",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkkzbVNpU1R1RTVXX2Y2UWtlNUZ0bm9mSS05LU5JVy1aMkN6dldIRUdtaVRrMlNfbGxYTS05VHVPNE92blJkZlJhOEY0cDRaRDVQNUw4YjhnNkZWWF9EYjhjaEdTVXhrbjV1eE9FMTBYUjVYYmZMb0o0ZUlZdzJlaU1DQlY2Mi1oSThLaTlQUGRtYTRsTjhYcUJQaXhYNlRsTDRjcA?oc=5",
+     "tarih": "2026-12-07T09:43:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "724ege.com",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOemVQdzNiVVI5QmN6ODd6REZKLTlETDYzZlFCOXJuSTlOUW5zTThIWlR1aThMblRPMVZMUXBaMnZYWTk0VkpTRmNRbGcxZGhVbF9COUswVU1idVR0VUk0TFpRX2Q2OV9mNzBXU2ZFaFZaUzhTT08wS3Z4V1lvRFhPaGMyTnNHMlBLWmZJ?oc=5",
+     "tarih": "2026-12-08T05:00:00+00:00",
      "guvenilir": false
     }
    ],
