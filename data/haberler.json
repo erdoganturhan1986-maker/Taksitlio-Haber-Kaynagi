@@ -1,7 +1,79 @@
 {
- "guncelleme": "2026-12-09T02:53:22.221653+00:00",
+ "guncelleme": "2026-12-09T18:20:55.701041+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "20613dd88601",
+   "baslik": "Faiz indirimleri için bekleyiş uzayacak mı? 4 ekonomist tarih verdi",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-09T17:40:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/faiz-indirimleri-icin-bekleyis-uzayacak-mi-4-uzman-tarih-verdi-haberi-936481",
+     "tarih": "2026-12-09T17:40:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/09/faiz-indirimleri-icin-bekleyis-uzayacak-mi-4-ekonomist-tarih-verdi-c5k3_cover.jpg",
+   "yorum": "Erhan Aslanoğlu, Burak Arzova, Ali Ağaoğlu ve Hakan Kara, Merkez Bankası’nın yıl sonu faiz kararı öncesinde para politikasına ilişkin beklentilerini paylaştı ve faiz indirimlerinin ne zaman başlayabileceği konusunda tarih belirttiler.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "1a00e507e7da",
+   "baslik": "Yerli üretimin gücü, yerel perakende ile büyüyor",
+   "marka": "Gündem",
+   "kategori": "ev",
+   "oncelik": 2,
+   "tarih": "2026-12-09T13:35:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/sirketler/yerli-uretimin-gucu-yerel-perakende-ile-buyuyor-haberi-850439",
+     "tarih": "2026-12-09T13:35:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/09/whatsapp-image-2026-12-09-at-16-enb8_cover.jpg",
+   "yorum": "Reis Gıda, 9‑10 Aralık 2026 tarihlerinde İstanbul WOW Kongre Merkezi’nde düzenlenen Yerelİst İstanbul Yerel Marketler Buluşması ve Fuarı’na katıldı. Fuarda şirket, yerli üretimin desteklenmesi, sürdürülebilir tedarik zincirinin güçlendirilmesi ve uzun vadeli ticari ilişkilerin geliştirilmesi gibi konuları öncelik olarak belirtti. Etkinlik, yerel perakende sektörünün büyümesine ve yerli ürünlerin tüketicilere daha kolay ulaşmasına odaklandı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "b03bbf1f6bd8",
+   "baslik": "Piyasa Aralık'ta TCMB'den hamle beklemiyor",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-09T07:32:17+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/piyasa-aralik-ta-tcmb-den-hamle-beklemiyor-3797121",
+     "tarih": "2026-12-09T07:32:17+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/fed-den-bugun-ne-bekleniyor-3933557",
+     "tarih": "2026-12-09T09:35:05+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/09/ver1796801739/3797121/jpg/1280x720",
+   "yorum": "Bloomberg HT'nin anketine göre, Aralık ayı faiz kararında haftalık repo faizinin %36 seviyesinde sabit kalması bekleniyor. Katılımcıların 2027 sonu faiz tahminleri %27‑%32,5 arasında değişiyor ve ilk faiz indiriminin Mart 2027'de gerçekleşeceği öngörülüyor. Anket, haftalık repoya geçişin Ocak‑Şubat‑Mart aylarında başlayabileceğini gösteriyor.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "14dd66cda073",
    "baslik": "AVM’ler çözümü Z kuşağında arıyor",
@@ -161,6 +233,12 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVFhCQVphU3lTNmVNN0VYSGJhRXVqVWlaeE5DSmduWFhLWjd2MTBWTzdtTElvcEVFdjIxU0dKMVh5WFhGdzM2elZ4LWFNWHV6ZjIwaUpiakNHN0Ntek5pdWIzdFQzbWxtM0FRYzBGczd5VkNfMWZvVkpsblFaYWtmUVV5czVJUjdSU3dNNC03cWxibHJCNG1xaVYzNTlhcm41cHRqY2hyTFF1bEFUcHpMOG1mUdIBtgFBVV95cUxPU1d4Z0l6dWdPTEgybktuekhFbTNBV0FWS1NqUktwNWRtNVFUczBqcnJzUjhWWUdzUkxFTm9ENDlNZVE1RFhIeHpsMjFSeVpnaGJNVFpteDB1YWRoaFY4YlpsZm45NHRHUFowdUROUll3dHoybXhrZkE4Q253d1AyS3VoRk9tNWo1S3ZsVVFmNVNGbGRJWWtGc28xd25IRk1UVWw2V0hkaG9FREl4cU96RjJreFg5UQ?oc=5",
      "tarih": "2026-12-07T13:51:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Haber7",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkNWNFlzVWhPSWRhY0RSWWlkSE4tNzJyVG5hYWJQZUNmRTVjcnZSWERWd0swaXE4UmNfZllWUDdZaGFKcGNIQ2pkOU14V1VraEVNRlZtQXYzbDJQc2ZfN0pNbHNCQmtGTXgwcmhOT1ROOUdpM05GdldvcHIyem9pT25VSzVWYk5CX2FSSWlRQUJubGRqbW5SODNMMG1BejlnUVNEb1V4Q1R1S3dEMUZwUC03aEFNSEw4aGdWOF95YVREZ9IBtgFBVV95cUxPU1d4Z0l6dWdPTEgybktuekhFbTNBV0FWS1NqUktwNWRtNVFUczBqcnJzUjhWWUdzUkxFTm9ENDlNZVE1RFhIeHpsMjFSeVpnaGJNVFpteDB1YWRoaFY4YlpsZm45NHRHUFowdUROUll3dHoybXhrZkE4Q253d1AyS3VoRk9tNWo1S3ZsVVFmNVNGbGRJWWtGc28xd25IRk1UVWw2V0hkaG9FREl4cU96RjJreFg5UQ?oc=5",
+     "tarih": "2026-12-07T13:51:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/07/thumbs_b_c_3eceb90b9385c3643c243d067211d08b.jpg",
@@ -247,6 +325,12 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2V3SnhxT0tZdF9MeVUyeWs4T3p4VjJQTTJkMDlleUx1TFNJY0dWdWs4NFVaMU5lWDE0TWxRdzlLN2ZnTktmRjNUVW5KT01Ua0x1OVptTHNQTTV3cmRfWTJOaHoxUzRvRGtMdmhaTlRycmw4bjFTNW1qemtxUWZBSlBwelB2eEpEVEdTa0ZxeFVMTGpEOWRJNWMxdkhhMmx0QzA0QnZua3ZydlFialJISmNDVjR2c1psZ1lj0gG7AUFVX3lxTE1vZXdKeHFPS1l0X0x5VTJ5azhPenhWMlBNMmQwOWV5THVMU0ljR1Z1azg0VVoxTmVYMTRNbFF3OUs3ZmdOS2ZGM1RVbkpPTVRrTHU5Wm1Mc1BNNXdyZF9ZMk5oejFTNG9Ea0x2aFpOVHJybDhuMVM1bWp6a3FRZkFKUHB6UHZ4SkRUR1NrRnF4VUxMakQ5ZEk1YzF2SGEybHRDMDRCdm5rdnJ2UWJqUkhKY0NWNHZzWmxnWWM?oc=5",
      "tarih": "2026-12-07T07:21:15+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Uşak Haber Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHdQZ1ZJQXM0WjVIRjRldjJiSFdaN0h2WEZJdHhjZmM4UUZEOVprWGpOTUFmYkF4MWhKMU42NjFMOGo2WHZWVExnZWpNQzRtYzJUX09PdXdaRGN3cEtFMWwxSGlNQnEtOHUtOUc4c1JmenlLQ2tlVFlHLU50LU12bG5OOXB5ZnpkZms2LTlOYm1iRS1may1nbFFib2JVZw?oc=5",
+     "tarih": "2026-12-08T09:00:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://cdn.iha.com.tr/Contents/images/2026/12/07/20261207aw848481-0.jpg",
@@ -298,6 +382,28 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "5c58622705b1",
+   "baslik": "Düğün hazırlığı yapanlar dikkat! Beyaz eşyadaki o gizli etiket ve kurulum oyunu deşifre oldu...",
+   "marka": "Sektör: beyaz eşya",
+   "kategori": "beyaz",
+   "oncelik": 2,
+   "tarih": "2026-12-05T04:06:16+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Sabah",
+     "url": "https://www.sabah.com.tr/trend/galeri/magazin/dugun-hazirligi-yapanlar-dikkat-beyaz-esyadaki-o-gizli-etiket-ve-kurulum-oyunu-desifre-oldu",
+     "tarih": "2026-12-05T04:06:16+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://iasbh.tmgrup.com.tr/961989/1200/675/0/0/1253/705?u=https://isbh.tmgrup.com.tr/sb/album/2026/12/05/dugun-hazirligi-yapanlar-dikkat-beyaz-esyadaki-o-gizli-etiket-ve-kurulum-oyunu-desifre-oldu-1796443374765.jpg",
+   "yorum": "Mevlüt Tezel, beyaz eşya ve elektrikli ev aletleri sektöründeki fiyatlandırma uygulamalarını incelerken temel beyaz eşyaların ortalama 165 bin‑260 bin TL, ek cihazlarla birlikte 300 bin TL’nin üzerine çıkabileceğini belirtti; fiyatların büyük ölçüde üreticilerin belirlediğini ve Rekabet Kurumu’nun yürüttüğü soruşturmanın yakında sonuçlanacağını vurguladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -1457,6 +1563,18 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHhYWXY4YjFLVTJub09tV1Y1ZU94eDJsVmthSTBMMTh0UEFhM0xDeWZwVDFIYVY3TElDcjZlZ2hWVHNhYWxnX2lBa3p5cUlsQXQ3VnJuN1c0T2xLYXhTc25uNjVETUNoUXNLVHN1cUpMNWdZcmRuUjlDeUsxQmlCSFdfbnFESHZsUVR5Z3hySkJkenh2LUVjOXRHMGlyQU56RkxaT1d3NGxUQQ?oc=5",
      "tarih": "2026-12-01T08:08:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "https://www.buyuksehirarena.com/",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNnN1Z1c2TFFrU2p0WkU3SlliZ0dYaXM0b3dXNUlIcHgyU1Z3elp2VUFIRTRIY3JnbVFaeXFTYzFtZ19uRzRuTUl2UTd6VDlqX2ZIYV9KdTNNanVWTDNmaTAxa1hzaTZSbV9PVzBVY2U5Y3RQRi04NGFmUHhkRFVLMWlGV3FzaHNCa3VXWEdkSmVWVjlVNjM4ZGlzZHVOYmpwYXFtc1BHSmU?oc=5",
+     "tarih": "2026-12-01T08:15:58+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Tirebolu Haber",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlJwVm5jSmk0d0dXbTZzeWllckhiLWZ3MGQ1bnozSjdsd2ctLXhweHBwTjg2S0IwU2tnSm5QVFVWNXZPdGN3a180Y3JNMTFEVWdwMHNjRy1MMWRZV2xjNWQ5Rk5pNG1zRFZzOWVKd2ZfNWpzcHU3dkpWZzB6TjdMcVdyVEoxS0h1M0RkempZckktSEE?oc=5",
+     "tarih": "2026-12-01T10:01:04+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://im.haberturk.com/l/2026/12/01/ver1796140493/3931582/jpg/1200x628",
@@ -2595,6 +2713,12 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1veUd3bnF2ajYxQ2RhS2RQbHEzQ2JtOUR4RU9TcDdmUXY5RFkzdVFuQU0wYktxcGw2N2NOVHpqUERud2t1ZmV1MWZZYjFJc1pNNzJ4eFgzb21oRzRHTmxGU1hOQjBvckpVM2hrMlM1cw?oc=5",
      "tarih": "2026-11-26T14:02:57+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "DHA | Demirören Haber Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDktanoyTFVCTDFLMGxPLUVtWk1kN3lhMnVEOFNEMmU3MHNOM1Fwbld4Ymd1Y2pnVXNHUElrWmNvaHF2a2xreFJvOXBBcWgzdXFiUjZFaUdVNFBYYkFkV3FUVFVCb1Y3V3pXVEZpMGFhY2NQbUd3VERtejVGXzloeHdSQmltR09GYWcwQmdaQWdWcGxqYUpjVkM1cGZ3YlFFazkw?oc=5",
+     "tarih": "2026-11-26T12:29:45+00:00",
+     "guvenilir": true
     }
    ],
    "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/26/thumbs_b_c_7d22ad21aedc34ac6dae88113a5fd80b.jpg",
@@ -3233,6 +3357,166 @@
    ],
    "gorsel": "https://geoim.bloomberght.com/l/2026/11/24/ver1795504093/3795523/jpg/1280x720",
    "yorum": "Türkiye İstatistik Kurumu, Kasım ayına ilişkin hizmet, perakende ticaret ve inşaat güven endekslerini açıkladı. Perakende ticaret güven endeksi yüzde 0,9 artarak 113,6 seviyesine yükseldi, hizmet sektörü yüzde 0,6 artışla 109,9, inşaat sektörü ise yüzde 3,8 düşüşle 80,2 oldu. Perakende sektöründe son üç aylık dönemde iş hacmi‑satışlar yüzde 0,7 artarken, mevcut mal stok seviyesi yüzde 0,2 azaldı ve gelecek üç aylık dönemde iş hacmi‑satış beklentisi yüzde 3,5 artış gösterdi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "b778b8c3fd3d",
+   "baslik": "TMSF'den Mondi Mobilya kararı: Yüzde 100 payları satışa çıkarıldı",
+   "marka": "Sektör: mobilya",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-11-24T06:14:39+00:00",
+   "kaynaklar": [
+    {
+     "ad": "CNBC-e",
+     "url": "https://www.cnbce.com/haberler/tmsfden-mondi-mobilya-karari-yuzde-100-paylari-satisa-cikarildi-h42487",
+     "tarih": "2026-11-24T06:14:39+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Sözcü Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUpTMlEyTWIydXF5bGNXSW9sNEUtTC15YWlNVWpieXdNTG5MeFlTdDJZZ3hVaklJRHdPYUplX2ExdGFubjUwZFk2Yzk0R0lLeWxZN2w3cnVUdDlndmtXYlJwMF9SVHhBX2lxWXBkRzNwYWJ3dXJXVkdsSGZXeWZpVU5yc0FSVmc?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSVQ5ek5HLUhzLThTb2prUUVjSDRyTmR2cW81bmNValVKRHdPbnVKZVJVVnhGZWN4cnp3eXNaUW5zMWVxMVBPRUhwWmVIQktBQlJHTWhCN1VEdG1nZjhPcXBOT0RRVVVYNkR6eVpyNFdLYkNOVmppNGtnWmRWNVJKWWVYaDFDa3F5dzlyMWl1MWpPeU9sTkxmZG95T3lYaEozaF85NkVlcXBvNUlaQndpd0ZacXNoUlBEZVZwRmNCcmpzNjN2eGZTOFQ2SC1tbEx2YzJrZ3B3UHFid1dxX2dF?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Diken",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lZnpGbF9wdWU4blFsODVfcWpYUWNCZWhGVE1oMk5nWXNGcy1WLUZUeEhPMWFjdW9CbnUtNVNLZHdkeWdxbG9rWUticVdRQTdzeXl1SzEtRGVTMlN0QzRQM1l2ZmZxM0FMX3hVUVNpM1RpZw?oc=5",
+     "tarih": "2026-11-24T07:07:04+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Gerçek Gündem",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOEVLeE9TNkdjeXpsdnUyak5CUC05NEJGQmI5eEJaMVZROGpsdl9DbnIxSUNhY1FUOWFDbXpwcFJBakZaay15VEdNY2NZdFN6emY1R2o2aGZwdTI1bXJWS3hJRFUtQ1dwcHpZMFV6cFh2aFdiV2JTOUlHajU2a2ZhZGdZcndnbjNDcG12Sm81VFBFcmI5dHF0MEZWQTJmMjcta1l4UFlJcTZCV21sUDJIUW5FTzY3eEhiRHRUb0xWMk9uTTZXNDlF?oc=5",
+     "tarih": "2026-11-24T07:18:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41OTFtYmVXLVJhUDJERTRndHN4Y19FYmtEWVZoTlVDdTlIZ2dlM3kwdmk5RWpVaDM4aGZ2MmdSeTJsZjNBRG5jRXJpTElYMVpDU2NHdGpyZVljaFVMTmhNTDJWZkNFQVRDZnRWcFRza0lpSnZweHNyVFBWTjc?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Forbes Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVZ4QWFhdDhWLTNaVm1Ca0xyODdjWUJaTlFjMW95dXQ4MFRyVHJSQWdmMG16WkFwakhtVzJWbnREX3JnczhpVWp6a1o0RlB3Qnlfb3l2TjRqZEduNDBHZmtLMTdNY0dTS25KUF8wSXZHbEk3aVZQTGptaEhGcG8xbDJtQUlBU0FZTzV1X2hadl8xT2RlbDY5b0NBZnh0M0tGVDZ1SGpwcHZQQnJZ?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Notbir",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzVTckJFMlI0c3dCajlZYTVPR05wc19XVUo2TXN3YS1LeENwVU5HOHgwU3lzUE1PWHZwT2pxMWpsXzN2ZUJyem1KR0JvcC0zNDMxbUtDNjFXTVdLeXRvUldiOGk2eXpiQzRqOHY3VUxsbzI0LXN2ZFdRcm9PWE93UmtfbmpmemNuUFo1Z0ZRUC1FTl9hQUw2eS1sb0sxdHdhM2h6NjNKUmdDdw?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Onedio",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUEczUFFsR0ZlOWRDbnNTd1ZkRWNmY2FPZzF0T3RVY0hORTNPX292N2FNdVd5NWZKcTlIN1F3d3lPSGlmRkQyTm42b2kzZE95dDRxZVpLbkNMa1JlZjBWbC1WZXd2TlV6S2xSOFN4VkdXSVBIWkkzMnBuQk9TM0hIY1hSZ3c2NERoQVRPS19OQTJ4N3VCUnUyMzNiQUFGYjR4c1pQZDhIVUxHT1RyUmUtb3hLUHJFM2FNQlc1RnNLeFN4QQ?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Medyaradar",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTG1wN0NYX3N3Q2VRUi1LRHhOd0lMMHo5aF9iVllxVWlINkU5UldvZVhjNW9KR21PdXZpRS1pd2taekstMktTaWQ5QUNFakphWDNoeU4xZ3RHX2FEVm51Qm5kZlBvcDZMeUFBeUxfMHVtU09UUmhRMDNKZDJuVFdtN0dINU5hRnVyelo1YmxpclAzMEpLbVlBRU90VWdOa09tODFwYnBGQ2pjWDF0WUk0RGhJc24xRm8?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Velev",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNEJBV19ucF9RZVlxOWtnRk5yTnVvYW9LalctWkVuZXJ4N0toSHYwSnF4THRpRlh0cGNhTmhHOU9fSnpzZTR2YngwY0dGeXBMcC0zZk4wNHlDeVNYcXA4Q01rbGxTYnROdnNWRkJ6T2hzMXhtTjc3LXd6dnllMTJIT2JJb3FxTWg3d0JxT19ROHNvX1ZHeXNOOVlucC1udw?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Kocaeli Barış Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjMyMHhjT0FmcWVPUUhvQ05qWWF0VnRVYVduME85enlyb3ZyNHdfbm14dWFTNXhFdmVzcVR1bi1PbkZhMEpnMDNNYXJRRW1iSi1sVU5sU1ZrYlJTSTZUVU5ENGVWRVpXLVNleGpmNUdYTVZCbzNYcXNaNHp4dDB2d2NnWERmNG5SbmUzbUxXT2xSMFFtX2VoU2VaRTBvb0xDOGgzR002eE1nREM0dHQ1ZUttdXZNUWM?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Son Dakika",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWWJZTTVSaThrbDdBV2VyY05fTlZocUlzdEt6Q0N1QURqblhmdXptSWo0cFI2X0dfeDVjcHJxa0ZNV19Jb2NqdVRaMV9XRGlQZldhdE1RZ0FSN3RnTk1jOEdGV2ctUU00VkdseEhnRlozaWNOU0xJZ1ViTWdfYlJENkpWX0xyTmNtb3dDQjNvb01Za2ljbXRuV2tXdTg5eXJ5dWfSAZwBQVVfeXFMUC1Xb3JXOEFwdjNudG5ndGs5X2w1THlLcDN0bzd6X0RNc2ZLNjliWVk4NGNqX0M2MGlMNTVtRnRhbFlZak01LWJQSm85VE1wd21MUFQ4VkUwWjBfSUFQT01KZTBrQTdOQ2lWMV9VY085SWF5Z1lzVlY0M1d6ajQtbkVyME5WWGhHTHEwNnl2RDIwTWowV0JBVGU3Zk4x?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Nefes Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90OEpZeVVGQTg2bWRDbFRJQlFtbDNUR3NVamozTE1HaTYwZ1ZCd2JfZUxOQjZhREFIdW0yUVVjY1NENkdIMWtaZ2NDTGZ1RlphUERPSzZ3eXhEc3lYeUhicWUyemNsSEhxLVN5UmY3Wm5GUzd2RDNzOF9ySU0?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Milli Gazete",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR2tRRUhvQUNtYzFWYTRVSWdBcF9SaTZWOUpXVlVvdmlSdDhGX2l5YjRBYXhOMXg3ZjdRVDVTNWZ4SDB0cEpfbDIzUjNUWUZIQy1DRmwwLWtZUTFweGJ2REVoUVdSRlR5QWNYeXEyLUlBazJyeE5GNDBqRGJmd2ZTb1dzb3prMHJRUnNoaEhlYWJmOEI5TXBmbUxnMm5HVG4wQW8wUWpsaw?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Turkish Post Haber",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWW53Vm1CbkFoV1g2emgyN2lrbXhwMl9tZVNfVHlSVm01NXNNM0FicmNGRVpVZ3BVOTB2V2VBT215c2xwcDVPdmduWDRfbjdCTWhvandwY2k4MVE2LUZvT3hiQklrLXJjRmZtUWszQ2xjTnVNS1htclo0eHpQYkM0bElWajFSdGs?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber TR",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUZrZDJKc3dEWnFTOVcwSkg5SlVseVhVN2x1dmtLYkJFQms2U2hWX29ZS3pWbzByZVNubG1wd2pXVnV5Rjg2QnRGT2ZLdnVaN3RjbjNXNHRXX1c1dXcyQUptbnFjeEc3VmYwSC1rc1JtRjN0aGV5YlRGYUxReWNJR2lzNnM?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "kayserihaber.com",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMkhFSHZTcHlBaU9GQTY2WGNyVV8td043VmNleUhwMGF3bTd0aFBjM2o1TU1Vdk1FazZEc2h2eDc5VTFqRnNMY2FqcDc4NTlOWm5qWWNraDJ6aUI2ZXJyY0JwMEVtNlhBY3pYdl9pUG9SLWpSTk0wMHgwZnRfQ0ZyWEV3c3Rsa0EzblRVYll0Yw?oc=5",
+     "tarih": "2026-11-24T08:02:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Kayseri Anadolu Haber",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXBPa3B1ZkZBRnpadEYtRWRROENuT3pyaFJBUmZ1Y3hSanNEcEVVMnV6Wlp4ZVh0aUtmQnZPenUzMHNrMzFsNGNReGEtTktLeFI4cWpOUnRmb0dHYnM5WE1xMUFPeEgwNUZ6aERHblJxdGlsQzFuaWdneE5HLUFaRHFLWHg1Q18tRWNtS2xwbWRXazFUUF83Mw?oc=5",
+     "tarih": "2026-11-24T08:22:28+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Adapazarı Akşam Haberleri Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWZndmtPR0MzNHF6Q3JuVEk0VW1IZDd0bE9oNWtlR2NSWVNXOXdHdmk3Vk1tdnBWWjVjQTF6Y1NiV3ZNRHQyUGR3NEJmU2YyckpSTjFDNkw3Mm92UXdFdEs0N3hTUGZRdG4tbFZLZVVSNEJtX3BXN3hfSzdCU2pCOTVvbmU1ZS01SjM1YXo1U1dibDFxbDdPWHdkbE9aTHYyaVhIN1U5bVlvb2RLbHFGbjc4QWfSAboBQVVfeXFMTkxXOUpFekNhSVhRWTNNNGp4RGl0RUhiandRUUY3OUIxTWpiSGxnRjg5clNCSmtSdlplTVFoZ3pURFNXT1UxYjh4cHBnemFVTFkxUGZmZWdibGZPYTctNmFtUHlyZzVQNW5vNm5xUExTV0tkRFljUTVZSEpSSTg5eGowSXAwaGZubVFIUjE5TzRMeHp6dzR5TTllbzhQREQ3MGNrbGpGRUlTWlZxaXk4WHpjcDhSS21sNmh3?oc=5",
+     "tarih": "2026-11-24T10:56:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ensonhaber",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVWZ6QjBHRXVMLUhVREVXYU5WZjY3TDNmUEVpeGNmX000SnpMM2hMZkZCTDBDNGp3QkVrcHRybUF1ZExYSk5nLXlySTZJdlFBcm1fQlRoVkgtTDEzRFdyQmN5RDNzM2c4bXg4cVc0ZGsyQlRqWWZJclZhNjR4M1RieXJDWV9ZR3lIcjJSZDdwT2ZXd0VVU0d1S2gtYmlMdw?oc=5",
+     "tarih": "2026-11-25T06:30:35+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberiniz",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUF9neE9BODJDS3hXQzhUMERpUUJFZ25RYnhZaUpTTmxWMTVPc0p3RklHMzFCWGZFaWt5LWdMZG04SHFjdW1jTjR0UjI3RW45THZlLWFWME9mY0FkQ0l0cWJXeUdXTWNXYmRQa2t0Q3dkSG1uamVmWVJZMEs4bVY4YnBCRzZVRWMwbmJvVFJaUGNDdzgxdkNQNy1Qc1dqZWt5SWtV?oc=5",
+     "tarih": "2026-11-25T07:23:07+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Cumhuriyet",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcS1oTXg2TDlzNmRjcllXTGZSUGpyNUh5d0g3bTZVMS1CQ3pqb1JXYzk1ZWRJVV9qWjQ1UXFscDdBS2lFNHdiSzZmQ25tNjZoUG9xOWNWWldZeF9hLXBxV2JpMTdEelhKS0o0N1lXRzdpRkJXM0VsUmltNGtTeDI2em5lSDVDMU5JZVF2V1o4N3pwREdxZzJLa2cxUGtYalY1dERpcXN2XzdNcWhxaU0zWWZjRXVEV1E?oc=5",
+     "tarih": "2026-11-25T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yenigün Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcU43eUtMT0lhZU1MSTZ4aWVRc19yMk1wRGhkcXdTX2FScV9yY2hxbElUTVRpV3JhbTV6UFlUOU5Td2g4eE8wMDRZRE5icTZ5UFNVVmRaLWpGaWoybHI0LUlLRGlKQlJxTnF2SDJEdHZiQ0tCZG1rY1VyMURpeVpVOHVkUXE1WTk1eDctMlRBVW0tWUpkTHYtTTJpSW05eWxXQm5SYVV5bw?oc=5",
+     "tarih": "2026-11-25T08:00:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/11/24/tmsfden-mondi-mobilya-karari-yuzde-100-paylari-satisa-cikarildi-2v1t.jpg",
+   "yorum": "TMSF, Mondi Mobilya’nın hazine mülkiyetindeki yüzde 100 hissesini 2,4 milyar TL tutarındaki bedelle 1‑2 Şubat 2027 tarihleri arasında gerçekleşecek ihaleye çıkaracağını duyurdu; 30 milyon payın her biri 1 TL nominal değerinde olacak ve teminat 120 milyon TL olarak belirlendi.",
    "neden": "",
    "gundem": false,
    "onem": 3,
@@ -4401,106 +4685,6 @@
    ],
    "gorsel": "https://image.dha.com.tr/i/dha/75/0x0/6b003c45f847d0e09f4f3dcc.jpg",
    "yorum": "Teknosa, düzenlediği GG Arena by Teknosa League of Legends turnuvasının ikinci sezonunda final maçını 28 Kasım’da ESA Espor Arena’da gerçekleştirecek. Finale katılan takımlar ücretsiz giriş yapabilecek ve şampiyonluk ödülü olarak 250.000 TL değerinde Teknosa hediye çeki verilecek. Etkinlik, genç tüketicilere ve oyun tutkunlarına markanın ürün ve kampanyalarını tanıtma fırsatı sunuyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "c0a6d377fc5d",
-   "baslik": "Arçelik'ten yapay zeka destekli yeni Imperium Mini LED televizyon serisi",
-   "marka": "Arçelik",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-19T17:38:51+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/teknoloji/arcelikten-yapay-zeka-destekli-yeni-imperium-mini-led-televizyon-serisi/705711",
-     "tarih": "2026-11-19T17:38:51+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQall2SE1iSUs2dUhMZUh6dFhuaDJjdUlsT0ZTdkMtZWhncU03SU9zZXh1MFBpQm1VLUpxNWY3Rl9yb3pZR2l5aU81WWo3YjNXY0duVEN0b1NCWEVoN2lKbUFjTjRHSllQaWJ0Nk52aDJUd1hsYkY5eThmc21vend1REVqMy1EMTJETU1iQVNPaGc4QUZpc19JRXptR3ZRd3dCejFqc2JkWkNRZUZwT2JxLUtfZXI3VF9Q?oc=5",
-     "tarih": "2026-11-20T09:56:23+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/19/thumbs_b_c_7ba018e30c0630c16f7a03142441c38d.jpg",
-   "yorum": "Arçelik, 65 ve 75 inç boyutlarında yapay zeka destekli Imperium Mini LED televizyon serisini tanıttı. Yeni modeller, yüksek parlaklık, gelişmiş kontrast ve 4K 144 Hz yenileme hızı gibi özelliklerle oyun performansını artırıyor. Yapay zeka, görüntü ve ses ayarlarını içeriğe göre otomatik olarak optimize ediyor. Dolby Atmos ses desteği ve HDR10+ Adaptive gibi teknolojiler de seride bulunuyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "2694c6e6dd99",
-   "baslik": "Bonus Kredi Kartı Programı DenizBank iş birliğine ilişkin bilgilendirme",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-19T11:06:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/sektorler/bonus-kredi-karti-programi-denizbank-is-birligine-iliskin-bilgilendirme-haberi-848202",
-     "tarih": "2026-11-19T11:06:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/11/19/yeni-proje-2026-11-19t141026-siae_cover.jpg",
-   "yorum": "Garanti BBVA ile DenizBank arasındaki Bonus Kredi Kartı Programı 6 Aralık 2026’da sona erecek.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "d63d8342fbe3",
-   "baslik": "Ticaret Bakanlığı e-ticaret platformlarını yasaklı ürünlerin yeniden satışı konusunda uyardı",
-   "marka": "Gündem",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-19T08:15:19+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-e-ticaret-platformlarini-yasakli-urunlerin-yeniden-satisi-konusunda-uyardi/4130135",
-     "tarih": "2026-11-19T08:15:19+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/ticaret-bakanligi-ndan-e-ticaret-platformlari-icin-yasakli-urun-satisi-uyarisi-3928568",
-     "tarih": "2026-11-19T13:32:17+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/19/thumbs_b_c_e4b0aaee0a93a41b5300c1e22d5004a3.jpg",
-   "yorum": "Ticaret Bakanlığı, e‑ticaret platformlarını yasaklı ürünlerin yeniden satışı konusunda uyardı. Bakanlık, bu tür ürünlerin internet üzerinden tekrar satışının yasalara aykırı olduğunu belirtti ve platformların gerekli önlemleri almasını istedi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "7ed2125c4516",
-   "baslik": "Yeni mobilya alma devri kapanıyor! Eskinin modası yeniden evlere dönüyor",
-   "marka": "Sektör: mobilya",
-   "kategori": "mobilya",
-   "oncelik": 3,
-   "tarih": "2026-11-19T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Sabah",
-     "url": "https://www.sabah.com.tr/yasam/yeni-mobilya-alma-devri-kapaniyor-evlerin-yeni-gozdesi-ikinci-el-esyalar-7704936",
-     "tarih": "2026-11-19T08:00:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://iasbh.tmgrup.com.tr/b9a908/1200/675/9/0/1200/669?u=https://isbh.tmgrup.com.tr/sbh/2026/11/19/yeni-mobilya-alma-devri-kapaniyor-evlerin-yeni-gozdesi-ikinci-el-esyalar-1795067264666.jpg",
-   "yorum": "Yeni mobilya alma devri sona eriyor ve eski mobilya tasarımlarının yeniden popülerleştiği belirtiliyor.",
    "neden": "",
    "gundem": false,
    "onem": 2,
