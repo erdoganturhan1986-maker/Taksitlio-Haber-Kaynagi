@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-08T17:07:20.133471+00:00",
+ "guncelleme": "2026-12-09T02:53:22.221653+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "14dd66cda073",
+   "baslik": "AVM’ler çözümü Z kuşağında arıyor",
+   "marka": "Gündem",
+   "kategori": "ev",
+   "oncelik": 2,
+   "tarih": "2026-12-08T21:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/sektorler/avmler-cozumu-z-kusaginda-ariyor-haberi-850316",
+     "tarih": "2026-12-08T21:00:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/08/w1-hb4d_cover.jpg",
+   "yorum": "Ticaret Bakan Yardımcısı Mahmut Gürcan, alışveriş merkezlerinin Z kuşağının harcama alışkanlıklarını yeniden kazanmak için stratejiler geliştirdiğini belirtti. Sektör, genç tüketicilerin AVM'lerde geçirdiği süreyi artırmaya ve orta sınıf krizini aşmaya odaklanıyor. Bu yaklaşım, perakende sektörünün gelecekteki büyüme ve müşteri çekme planlarını şekillendirecek.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "f9d9fd3250b5",
    "baslik": "Ercan Sarıkaya: \"Asgari ücretin artmasıyla birlikte iğneden ipliğe birçok şeye zam gelecek\" Kayseri Mobilyacılar Odası Başkanı Ercan Sarıkaya: \"İstikbal ve Bellona ucuza satıldı\"",
@@ -132,6 +154,12 @@
      "ad": "Dosya Haber",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTdsNFpwdFM1ZnlDdFdScjluNXFPejE1aVhFcXhYODZPaWlDRkZLVWJDLVhuTHJaRV9uMGN3UkFDWnFfWDIwZTBQdUU3bmdRNlNJT3lLaEJudE1zWWFXREN4MWUwclBvYWpDUzVIQ2h4Z1RWRjhqWDBpUDVBRU41TEwyMXROT3ZScjRyUDl6RW5VTjJlbFc4ZXhrZXNsRS0xU2c?oc=5",
      "tarih": "2026-12-07T19:36:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber 7",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVFhCQVphU3lTNmVNN0VYSGJhRXVqVWlaeE5DSmduWFhLWjd2MTBWTzdtTElvcEVFdjIxU0dKMVh5WFhGdzM2elZ4LWFNWHV6ZjIwaUpiakNHN0Ntek5pdWIzdFQzbWxtM0FRYzBGczd5VkNfMWZvVkpsblFaYWtmUVV5czVJUjdSU3dNNC03cWxibHJCNG1xaVYzNTlhcm41cHRqY2hyTFF1bEFUcHpMOG1mUdIBtgFBVV95cUxPU1d4Z0l6dWdPTEgybktuekhFbTNBV0FWS1NqUktwNWRtNVFUczBqcnJzUjhWWUdzUkxFTm9ENDlNZVE1RFhIeHpsMjFSeVpnaGJNVFpteDB1YWRoaFY4YlpsZm45NHRHUFowdUROUll3dHoybXhrZkE4Q253d1AyS3VoRk9tNWo1S3ZsVVFmNVNGbGRJWWtGc28xd25IRk1UVWw2V0hkaG9FREl4cU96RjJreFg5UQ?oc=5",
+     "tarih": "2026-12-07T13:51:00+00:00",
      "guvenilir": false
     }
    ],
@@ -454,6 +482,64 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "cab6261aa36b",
+   "baslik": "Bosch ve Siemens üreticisine satış fiyatı soruşturması",
+   "marka": "BSH",
+   "kategori": "beyaz",
+   "oncelik": 2,
+   "tarih": "2026-12-02T12:40:23+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Sözcü Gazetesi",
+     "url": "https://www.sozcu.com.tr/bosch-ve-siemens-ureticisine-satis-fiyati-sorusturmasi-p386182",
+     "tarih": "2026-12-02T12:40:23+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGdQY25uaFMwTzdqUFQySFU0MUR4WlV1cjBZbTFFcVc4YUM0Z2E0RWlqdnJvTXVfM3lEOFRJLV85TDFUQVc0aHRXXzFrVjJCa3ZmRjVlVFo0ZW5rbVdZMG5Pd1h2LVo4RTRnZmgtbXdMTEZRVTBrV1NkNEIwdG5ZUDNweE45OHFOU0Q4anNJQ0NpQQ?oc=5",
+     "tarih": "2026-12-02T12:44:14+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Memurlar.Net",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWVUN0s4anl2UFVqVkF0YXFCeUpmRGh3dVFGSmxhZTQ4RlRITzZSOG51R3RkQ2tJb01WUHhZYU5RVHdUaGhnaUlzSmtXYzZ1cUFHOXBsN2NYVk9yTVpLT0xyb2VHQk9KQnIwVGhYVElQZEJWQk9ZNlY2Ung5cW5JdG5fSVBrczE3YVVoZFFtR2dpUk9XZnlHRVFFRXd2NWZ5YjdEeUtB0gGuAUFVX3lxTFBzeEhEeEVpT0MxNk5FdERPOGhHQUQtMjJKUmgwWWs5QzBKTHdROGh0TWNJOE03SnFaNDN0bC1EU1dtRUhzSml1QTdXdmVyT0lNWDExbW5GbjlkVmw1WFRnWjVPcjBFODlvNkROdmhHZTJzYk1wdmlYa1Zpa25MYW9jS3hOajlXWmpzWU5BdjFNUXhiQ3ZvaldnLUhobjNKSW1rXzk4RTR1cHJNa1lUUQ?oc=5",
+     "tarih": "2026-12-02T13:12:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Diken",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XT3JjdURSTTJwSVFtamJIaTJPMHRPTm1yLXpxV05vQ0FpTmtOM2lQNFRkaUxGWGRBdTBtWmVuaEliajY1RFg5ZVg5OEZVUGNUNFhsVV81UFhHdXVsQ2x4R01aS2N4TG9EMWhseGZXY0c3cEFlNXc?oc=5",
+     "tarih": "2026-12-02T13:26:22+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Üreten Ankara",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3FXZFdza0d6Sm1kQUdHNW5USVRySElGNXhxdW1GZVpjMjRoUERQcGJ0bVVGRUxGWmMybFBteDFNZVI2LUpaQ0NRQmpQRi1sTWNrQVhybThtaFJ6cFlSNU9qNVB0MkZkNmpQY1h0U0FYM0Z1bW1QM3dPX1ZxMjFiYWhYaGgxcjZ4Y0VwREZ3MFN0VktQ?oc=5",
+     "tarih": "2026-12-02T16:13:56+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "ShiftDelete.Net",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OY0VNQUtfLS1oS1h2TVJaTjVOWFZTR05PcDRXa3JOVERmTmJtd2VNOTlmY1d0Um4tWGZIc0Z6RFhzdGJoRXBENl9TbE9kY1hPRlplOHhpVDc0b2tYZFFIeXNTOVFYeDU4TTdzNzR5TFE2VTRmdWlfaA?oc=5",
+     "tarih": "2026-12-02T16:44:54+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "BankaVitrini",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXdld0ZWZFZkbHJmU0d6Zmg5ejhTM2lSczFEeUI2VWdySTdXMTc4R0FVVERzbHJ4TjBIWkVHN0RuX0pXdkV6cXFRQ0x0QXNvY29tTDFtNG9YU0ltbFhiYlJjWDJOV2JucTkxYWpQMEhhS2t3aV83VWhzRVRwRmhrcnNn?oc=5",
+     "tarih": "2026-12-02T20:33:34+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/589jpg-2rqFnlO-TU2QGPa2l4nSyA.jpg?w=1270&h=675&mode=crop&scale=both",
+   "yorum": "Rekabet Kurumu, BSH ve Çetinler hakkında ürün sağladıkları mağazaların satış fiyatlarına müdahale ettikleri iddiasıyla soruşturma başlattı. İnceleme, mağazaların kendi fiyatlarını belirleme ve indirim sunma imkanlarının kısıtlanıp kısıtlanmadığını araştıracak. BSH, Bosch, Siemens, Profilo ve Gaggenau markalarıyla Türkiye genelinde yaklaşık 3.500 bayiye ulaşırken, Çetinler ise Electrolux ve Relux markalarının distribütörlüğünü yapıyor. Soruşturma sonucunda ihlal tespit edilirse fiyat rekabetinin güçlenmesi ve tüketicilerin daha uygun fiyatlarla beyaz eşya alabilmesi hedefleniyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -983,6 +1069,12 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVFdzUnJ0S2h3M2VSTk5NTjQxNzhxaVZMQ294dWVSUzIwSGNJOFdhRVNjY3lIZVlsTnBHX2xtUlpTMU5Nd0hsWFpiT2VaLXJyWUU2QlFqdW44MHRTTmxYcWpNdm55X0lTdE9lODlGTUFtWTk0YUFneDgzTk1fS3RqV1JoTFZQUmNkTUJtVUxVd2xxalU?oc=5",
      "tarih": "2026-12-02T11:28:13+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "İstanbul Ticaret Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekw3MW1GLURTRWxtRGdyZTVWeTJFamN1dDFKUXFQbEVSQ21VU3YtWFU3Q2pRMmQzOHFnU3UtN05scWFyMFM4WUNsaURxZW1kZ3l2aXA2TkJmaFFFTnJhMjh0S3BLSlR2MnE3LXhyODVhWmJ5bi1VaXBTV3FfbDc3ZlItRk9rREd6OVV0U2JUbGE5a1ByczB5RXNDUE9zaGdtYXBET2g4Z2F1M3Y4UWtIQ1AtRS01Zw?oc=5",
+     "tarih": "2026-12-01T16:56:39+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/06/10/arcelik-stok-istock-1-kn09.jpg",
@@ -1252,6 +1344,12 @@
      "ad": "EKOTÜRK",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEI5akVHWmdFS2NGdWNxd3dpZFRNTEpvWlBsX3RmR0J1M3lYd29ETnFMdHQxVW1kcGZrXy10SC03d3VaaXNBd3Qwa0RJSHJsUjJiMFM5eV9PMWZDRFZIWlZXa3BlZ3JuODNpVzlhTlJaLVEwajFucU1DelRlNzFVX0xzczlBM2VxSVZHUEYyN2xvczd3MU5VSWQwTUxoZy1KMm4w?oc=5",
      "tarih": "2026-12-01T17:23:06+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmFVRDZqTldEaFNaX3B2aFlHY3VtYnJJejB4ejM5Rzh4RWR0S2U3VDlfS25DWUIxVnhwelBoUmZ5TEp4dGdFWVZkdzhIV0diVEFBYTZCRmhJM1hzSjF2bnhTUC1OcXBMNkd6MUpxVEdQWVUyckxYYTVXbk1hUWdHUw?oc=5",
+     "tarih": "2026-12-01T11:21:04+00:00",
      "guvenilir": false
     }
    ],
@@ -3511,6 +3609,18 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc3BuWVFjT3BUbmFoUlJJcjJuODJ1OUFVYWI4MUVXQl92T1FoWWY2ZktoQmhoQTY0QUhEY3ZveG9LeUFkRDE3VVhQQ2M0WklwSk1MX1FUOHdiWmtjWFJrZTJqb3I3WHUxSUY0cF95YXNhSFpwdGVWYmIwR1NmMnRYUHU4cTYzd0t1ZjZuUTItSQ?oc=5",
      "tarih": "2026-11-24T12:09:13+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Forbes Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVZ4QWFhdDhWLTNaVm1Ca0xyODdjWUJaTlFjMW95dXQ4MFRyVHJSQWdmMG16WkFwakhtVzJWbnREX3JnczhpVWp6a1o0RlB3Qnlfb3l2TjRqZEduNDBHZmtLMTdNY0dTS25KUF8wSXZHbEk3aVZQTGptaEhGcG8xbDJtQUlBU0FZTzV1X2hadl8xT2RlbDY5b0NBZnh0M0tGVDZ1SGpwcHZQQnJZ?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yenigün Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcU43eUtMT0lhZU1MSTZ4aWVRc19yMk1wRGhkcXdTX2FScV9yY2hxbElUTVRpV3JhbTV6UFlUOU5Td2g4eE8wMDRZRE5icTZ5UFNVVmRaLWpGaWoybHI0LUlLRGlKQlJxTnF2SDJEdHZiQ0tCZG1rY1VyMURpeVpVOHVkUXE1WTk1eDctMlRBVW0tWUpkTHYtTTJpSW05eWxXQm5SYVV5bw?oc=5",
+     "tarih": "2026-11-25T07:18:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/mondijpeg-EDXGD5BNQkWd9f_QpMx6vg.jpeg?w=1270&h=675&mode=crop&scale=both",
@@ -3722,6 +3832,12 @@
      "ad": "Haberton",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jQV9scGV4WS1nT2JudWFrTG1IQVpVamZKLXlncnlpLVVWS1BpTDlsWk85WDE4NEpKQjZfZ25qNmZHWXVfNWpuaFRZeE9Tbk9rbGhzQU5DX0s0dTFMV0dZbEx6dGpwZDlvSHo1WjJJUV9lN3Y4NXc?oc=5",
      "tarih": "2026-11-23T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Hisse.net",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRWlvcENVdlJ0dUJuMWJTR3kwclp1QUhtcjFVOW5MenlEMFJ5RXUtTExRbzcyYWg5UXRnMVl5YVgwZ0ZPanZ4NlZyS1U1ampLMWhMNlg1TXZ2bGRPZm5RRUZNVXFoRHJnQ0lmM2VDd1dvcW9LNmFxdFBtV0FIRmhmTnVYczlMZ2ZTLTZjeVdYNVBFZ0N4Vm9nRmhtRdIBoAFBVV95cUxOamRlTVV1Z0RmUlllVmZIeTdUSll2YUNOQzU4ejV5RGotczB5WEpEOG15YkJDa0E5ZVFEUmpwdWM2WXRmVHhRdEtyV09RVWx3OVVNd3RQRzA3eWw2NjZDSnBqUW1RZmhuRmtYUUxxQ1hPdGJvSmFGZnR6YkpuNGlJeWhHV2R6YkJjb1k5R0tlMzR5cGlacUh2UmJ3ZWV4aENJ?oc=5",
+     "tarih": "2026-11-23T12:12:57+00:00",
      "guvenilir": false
     }
    ],
