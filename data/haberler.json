@@ -1,7 +1,73 @@
 {
- "guncelleme": "2026-12-09T18:20:55.701041+00:00",
+ "guncelleme": "2026-12-10T07:53:18.129720+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "9d0adef316b3",
+   "baslik": "Asgari ücrette zam senaryoları: Yüzde 40 zamla açlık sınırına ulaşılamıyor",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-10T07:08:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/asgari-ucrette-zam-senaryolari-yuzde-40-zamla-aclik-sinirina-ulasilamiyor-haberi-936598",
+     "tarih": "2026-12-10T07:08:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/10/asgari-ucrette-zam-senaryolari-yuzde-40-zamla-aclik-sinirina-ulasilamiyor-wrpi_cover.jpg",
+   "yorum": "2027 yılı için asgari ücret görüşmeleri sürerken, Türk‑İş 45.960 TL talep ederken, mevcut açlık sınırı 39.508 TL seviyesinde. Açlık sınırına ulaşmak için asgari ücrete yüzde 40,7 zam gerektiği belirtiliyor. Merkez Bankası tahminleri ve farklı zam senaryoları da değerlendirilmiş. Bu veriler, tüketici harcamaları ve kredi talebi üzerinde etkili olabilir.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "4bfc63fcafe6",
+   "baslik": "Borsa İstanbul güne düşüşle başladı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-10T06:59:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-936595",
+     "tarih": "2026-12-10T06:59:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/01/borsa-istanbulun-devleri-listede-55-hisse-icin-hedeflenen-fiyatlar-aciklandi-nzlm_cover.jpg",
+   "yorum": "Borsa İstanbul BIST 100 endeksi, önceki gün yüzde 1,38 artışın ardından, 10.799,04 puandan yüzde 0,12 düşüşle açıldı. Piyasa odak noktası, Türkiye Cumhuriyet Merkez Bankası’nın faiz kararının açıklanması ve ABD enflasyon verileri. Endeksin bu hareketi, yatırımcıların yaklaşan para politikası kararlarına duyarlılığını gösteriyor.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "3aeed5d7ed34",
+   "baslik": "TCMB'den bankalara TL payı hedefinde geçici esneklik",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-10T03:25:13+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/tcmbden-bankalara-tl-payi-hedefinde-gecici-esneklik-3797220",
+     "tarih": "2026-12-10T03:25:13+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/10/ver1796873140/3797220/jpg/1280x720",
+   "yorum": "TCMB, 9 Aralık 2026 tarihli bir yazı ile zorunlu karşılık ve ihbarlı döviz mevduat hesaplarına uygulanan komisyonu güncelledi. 18 Aralık 2026 dönemi için gerçek kişi TL payı %65’in altında olan bankalara mevcut 50 baz puanlık esnekliğe ilave 50 baz puan daha tanındı. %65 ve üzeri paya sahip bankalar ise payları düşerse aynı ek esneklikten yararlanabilecek. Toplam esneklik 100 baz puanı aşmayacak ve 12 Şubat 2027 itibarıyla TL payına göre komisyon uygulamasından istisna tutulacak bankaların belirlenmesi de revize edildi.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "20613dd88601",
    "baslik": "Faiz indirimleri için bekleyiş uzayacak mı? 4 ekonomist tarih verdi",
@@ -638,6 +704,48 @@
      "ad": "BankaVitrini",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXdld0ZWZFZkbHJmU0d6Zmg5ejhTM2lSczFEeUI2VWdySTdXMTc4R0FVVERzbHJ4TjBIWkVHN0RuX0pXdkV6cXFRQ0x0QXNvY29tTDFtNG9YU0ltbFhiYlJjWDJOV2JucTkxYWpQMEhhS2t3aV83VWhzRVRwRmhrcnNn?oc=5",
      "tarih": "2026-12-02T20:33:34+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTRlU2o0cmIweFZIUzJaUkFQbGZtV2FOV1k0OXgxMVpjZTFtRklHR0lLZHB1d3F2bEVQc0pKRnpIcnRaN2p4NHRaeWtJSV9UdEhlVXMybWlGajc4dU04TEljamtvR0Y0X3VHbFNhRV90M2lPNmtaNF8tSy1HT2szQzJtUkxfclkzaWRpaHFxU1Jtakk5LW9jOGhrQkV2Ui1vVWxZ?oc=5",
+     "tarih": "2026-12-02T13:04:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Türkgün",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVQ5cDRvRVFYNEczSXV5YzRpV1QtOFp4QXMxZ3U2T2hDeUxGTTVoQnNCUFBsaFhJRklTQUVPOFRUcjBza2pCLUsyTnlzN0ZRcUpLTDRkd2VZWG5PRk9xQ0tUQ2JIZGcta0hDY0dLZWg5N3NWNjdyam05QzFWWk8wcDIxbU5uQ1BYd1B2M2xzZ21NckN2QTg4ODJIT2owSWgzYjF4eEljZ0xXV1FXbGctYVhTZTBuQQ?oc=5",
+     "tarih": "2026-12-02T13:10:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Bakış Gazetesi İzmir",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUlDeTVGdFQ1NE5nOXZ5emJSa0VTZUwzMjZXMnhkT2lWbk1nUXJKTmlzd196Rm1PVGNhckFwR29WUUl0S1VYdHY1bE9tN0JEVFJkdV8ta2llNFNuamlhVkd4VXFHR29BQ3gwSlcyWVNTY3lySlU1T1kzXzlPMTNOWjBwa0xIVW9rX05v?oc=5",
+     "tarih": "2026-12-02T14:24:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "İnternet Haber",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUJxSGpaTElIRlFtbnVjNFRfbkxORVVMQWZNUjFFWF9INzY0ZkFjdmRFeTJFQS0xd09JenpsX2xNZXdCdW5aeWJyY25kOHN5YnhUWlhQZE91SGpUdVdJbXAyc2pnM1ZyN3dpY0NKTmtOSUxoMW9hR19nVlcxeEw3ZzhCeEs0ekdNbEtHR1h3VnpwQlA2aUxVd3dNdmJiMWt2WEFLMkxjeFJMZkVVRFlibUJyQ1lNTmZl?oc=5",
+     "tarih": "2026-12-02T15:25:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Milli Gazete",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnNKei0ybnAzUUdOVzhDVDdqUksxSWw3RF9reHhXX3hWWHM0RmhvNFgyS1I1TS15N1UwbkdhUURnWV9KNVpKbkZsZDBWaXlnMlQwem83MTJQYUdxR3lfS1ZCNzBTTlRXQzM4RnJXZXVTTENOQVk1Nmt3TVdhN2NEbVhiekkzc0hFeEg1aUV5TVdYenBPWTY4RGh4WFVES0hPdGt0SGl5bzE5dWNWTDRwZTJJRzlaWTA?oc=5",
+     "tarih": "2026-12-02T15:50:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "DonanımHaber",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2FBSk1kSm1lNDY4VG5CWV9DSERfV2xkT3Ywa1lxVFdyWDdwekhkSTFKQlZLdmxVWHFIc1VpVlNXQmtDWGdrNk1qTVF6MngydF9xWFN2bmZPN2dNcWY4Vms1ckE4VUFsYVNGM3lWU1k4X3pnenFuR2xfS1gxcWNCM3VwMzZLQVJTWi1Cd0xWRXp3QQ?oc=5",
+     "tarih": "2026-12-02T16:15:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "İş'te Gündem",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjRrVWtmYm5PNjdtcG5QRDZqNVI4OXlUU3IzeTNCU0NSTV9jWlB5em1uNnR4OFJfM2pON1lwYTZ4d19CT0pCT3dhSkx5T2pPdnVuNEdPNjh0WmF6TjNSMVJQN3RNNF9FbUlEZUV1bVJQVUMyVDVmcVJrLWxnZ2RrUnlGdmdNaGNBRUlsYTBPVG11ZmFOd0JSYTU1dw?oc=5",
+     "tarih": "2026-12-03T05:53:44+00:00",
      "guvenilir": false
     }
    ],
@@ -3512,6 +3620,42 @@
      "ad": "Yenigün Gazetesi",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcU43eUtMT0lhZU1MSTZ4aWVRc19yMk1wRGhkcXdTX2FScV9yY2hxbElUTVRpV3JhbTV6UFlUOU5Td2g4eE8wMDRZRE5icTZ5UFNVVmRaLWpGaWoybHI0LUlLRGlKQlJxTnF2SDJEdHZiQ0tCZG1rY1VyMURpeVpVOHVkUXE1WTk1eDctMlRBVW0tWUpkTHYtTTJpSW05eWxXQm5SYVV5bw?oc=5",
      "tarih": "2026-11-25T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "N24",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUW1zU0pseTU4NEF1dThTekhud2xzbXotVEpnMWdNMXZWLWlObGZVeFRLMWstSlctOFFBMkM2Z0F2M1FJQml5cWlWNENjdU52VUxnLUhyM251UVBWQ2JSTUY1NmpZMkFuQU9ZMTFGdUppUFhLTERaV1c4VHBwaHVzTmVyay1qVHJ1R3lqdk9wOA?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Hisse.net",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeTNnUlhBRS1tUXllNU5nZDNlaDFjY01ldTdjVnhfTkVWRUNGMkw3ckdUR01PUG03WlV5QXBMRnlJME9oMmlkb1g4SkF2ZVpGdDRzT1ZVMHltbnhVMUdEdzhBbVo1cUtnc1FRemlyZEpZeEZRcEJoZXpTeEJYSnlaX3djUTI2YkxRWXVLLTBPbXfSAZYBQVVfeXFMTTJ5LTBheFB6Zl92SnFCQVpIMGE1VklMcDZGaWhuajNoMl9RLUFNNVdKVEJPYXVyNlFZMU5fd0tNdGh1QURVQVpKRjVkWC1nSzJGekRzX0MydmN6QXk2cmhLV2JaTUhvWUsxaGE3cFNuTGxjY2xwNm5IVEQ3bEZwdWRsUDNTWG5yUmpSamZFQnY3TGthMndR?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Akşam Haberleri",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWZndmtPR0MzNHF6Q3JuVEk0VW1IZDd0bE9oNWtlR2NSWVNXOXdHdmk3Vk1tdnBWWjVjQTF6Y1NiV3ZNRHQyUGR3NEJmU2YyckpSTjFDNkw3Mm92UXdFdEs0N3hTUGZRdG4tbFZLZVVSNEJtX3BXN3hfSzdCU2pCOTVvbmU1ZS01SjM1YXo1U1dibDFxbDdPWHdkbE9aTHYyaVhIN1U5bVlvb2RLbHFGbjc4QWfSAboBQVVfeXFMTkxXOUpFekNhSVhRWTNNNGp4RGl0RUhiandRUUY3OUIxTWpiSGxnRjg5clNCSmtSdlplTVFoZ3pURFNXT1UxYjh4cHBnemFVTFkxUGZmZWdibGZPYTctNmFtUHlyZzVQNW5vNm5xUExTV0tkRFljUTVZSEpSSTg5eGowSXAwaGZubVFIUjE5TzRMeHp6dzR5TTllbzhQREQ3MGNrbGpGRUlTWlZxaXk4WHpjcDhSS21sNmh3?oc=5",
+     "tarih": "2026-11-24T10:56:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Korkusuz Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZDRScmRfV0lEa0NQOTZ1QlBFaEwzWXJhMjN5a2RVSlA4aHpPejRjMDFaUTY2NlZtZ0MxT0s2bHBwcEZOVjZvc3k4Ym5ZR3BkMEZaNmxkaGxVSkhaRThHSmFKLS1lVDZWaTA5ZmcxSm9OVFlGLVQxUFBjdEFzbVJmb19Ya2N3M1hLbHdMTVNSTmlrM1NPNFp4Y0F5Q3NITm1K?oc=5",
+     "tarih": "2026-11-24T11:08:50+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Kamu Son Dakika Haberleri",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc3BuWVFjT3BUbmFoUlJJcjJuODJ1OUFVYWI4MUVXQl92T1FoWWY2ZktoQmhoQTY0QUhEY3ZveG9LeUFkRDE3VVhQQ2M0WklwSk1MX1FUOHdiWmtjWFJrZTJqb3I3WHUxSUY0cF95YXNhSFpwdGVWYmIwR1NmMnRYUHU4cTYzd0t1ZjZuUTItSQ?oc=5",
+     "tarih": "2026-11-24T12:09:13+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Asır",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2tGSndoLWxQVFgzWEpoSFJObXZuanhzQW40SS0xZWtlRV9Cc3A1QXYzdFN4VkVlaTR4bi1zWkZUbEEtWXlLUTdwZnd3cm1UTnR2QmRBLVRyQTg2d3lza1NLVy1fWVZUVko1aXpacmRSdzduVVdvS0MyZ3hfaTRGb3dHQUN4RkZWenc?oc=5",
+     "tarih": "2026-11-26T08:00:00+00:00",
      "guvenilir": false
     }
    ],
