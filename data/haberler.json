@@ -1,7 +1,141 @@
 {
- "guncelleme": "2026-12-10T07:53:18.129720+00:00",
+ "guncelleme": "2026-12-11T01:57:54.553268+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "f391eabfb1d6",
+   "baslik": "Fitch, Türkiye tahminlerini güncelledi: Dolar, faiz, enflasyon, büyüme ne olacak?",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-10T21:41:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/fitch-turkiye-tahminlerini-guncelledi-dolar-faiz-enflasyon-buyume-ne-olacak-haberi-936820",
+     "tarih": "2026-12-10T21:41:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/11/fitch-turkiye-tahminlerini-guncelledi-dolar-faiz-enflasyon-buyume-ne-olacak-rgge_cover.jpg",
+   "yorum": "Fitch Ratings, Türkiye’nin büyüme tahminlerini düşürürken enflasyon beklentilerini yükseltti.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "c3c4ca7de2ae",
+   "baslik": "Kasım indirimleri kredi kartlarında ivmelenme yarattı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-10T13:28:35+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/kasim-indirimleri-kredi-kartlarinda-ivmelenme-yaratti-3797329",
+     "tarih": "2026-12-10T13:28:35+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/10/ver1796909356/3797329/jpg/1280x720",
+   "yorum": "BDDK ve Macrohub verilerine göre, bireysel kredi kartı büyüme hızı Eylül ayında yüzde 45,7 iken, Kasım başında yüzde 9’a geriledi ve daha sonra yükselişe geçti; 27 Kasım’da dip seviyesinin iki katına ulaştı. Bu artışın Kasım ayı indirimlerinden kaynaklandığı belirtiliyor. Analistler, 2025 Haziranında büyümenin yüzde 77,1, 2026 Şubatında ise yüzde 59,2’ye ulaşacağını öngörüyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "340d10e2a296",
+   "baslik": "Ekonomistler TCMB'nin Aralık ayı faiz kararı için ne dedi?",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-10T12:09:10+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/ekonomistler-tcmbnin-aralik-ayi-faiz-karari-icin-ne-dedi-3797322",
+     "tarih": "2026-12-10T12:09:10+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/tcmbye-gore-bir-numarali-suclu-kuresel-piyasalar-haberi-936790",
+     "tarih": "2026-12-10T21:00:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/10/ver1796904622/3797322/jpg/1280x720",
+   "yorum": "TCMB, Aralık ayı politika faizini yüzde 36’da sabit tutarak indirimlere ara verdi. Ekonomistlerin büyük çoğunluğu bu duruşun enflasyon görünümünden ziyade finansal piyasalardaki dalgalanma, yabancı yatırımcı çıkışları ve döviz rezervlerindeki düşüşle şekillendiğini belirtti. MUFG Türkiye Hazine Bölümü Başkanı Onur İlgen, rezervlerin toparlanana kadar sıkı para politikasının devam edeceğini vurguladı. Bloomberg Economics analisti Selva Bahar Baziki, faiz indirimlerinin Ocak ayında yeniden başlayabileceğini öngörürken, BBVA strateji direktörü Tufan Cömert, kararın piyasa koşullarına dayandığını ifade etti.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "9655699edf75",
+   "baslik": "SocGen'den yeni dolar/TL tahmini",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-10T10:40:06+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/socgen-den-yeni-dolartl-tahmini-3797290",
+     "tarih": "2026-12-10T10:40:06+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/10/ver1796899240/3797290/jpg/1280x720",
+   "yorum": "Société Générale, Türkiye ekonomisinin 2027 yılına ilişkin projeksiyonlarını açıkladı. Banka, 2027'nin başında faiz indirimlerine başlayıp Mart ayından itibaren her ay %1 (100 baz puan) olmak üzere toplam yedi ay kesintiye giderek yıl sonunda politika faizini %28'e düşürmeyi öngörüyor. Dolar/TL kuru ise 2027'nin ilk çeyreğinde 53 TL, üçüncü çeyreğinde ise 57 TL seviyelerine ulaşabilir.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "ceff8bab817a",
+   "baslik": "TCMB faizleri sabit tuttu",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-10T10:22:32+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/tcmb-faiz-3797289",
+     "tarih": "2026-12-10T10:22:32+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-politika-faizini-degistirmedi/4154348",
+     "tarih": "2026-12-10T11:01:42+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/son-dakika-tcmb-faiz-kararini-acikladi-3933902",
+     "tarih": "2026-12-10T11:09:34+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/merkez-yilin-son-kararinda-surpriz-yapmadi-haberi-850587",
+     "tarih": "2026-12-10T21:00:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/10/ver1796898187/3797289/jpg/1280x720",
+   "yorum": "22 Ekim'de Türkiye Cumhuriyet Merkez Bankası, bir hafta vadeli repo faiz oranını %36, gecelik borç verme faizini %39 ve gecelik borçlanma faizini %34,5 olarak sabit tuttu. Karar, enflasyonun ana eğilimdeki gerilemesi, sınırlı fiyat geçişi ve zayıf iç talep gibi faktörlere dayanıyor. Merkez Bankası, fiyat istikrarı sağlanana kadar sıkı para politikasını sürdüreceğini ve likidite koşullarını yakından izleyeceğini belirtti.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "9d0adef316b3",
    "baslik": "Asgari ücrette zam senaryoları: Yüzde 40 zamla açlık sınırına ulaşılamıyor",
@@ -396,6 +530,12 @@
      "ad": "Uşak Haber Gazetesi",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHdQZ1ZJQXM0WjVIRjRldjJiSFdaN0h2WEZJdHhjZmM4UUZEOVprWGpOTUFmYkF4MWhKMU42NjFMOGo2WHZWVExnZWpNQzRtYzJUX09PdXdaRGN3cEtFMWwxSGlNQnEtOHUtOUc4c1JmenlLQ2tlVFlHLU50LU12bG5OOXB5ZnpkZms2LTlOYm1iRS1may1nbFFib2JVZw?oc=5",
      "tarih": "2026-12-08T09:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "KARAR",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjR2Vi0tYjZIT19jYTRENlhtcGdyemMxQUthLUY4dF9RRmo5UGFqOWpkMXM4QnJwOVE2cTllUHpickJ6UWVrSGhyT0pMaVF3dUpEWk43LVRhd2UtUFU3OGZnMWZ0OWtRNkR2XzJSZnhYaFR6UFBCUW5ua01wVFR5bjRuaVh1a1dpaTRPWGNFVVhCTE1HeG83WXBEZlUyRDFvM2c?oc=5",
+     "tarih": "2026-12-07T07:40:11+00:00",
      "guvenilir": false
     }
    ],
@@ -1195,6 +1335,46 @@
    ],
    "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/02/garanti-bbva-turkiyenin-buyume-tahminini-dusurdu-faiz-beklentisini-acikladi-6has_cover.jpg",
    "yorum": "Garanti BBVA Araştırma, ekonomik aktivitenin beklentilerin altında seyretmesi nedeniyle Türkiye'nin 2026 büyüme tahminini aşağı yönlü revize etti.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "1cd49df7383a",
+   "baslik": "Arçelik, Arçelik Hitachi'deki yüzde 60'lık payını devretti",
+   "marka": "Arçelik",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-01T16:56:39+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/arcelik-arcelik-hitachi-deki-yuzde-60-lik-payini-devretti-3931607",
+     "tarih": "2026-12-01T17:58:12+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "İstanbul Ticaret Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekw3MW1GLURTRWxtRGdyZTVWeTJFamN1dDFKUXFQbEVSQ21VU3YtWFU3Q2pRMmQzOHFnU3UtN05scWFyMFM4WUNsaURxZW1kZ3l2aXA2TkJmaFFFTnJhMjh0S3BLSlR2MnE3LXhyODVhWmJ5bi1VaXBTV3FfbDc3ZlItRk9rREd6OVV0U2JUbGE5a1ByczB5RXNDUE9zaGdtYXBET2g4Z2F1M3Y4UWtIQ1AtRS01Zw?oc=5",
+     "tarih": "2026-12-01T16:56:39+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDZJQklWUmVXSUNzMm5vU3JIWnJaM1E4cXRtYU1pM19qaUZUd0ZUS0dsR1ZVTjhpelVkdDV6cUhmYTAxU1lUSURERkY3by1laE83dlVZUTlQbkltZDRRcHhHS1hINVQ0Sy1MZzkyRjFZdUItdG5hSm9FWndQVVF5MElCa1BSbjNOYlMwRnA1VFFSLXo4ZEswU2dPb0V5UFp3R0NEVWh2R0dudGl3eWc?oc=5",
+     "tarih": "2026-12-01T18:21:48+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Para Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQczVXNU4za3Z2cDgyRnZOZy1FbF8tOWpxLXNhS1QzQUUyV1picU5Yc2ZTSHFIY1RJdWVqTFIteEJVWGh6NzJrN3YzekdCa1BweVc1NHV3UUNSYV9Zb205OTg4OUN0Wk9YaUFpZW1IVnh4QnZuOGJCWEdBa3pyNlE4MTRZYmhwWEJCSHQyY09tVU5KbDhRVno4UFphSmprN3NvdEtwM1U4SXVhWm55NVFuSHBPaFpjemprOHo1VkNVZVdHSEFUWlNGdFRLdHVfUQ?oc=5",
+     "tarih": "2026-12-02T20:00:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://im.haberturk.com/l/2026/12/01/ver1796147834/3931607/jpg/1200x628",
+   "yorum": "Arçelik, 21 Nisan'da duyurulan sözleşmeye göre Arçelik Hitachi'deki %60'lık hissesini Kadenova Corporation'a devretti. Toplam satış bedeli 292.958.198 dolar olarak gerçekleşti; bu tutarın 234.459.815 doları hâlihazırda tahsil edildi. Kalan 2.498.383 doların 4 iş günü içinde alınması planlanıyor. Ayrıca 56 milyon dolar tutarındaki ertelenmiş ödeme, 2027‑2029 yılları arasında taksitler halinde alınacak. Ortak girişim sözleşmesi de bu devirle sona erdi.",
    "neden": "",
    "gundem": false,
    "onem": 3,
@@ -2202,6 +2382,12 @@
      "ad": "Haber 7",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdzdqTkdTaUt4OGpsTF9QYzFNOFpwMm9EWlV4bEx5Nm1vQjU4R3Q5anNUVHFsVXRqT19ON3VoWTc2Y1phenRKbW9jdDRmTzNjbUM0QU1JaW03UUp6RGhKaHhhcjJnb3k2S2IzWHF6NFNpZE1zbzFrc1RxN0lodXFlWnJJYm9FV3lmMUROenRTMWdqU3lPYXFCclRvZDhnYVlueGtTWlE2a3dHR1FRb1RoRmE4OFNFeXhR0gGsAUFVX3lxTFB3cnFxdWJNUkMtM3JvNUdYUngyZW42Ulpub3ptUklzdjRoRGd0MWdzblRyTy0tVmZEWWNFVEVrVGhVVzA5UjlSTWJSdWlwbUdlZWU4dkVKbk41S19KZDUzSE9GdW5EWkstLWVQM0tnanFIc3NlalFDNEU2QkR2WS1IQ0tESmhQcXNqZG4yaW9zU1Z2RlRHTWQ1cHU4bG1Cbm45eGo0NUU3U0JJNGE?oc=5",
      "tarih": "2026-11-27T13:26:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ankara'nın Sesi",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYU01MHlaTTU5dFJ1QVA5M1ZLeUxQbkZMQ0xsbTgtMEZWYWlOU0p3ZmRscFM2M2NudFAyNnhVR0dXOEFwcjQxak5FU184MUZBcUd4VUF5ME9TSWdGcXpWNlcxWmZCWHVadzBIX0ltSGJoQ0MydkJ2OUFXM0pybTBIYWxEUTZTdHZ1bFFWRGt0dEx1dw?oc=5",
+     "tarih": "2026-11-27T07:42:09+00:00",
      "guvenilir": false
     }
    ],
@@ -4049,6 +4235,90 @@
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcU43eUtMT0lhZU1MSTZ4aWVRc19yMk1wRGhkcXdTX2FScV9yY2hxbElUTVRpV3JhbTV6UFlUOU5Td2g4eE8wMDRZRE5icTZ5UFNVVmRaLWpGaWoybHI0LUlLRGlKQlJxTnF2SDJEdHZiQ0tCZG1rY1VyMURpeVpVOHVkUXE1WTk1eDctMlRBVW0tWUpkTHYtTTJpSW05eWxXQm5SYVV5bw?oc=5",
      "tarih": "2026-11-25T07:18:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSVQ5ek5HLUhzLThTb2prUUVjSDRyTmR2cW81bmNValVKRHdPbnVKZVJVVnhGZWN4cnp3eXNaUW5zMWVxMVBPRUhwWmVIQktBQlJHTWhCN1VEdG1nZjhPcXBOT0RRVVVYNkR6eVpyNFdLYkNOVmppNGtnWmRWNVJKWWVYaDFDa3F5dzlyMWl1MWpPeU9sTkxmZG95T3lYaEozaF85NkVlcXBvNUlaQndpd0ZacXNoUlBEZVZwRmNCcmpzNjN2eGZTOFQ2SC1tbEx2YzJrZ3B3UHFid1dxX2dF?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bold Medya",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0NvRXB6dkVfb2xMcklicHFRYU1wbk1xekxNY015dnR6ajBqa0hlbzllYzkzd3c0QkNpV09EQ3lieW0xbUE1dkJEaExGQWd6QjdkLXVCS3RTbWtnbjRjZllsOE0yeDhMUldWNWE5bkFhNnd4b1dTN251aGduekFHZ3VTbmNlUWlRejd5cVNad2RSYVE5Z184Vzg0azFPSHh3Vk83NDN3YnZVUQ?oc=5",
+     "tarih": "2026-11-24T07:15:32+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Mynet Finans",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaGxmamlodHp2WnAzMUIyajQ4ZGxteXFSZ1Zyb1RRWTVTUnlIX1g5SjVXckVHbmJySWIwSWd3Tlk3V0lRSWh0NzRwbDhlUlF4cUxzUHNrRzcyN1BBZml3a3lqMmhRMFk2amRWMUFEcS1GY2pqVnFvRko3YzkzU2QtYkVHQ1AtRGVNS2NtNDZmOE9VSzBOVEoxTjdFaThocjVDNUljTXZFM3RJM2U4amZIal9nMNIBogFBVV95cUxOQWtGQzFLVVZRLWI2VmxVZ1k5SzFNcFpYU2hfcHN6ZlE2UWg4ZUtkN1pNb2RKakpPRnF4dlVQdmhqYTdERlZRRDBuQkJpTkgzUVpFaDN6YTI3YkxKWGR2cGRTbENXZXNrR0tfS3pkMG05d3B4STNJYTMyTjIwRVNEZUNxN1BBcko2bWNfNnQ0WkwxOEZRNjduX2V6cmo5cmJBd1E?oc=5",
+     "tarih": "2026-11-24T07:19:29+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Medyaradar",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTG1wN0NYX3N3Q2VRUi1LRHhOd0lMMHo5aF9iVllxVWlINkU5UldvZVhjNW9KR21PdXZpRS1pd2taekstMktTaWQ5QUNFakphWDNoeU4xZ3RHX2FEVm51Qm5kZlBvcDZMeUFBeUxfMHVtU09UUmhRMDNKZDJuVFdtN0dINU5hRnVyelo1YmxpclAzMEpLbVlBRU90VWdOa09tODFwYnBGQ2pjWDF0WUk0RGhJc24xRm8?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Velev",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNEJBV19ucF9RZVlxOWtnRk5yTnVvYW9LalctWkVuZXJ4N0toSHYwSnF4THRpRlh0cGNhTmhHOU9fSnpzZTR2YngwY0dGeXBMcC0zZk4wNHlDeVNYcXA4Q01rbGxTYnROdnNWRkJ6T2hzMXhtTjc3LXd6dnllMTJIT2JJb3FxTWg3d0JxT19ROHNvX1ZHeXNOOVlucC1udw?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Korkusuz Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZDRScmRfV0lEa0NQOTZ1QlBFaEwzWXJhMjN5a2RVSlA4aHpPejRjMDFaUTY2NlZtZ0MxT0s2bHBwcEZOVjZvc3k4Ym5ZR3BkMEZaNmxkaGxVSkhaRThHSmFKLS1lVDZWaTA5ZmcxSm9OVFlGLVQxUFBjdEFzbVJmb19Ya2N3M1hLbHdMTVNSTmlrM1NPNFp4Y0F5Q3NITm1K?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Kayseri Anadolu Haber",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXBPa3B1ZkZBRnpadEYtRWRROENuT3pyaFJBUmZ1Y3hSanNEcEVVMnV6Wlp4ZVh0aUtmQnZPenUzMHNrMzFsNGNReGEtTktLeFI4cWpOUnRmb0dHYnM5WE1xMUFPeEgwNUZ6aERHblJxdGlsQzFuaWdneE5HLUFaRHFLWHg1Q18tRWNtS2xwbWRXazFUUF83Mw?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Gerçek Gündem",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOEVLeE9TNkdjeXpsdnUyak5CUC05NEJGQmI5eEJaMVZROGpsdl9DbnIxSUNhY1FUOWFDbXpwcFJBakZaay15VEdNY2NZdFN6emY1R2o2aGZwdTI1bXJWS3hJRFUtQ1dwcHpZMFV6cFh2aFdiV2JTOUlHajU2a2ZhZGdZcndnbjNDcG12Sm81VFBFcmI5dHF0MEZWQTJmMjcta1l4UFlJcTZCV21sUDJIUW5FTzY3eEhiRHRUb0xWMk9uTTZXNDlF?oc=5",
+     "tarih": "2026-11-24T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "kayserihaber.com",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMkhFSHZTcHlBaU9GQTY2WGNyVV8td043VmNleUhwMGF3bTd0aFBjM2o1TU1Vdk1FazZEc2h2eDc5VTFqRnNMY2FqcDc4NTlOWm5qWWNraDJ6aUI2ZXJyY0JwMEVtNlhBY3pYdl9pUG9SLWpSTk0wMHgwZnRfQ0ZyWEV3c3Rsa0EzblRVYll0Yw?oc=5",
+     "tarih": "2026-11-24T08:02:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber3",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVFVlMGMyTlkwOFlGWHJqdDAwdnduSDFsb1ZOU01GQ2p4WkFlam12eDlQX2xYWmNMYi0yOTFUUFl5OHhiQ2d5Q0hFa2hUMkItcFE4ZG5EM0QtZ09HUS1VdEw5elQyUE5PWklaUU9iSDVKVGJYS1FTd1cwbzFDdE1OMDRUeXZjVFJrQjA2Wl9iaW1BY3lhWGZvOXZxNF9XQ3Zia3hFQjBtdEp4bjhDaHZ0UmJpXzY?oc=5",
+     "tarih": "2026-11-24T09:39:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Akşam Haberleri",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWZndmtPR0MzNHF6Q3JuVEk0VW1IZDd0bE9oNWtlR2NSWVNXOXdHdmk3Vk1tdnBWWjVjQTF6Y1NiV3ZNRHQyUGR3NEJmU2YyckpSTjFDNkw3Mm92UXdFdEs0N3hTUGZRdG4tbFZLZVVSNEJtX3BXN3hfSzdCU2pCOTVvbmU1ZS01SjM1YXo1U1dibDFxbDdPWHdkbE9aTHYyaVhIN1U5bVlvb2RLbHFGbjc4QWfSAboBQVVfeXFMTkxXOUpFekNhSVhRWTNNNGp4RGl0RUhiandRUUY3OUIxTWpiSGxnRjg5clNCSmtSdlplTVFoZ3pURFNXT1UxYjh4cHBnemFVTFkxUGZmZWdibGZPYTctNmFtUHlyZzVQNW5vNm5xUExTV0tkRFljUTVZSEpSSTg5eGowSXAwaGZubVFIUjE5TzRMeHp6dzR5TTllbzhQREQ3MGNrbGpGRUlTWlZxaXk4WHpjcDhSS21sNmh3?oc=5",
+     "tarih": "2026-11-24T10:56:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ensonhaber",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVWZ6QjBHRXVMLUhVREVXYU5WZjY3TDNmUEVpeGNmX000SnpMM2hMZkZCTDBDNGp3QkVrcHRybUF1ZExYSk5nLXlySTZJdlFBcm1fQlRoVkgtTDEzRFdyQmN5RDNzM2c4bXg4cVc0ZGsyQlRqWWZJclZhNjR4M1RieXJDWV9ZR3lIcjJSZDdwT2ZXd0VVU0d1S2gtYmlMdw?oc=5",
+     "tarih": "2026-11-25T06:30:35+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberiniz",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUF9neE9BODJDS3hXQzhUMERpUUJFZ25RYnhZaUpTTmxWMTVPc0p3RklHMzFCWGZFaWt5LWdMZG04SHFjdW1jTjR0UjI3RW45THZlLWFWME9mY0FkQ0l0cWJXeUdXTWNXYmRQa2t0Q3dkSG1uamVmWVJZMEs4bVY4YnBCRzZVRWMwbmJvVFJaUGNDdzgxdkNQNy1Qc1dqZWt5SWtV?oc=5",
+     "tarih": "2026-11-25T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Asır",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2tGSndoLWxQVFgzWEpoSFJObXZuanhzQW40SS0xZWtlRV9Cc3A1QXYzdFN4VkVlaTR4bi1zWkZUbEEtWXlLUTdwZnd3cm1UTnR2QmRBLVRyQTg2d3lza1NLVy1fWVZUVko1aXpacmRSdzduVVdvS0MyZ3hfaTRGb3dHQUN4RkZWenc?oc=5",
+     "tarih": "2026-11-26T08:00:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/mondijpeg-EDXGD5BNQkWd9f_QpMx6vg.jpeg?w=1270&h=675&mode=crop&scale=both",
@@ -4562,276 +4832,6 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "ee794248f9b9",
-   "baslik": "Kredi kartlarında asgari ödeme oranlarında değişiklik",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-20T13:03:57+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/son-dakika-kredi-kartlarinda-asgari-odeme-oranlarinda-degisiklik-3928831",
-     "tarih": "2026-11-20T13:03:57+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/11/20/ver1795178940/3928831/jpg/1920x1080",
-   "yorum": "BDDK, 19 Kasım’da kredi kartı asgari ödeme tutarlarını yeniden belirledi. 100 bin TL ve altında limitli kartlarda asgari ödeme, dönem borcunun %20’si olarak belirlendi. 100‑200 bin TL arası limitli kartlarda oran %30, 200 bin TL üzerindeki kartlarda ise %40 olarak uygulanacak.",
-   "neden": "",
-   "gundem": true,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "f25d5f5dbb75",
-   "baslik": "GTA 6 e-ticareti hareketlendirdi: PlayStation 5 satışları yüzde 88 arttı",
-   "marka": "Gündem",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-20T12:43:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/sirketler/gta-6-e-ticareti-hareketlendirdi-playstation-5-satislari-yuzde-88-artti-haberi-848319",
-     "tarih": "2026-11-20T12:43:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/gta-6-heyecani-e-ticarete-yansidi-ps5-satislari-yuzde-88-artti-haberi-932472",
-     "tarih": "2026-11-20T13:08:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/11/20/gta-vi-oyun-kurulumunda-aksam-isigi-8pp2_cover.jpg",
-   "yorum": "Dünya ve Ekonomim kaynaklarına göre, GTA 6’nın piyasaya çıkışı oyun konsollarının satışlarını artırdı. Hepsiburada verilerine göre 9‑18 Kasım tarihleri arasında konsol satışları %67, PlayStation 5 satışları ise %88 oranında yükseldi. Aynı dönemde GTA 6 arama hacmi %654 artış gösterdi. Bu artış, tüketicilerin yeni oyun ve konsol taleplerinin yükseldiğini gösteriyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "60e6b1812497",
-   "baslik": "BDDK'dan kredi kartları ve konut kredileriyle ilgili yeni düzenleme",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-20T12:40:10+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/bddk-dan-kredi-kartlari-ve-konut-kredileriyle-ilgili-yeni-duzenleme-3795310",
-     "tarih": "2026-11-20T12:40:10+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/son-dakika-kredi-kartlarinda-asgari-odeme-oranlari-degisti-iste-yeni-oranlar-haberi-932464",
-     "tarih": "2026-11-20T12:44:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/ekonomi/kredi-karti-asgari-odeme-tutarlari-degisti-bddk-yeni-oranlari-acikladi-haberi-848320",
-     "tarih": "2026-11-20T12:47:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/son-dakika-kredi-kartlarinda-asgari-odeme-oranlarinda-degisiklik-3928831",
-     "tarih": "2026-11-20T13:03:57+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/bddkden-kredi-kartlarina-ve-konut-kredilerine-iliskin-duzenleme/4132248",
-     "tarih": "2026-11-20T13:45:44+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/20/ver1795178435/3795310/jpg/1280x720",
-   "yorum": "BDDK, 19 Kasım tarihli kurul kararıyla kredi kartı asgari ödeme tutarlarına yeni limit dilimleri getirdi. 100 bin TL ve altında limitli kartların asgari ödemesi dönem borcunun %20'si, 100‑200 bin TL arası kartların %30'u, 200 bin TL üzerindekilerin ise %40'ı olarak belirlendi. Aynı karar, konut kredileri için kredi değer oranlarında yeni kısıtlamalar içeriyor; iki veya daha fazla konut sahibi olan tüketicilerin LTV oranı %75 azaltılıyor. Ayrıca hisseli konut malikliği ve riskli yapıların değerlendirilmesiyle ilgili ek düzenlemeler de yer alıyor.",
-   "neden": "",
-   "gundem": true,
-   "onem": 5,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "68712a5b9081",
-   "baslik": "GG Arena by Teknosa'da büyük final heyecanı başlıyor",
-   "marka": "Teknosa",
-   "kategori": "elektronik",
-   "oncelik": 1,
-   "tarih": "2026-11-20T12:21:12+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/sirketler/gg-arena-by-teknosada-buyuk-final-heyecani-basliyor/705739",
-     "tarih": "2026-11-20T12:39:21+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Fuar Dergisi",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQzBVMWJiUE5rMl9QM1Vta3p5YjdoZ0pzMk0tdkxzNUxBR2p2MTFiRGZvclNVbWRLc3M1Ymp0Y3FMVTJTdmVaX1NoZHhyS3lTMDZNc3lMc1FXTnNJOGZVUEhfR1hDTVVMWG9mdnpjWEFmdFBkTjhmN0NXckdRNEpROWlvU2VSbl9MRXc?oc=5",
-     "tarih": "2026-11-20T12:21:12+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber Olsun",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZF9FbEF3S1d0NllEaGkyTFRwS1hnc2tYWWJ4M01OaEJDLTlnakVMREY2YzlkcG5DUW04ZndENmR5bXdkem9KRkNhMnZQa25nb0x6ejhNMGhHZjVkMDExeF9tU3h2ZWFrWmJ0eWVtTHpBcjRIb3k4cTd3MDNQaFk4eHg2Uk9oWjFTS2hDemRFbjlvX3lhYW95NVIwbGp1ejg?oc=5",
-     "tarih": "2026-11-20T16:06:10+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yeni Birlik",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQenlLOTZwcGJlMXVXQkxqODdVS0hoOXo4OHlJbFJyRVBRVks2SDBoODl4OWgzTnFzZXVlMm5uNFE1Z3BSWjRmU0diNGVBT3BfbEVWT3hvVERFSVkyRDFxVFhxUjVoOVByS1BKSnBhcGhmYWhudmJZMHFCMFowbFd0R0ZpX3Z0aU9iV241eFRMeHgyUlBsRFl2Z00xY1hqNTdQUS1nWi13?oc=5",
-     "tarih": "2026-11-20T19:45:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haberton",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94TVVWT0V0Wk5zUDRVaWZaZ3BsazUzblYtbnNPOUFnMklDSWpWUFd4UEpEanRVUE9zRURMX1NhVGJNQ0NlTlJGOGw1NWhmdlJXV2NnNkdtZUhHcUVZa283cl84UkJHUktiNkZMRjNqMF9WeDJ6Q1E?oc=5",
-     "tarih": "2026-11-20T12:33:43+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/20/thumbs_b_c_15ded629db72635e50609984dd561b2c.jpg",
-   "yorum": "Sabancı Holding iştiraki Teknosa, ESA Esports & Media iş birliğiyle düzenlenen GG Arena etkinliğinin büyük finaline hazırlık yapıyor. Finalde şampiyon takım 250 bin lira değerinde Teknosa hediye çeki kazanacak; toplam ödül havuzu 665 bin lira. Etkinlik 28 Kasım’da ESA Espor Arena’da gerçekleşecek ve katılımcılar ücretsiz olarak giriş yapabilecek.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "e267f7196bd1",
-   "baslik": "Kredi kartı ve ihtiyaç kredisi borçlarına yeni yapılandırma hazırlığı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-20T12:18:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclarina-yeni-yapilandirma-hazirligi-haberi-932457",
-     "tarih": "2026-11-20T12:18:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/02/borc-yapilandirma-ihtiyaci-buyuyor-jq6z_cover.jpg",
-   "yorum": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), kredi kartı ve ihtiyaç kredisi borçları için yeni bir yapılandırma seçeneği üzerinde çalıştığını duyurdu. Yeni düzenleme kapsamında borçların 48 ila 60 ay arasında taksitlendirilmesi ve daha düşük faiz oranlarıyla ödenmesi planlanıyor. Bu yapılandırmanın kimlere uygulanacağı ve faiz borçlarının tamamen silinip silinmeyeceği henüz netleşmedi. Haberde, milyonlarca vatandaşın bu adımı yakından takip edeceği vurgulandı.",
-   "neden": "",
-   "gundem": true,
-   "onem": 5,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "d6293defad96",
-   "baslik": "Arçelik’ten oyun performansıyla öne çıkan yapay zekâ destekli Imperium Mini LED serisi",
-   "marka": "Arçelik",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-20T09:56:23+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/arcelikten-oyun-performansiyla-one-cikan-yapay-zek-imperium-mini-led-serisi-3928772",
-     "tarih": "2026-11-20T09:56:23+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/11/20/ver1795168483/3928772/jpg/1200x628",
-   "yorum": "Arçelik, Imperium Mini LED adlı yeni televizyon serisini tanıttı. Seri, 65 ve 75 inç boyutlarda 4K 144 Hz yenileme hızı, VRR, ALLM ve yapay zekâ destekli Oyun Modu gibi oyun odaklı özellikler sunuyor. Görüntü kalitesi, Mini LED arka aydınlatma ve Quantum Dot teknolojisiyle yüksek parlaklık (75 inç modelde 2.000 nit) ve geniş renk yelpazesi sağlıyor. Ses tarafında 30 W çıkış gücü ve Dolby Atmos desteği bulunuyor. 20 Kasım’a kadar lansmana özel 5.000 TL indirim uygulanacak.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "697bfa517185",
-   "baslik": "TÜİK: Çocukların yüzde 80,1'i cep telefonu kullanıyor",
-   "marka": "Sektör: cep telefonu",
-   "kategori": "telefon",
-   "oncelik": 2,
-   "tarih": "2026-11-20T08:33:31+00:00",
-   "kaynaklar": [
-    {
-     "ad": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/yerel-haberler/ankara/tuik-cocuklarin-yuzde-80-1i-cep-telefonu-kull-2985337",
-     "tarih": "2026-11-20T08:33:31+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Doviz.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU2t4LUV4bHR0RXEtTTFBSkY5Z2pwcnNNSVJyQUdHNW5FYzkyamllZTVTUEVyd3BWdk5US21CeXFsZDltRHpoT0dfSE1KVHlLOWRhRVgwN19qRkQ3MDZmUjAxSWJieXQ3elFBUDhxbG9KN3FISUdob05xaUhEcTgyblhWS2Nlc2VuaklmSm5wVUdsNUxiVFlUR3lWSWl4ZlN1VnJrYThkX1YtZHM1WXRYVXAtWlV0Qmpua3FXTWp30gHGAUFVX3lxTFBSV0NWV0lVQnFYcXlJZ0NlTklYenA5UmlqR0RHczVlRV9iWnRZOHZmMFJnOWt3cHg3bjRwXzdwRnY1X2dERzJsV1AyNHBfZTFCdkRsNksxVlZIaTZWYmtKdTNnQmdXQzdxRFZUVkxpV0xMaDRqT0Z5Uno4T0FfbVNTX2RXV2lTTzhkeld1VlNmNGFfSnh6VnFUeEtVanIwbWlYMDJFcjhhczNscXl0eFlmVkp4U1p1cEtfbjRPcjh4ZXpSY2o4QQ?oc=5",
-     "tarih": "2026-11-20T08:42:07+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Anadolu Ekspres Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORW4zVEdmRk5ybHhBeW4tZlJ3VVdQOEhtYjVsSUR4WTBQd0EyUG8xWFA4ZnZqUnZVbjNaTW13MWM2M1RfM1VfZEpxTkVnSXNFWUlraHdVZ3dsUlZyVy1zR0FsV1h5WURyaDY3R0NsQ1R3R3Nkc0JkWHk0RHFxRFZ5aDlpUG4?oc=5",
-     "tarih": "2026-11-21T10:30:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://image.dha.com.tr/i/dha/75/0x0/6b0006a40c5a423519a97cfc.jpg",
-   "yorum": "TÜİK’in 2026 yılı verilerine göre, 6‑17 yaş arasındaki çocukların %80,1’i cep telefonu ya da akıllı telefon kullanıyor. Çalışma Ankara’da yapılmış ve 20 Kasım 2026’da yayımlanmıştır.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "3a51b7a50577",
-   "baslik": "Arçelik’ten oyun performansıyla öne çıkan yapay zekâ destekli Imperium Mini LED serisi - Teknoloji ve Bilim Haberleri",
-   "marka": "Arçelik",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-20T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/arcelikten-oyun-performansiyla-one-cikan-yapay-zek-imperium-mini-led-serisi-3928772",
-     "tarih": "2026-11-20T08:00:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/11/20/ver1795168483/3928772/jpg/1200x628",
-   "yorum": "Arçelik, yapay zekâ destekli Imperium Mini LED televizyon serisini tanıttı. 65 ve 75 inç modelleri, yüksek parlaklık, Dolby Atmos ses gücü ve 4K 144 Hz yenileme hızı gibi özelliklerle oyun ve multimedya deneyimini geliştirmeyi hedefliyor. Seride AI Picture Quality, AI Super Resolution ve AI Audio gibi yapay zekâ tabanlı görüntü‑ses iyileştirmeleri bulunuyor. 20 Kasım’a kadar lansmana özel 5.000 TL indirim uygulanacak.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "c9a1de119716",
-   "baslik": "GG Arena by Teknosa'da final heyecanı başlıyor",
-   "marka": "Teknosa",
-   "kategori": "elektronik",
-   "oncelik": 1,
-   "tarih": "2026-11-20T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/ekonomi/gg-arena-by-teknosada-final-heyecani-basliyor-2985555",
-     "tarih": "2026-11-20T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "https://www.ensondakika.com.tr/",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjhGbVhpb0M2YnNnbk5zVFNPeElCZllOYVpiemNCQ19QRXpHcWNTaFBXbkhZanRRblFFbWVKWnRMV0M0OXU2eFNnS21wd0lDRi1nVzBsSnF5bFdkT3dOQlVHeXFzTGwwRllCRWQ1OUlmRl9iU0lpQkIxRzZMLWVxNWwtcXI4TzY4OVZiVU5aamNfRk1YUHc?oc=5",
-     "tarih": "2026-11-20T12:25:17+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://image.dha.com.tr/i/dha/75/0x0/6b003c45f847d0e09f4f3dcc.jpg",
-   "yorum": "Teknosa, düzenlediği GG Arena by Teknosa League of Legends turnuvasının ikinci sezonunda final maçını 28 Kasım’da ESA Espor Arena’da gerçekleştirecek. Finale katılan takımlar ücretsiz giriş yapabilecek ve şampiyonluk ödülü olarak 250.000 TL değerinde Teknosa hediye çeki verilecek. Etkinlik, genç tüketicilere ve oyun tutkunlarına markanın ürün ve kampanyalarını tanıtma fırsatı sunuyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
