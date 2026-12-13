@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T20:01:39.246697+00:00",
+ "guncelleme": "2026-12-13T08:52:16.076462+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
   {
@@ -560,6 +560,12 @@
      "ad": "Kalehaber",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTlpjRXU3QXFyamtSdmFHYVhpV1dpTzJONzE5Y1M1SXRrLS1mWEhqRFpoajdkd3FaaXhhTUFYeHZSbkhJNFFTUmRCYWRTTXdRM3dQU3NLcG9yNVhWQ2dwVjhsa2Q0OUdfbEpjVkhmZkVwdjZPR0lCREZlVkNuNUR6ZDVkRGlaTlBPV0xRTjZMUzJNcUxm?oc=5",
      "tarih": "2026-12-12T18:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Alparslan Diyarı",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU1ZIaDVCcmZ5b1N6b0pWMGpHRi1raWs0NU1ES2k0QVNsbzc3RGZPVFBibmVnejdmazhiYTFfSHVVTUxSdzBXM0RqY3NZWlNiUHpNZi1WZ01PYk9ra1RMZmprZkNOS3E1cU43T1hQR3JoUkF5WmJicXdsTndhVjV1VUh4RXV4aUttRmhZYQ?oc=5",
+     "tarih": "2026-12-12T20:01:00+00:00",
      "guvenilir": false
     }
    ],
@@ -3583,6 +3589,12 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDktanoyTFVCTDFLMGxPLUVtWk1kN3lhMnVEOFNEMmU3MHNOM1Fwbld4Ymd1Y2pnVXNHUElrWmNvaHF2a2xreFJvOXBBcWgzdXFiUjZFaUdVNFBYYkFkV3FUVFVCb1Y3V3pXVEZpMGFhY2NQbUd3VERtejVGXzloeHdSQmltR09GYWcwQmdaQWdWcGxqYUpjVkM1cGZ3YlFFazkw?oc=5",
      "tarih": "2026-11-26T12:29:45+00:00",
      "guvenilir": true
+    },
+    {
+     "ad": "Fintechtime",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTEwcFBWaFpDdnA5VnlkT0kyemoxY3dJRGR0bG44SWpsRzZydFpfV295SGNaVURPUno2cHlmMy1fUWx0ZmFnT3lkUkpvcFNnY2Y3bHRfcnRqekNLeGJGNDd0WWNuTTNQbDJUOFlWMk9fMXlDWW5aZ2h0VDhlcUEwZFE2a2VuSUZQT0FCOWt2enVfNWJxa1JFTUppc3NHVFJTVzRXVWRWOA?oc=5",
+     "tarih": "2026-11-26T08:00:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/26/thumbs_b_c_7d22ad21aedc34ac6dae88113a5fd80b.jpg",
@@ -5095,318 +5107,6 @@
    ],
    "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/23/thumbs_b_c_48df93caf5857bb91ad0f8676e7c27d3.jpg",
    "yorum": "TCMB Başkanı Karahan, para politikası ve enflasyonla ilgili açıklamalarda bulunarak, politika faizinin temel araç olduğu, gerektiğinde makroihtiyati ve likidite önlemlerinin devreye alınabileceğini belirtti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "a3c9bde0972a",
-   "baslik": "Kartlı ödemeler ekimde 2,9 trilyon liraya ulaştı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-23T08:17:45+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/kartli-odemeler-ekimde-2-9-trilyon-liraya-ulasti/4134118",
-     "tarih": "2026-11-23T08:17:45+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/23/thumbs_b_c_7acc235b44b15fc43ca9e7bf85f66053.jpg",
-   "yorum": "İstanbul Bankalararası Kart Merkezi’nin verilerine göre, ekim ayında kartlı ödemelerin toplam tutarı %32 artarak 2,920,9 trilyon lira oldu; bu tutarın 2,471,4 trilyon lirası kredi kartlarıyla gerçekleştirildi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "1f664c969329",
-   "baslik": "İş Bankası ve DenizBank'tan ödeme sistemlerinde işbirliği",
-   "marka": "İş Bankası",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-23T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/finans/is-bankasi-ve-denizbanktan-odeme-sistemlerinde-isbirligi/705754",
-     "tarih": "2026-11-23T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Haber Ege",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdGhWQ3JMcG9EaEk1OXc4dzlIX3hsOERqMjRUS19UcHZBeV9yc3BhazU1Mmx0MFd5UFhRdnVxTlpFOEJGTklSMHNJVjJTNzlpNjdRanFoUTY5amtYYlkybmJ6VHFsbmltOVM1VjNyRWIzTE9lMmlCMlc3OVNGZjQyclJkQkt5M0RnWEtVV3dCajNYOWRmdmJzUFg3NGd4R1NTaktyOVVieUxkeUU?oc=5",
-     "tarih": "2026-11-23T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Banka Dünyası",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85NlpYdnBYWUF5eTlnN3RtR3l2UkpjUzhlc0ozRmpaNkFnc1FUWDVvajlOT0RWZFpDZURxSVoyODNFS1o3ZFI3aEVBN1doZE0yNFR1MG5hT01Ld3VTUUt3cVdubWtSQldJWkJMMXZNSQ?oc=5",
-     "tarih": "2026-11-23T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Fuar Dergisi",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWldWSVRydHNpNXpRN1JYUk96NlIxX2NRSlJMcGlOZUxENnR3dUg3akRNVnJpVTl6VzR1UjZhUTBaWUYwNjdLWUxrYk5uWmphdFlkSThDU1h4VThaZVVkV1ZER1hsSk5VZGZRUGx5UUNNams2anduWFdFQ3ZEeE9FTTFBQlN0MW9HUG4yV1I0aXdRZXNCeXh4eHYtWVpUZy0tdUpPN2MzdDc2NW1aX281Szl1RHNGa1dhbXh5NTMtM1lYM1czanNaQ1gwTGVReENma2NxQVVrUHpJLWc?oc=5",
-     "tarih": "2026-11-23T10:07:10+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDN0YnlmeE1SUVYwMjVXY2R3TE05YUI0ZlctNTFwcXpodHhiaHRINmNfUWRaUzJiREF4VFJzcy1vdW1jLUNNemNTd3BsZ3NCVzVhaHFnaUxoSldESkwzN1pieGlVdldqX1YxQ3U0b3FLQm5Tc2E5Y0dWcFIyekRwazRPWVNINkpIMTJRdkpJSzgya2hoX2otbw?oc=5",
-     "tarih": "2026-11-24T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Manşet Haber",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTm5GYXVvYWdtaVYza0hOdGRhenRQd1BDRGZvcko5OEZfWDZyOGFtZEdESXA0bGN2ZU1FcU5KSERMUXRlSnhYR2J5ZlZ6TEM2T1liX0tza3hxMkdoYVgwV1ZENzFzc2RlNzF3VFRFZHNMc0dpTjR1SC02aGlxelpBMGl3?oc=5",
-     "tarih": "2026-11-24T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haberton",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jQV9scGV4WS1nT2JudWFrTG1IQVpVamZKLXlncnlpLVVWS1BpTDlsWk85WDE4NEpKQjZfZ25qNmZHWXVfNWpuaFRZeE9Tbk9rbGhzQU5DX0s0dTFMV0dZbEx6dGpwZDlvSHo1WjJJUV9lN3Y4NXc?oc=5",
-     "tarih": "2026-11-23T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Hisse.net",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRWlvcENVdlJ0dUJuMWJTR3kwclp1QUhtcjFVOW5MenlEMFJ5RXUtTExRbzcyYWg5UXRnMVl5YVgwZ0ZPanZ4NlZyS1U1ampLMWhMNlg1TXZ2bGRPZm5RRUZNVXFoRHJnQ0lmM2VDd1dvcW9LNmFxdFBtV0FIRmhmTnVYczlMZ2ZTLTZjeVdYNVBFZ0N4Vm9nRmhtRdIBoAFBVV95cUxOamRlTVV1Z0RmUlllVmZIeTdUSll2YUNOQzU4ejV5RGotczB5WEpEOG15YkJDa0E5ZVFEUmpwdWM2WXRmVHhRdEtyV09RVWx3OVVNd3RQRzA3eWw2NjZDSnBqUW1RZmhuRmtYUUxxQ1hPdGJvSmFGZnR6YkpuNGlJeWhHV2R6YkJjb1k5R0tlMzR5cGlacUh2UmJ3ZWV4aENJ?oc=5",
-     "tarih": "2026-11-23T12:12:57+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/23/thumbs_b_c_e34445ae2b3e730cba0e8160999eac61.jpg",
-   "yorum": "Türkiye İş Bankası ve DenizBank, Maximum kartının 25. yılı kapsamında ödeme sistemleri alanında işbirliği anlaşması imzaladılar. Anlaşma ile DenizBank kredi kartları 6 Aralık'tan itibaren Maximum'un 500 binin üzerindeki üye iş yeri ağında taksitli alışveriş yapabilecek. Kart sahipleri ayrıca MaxiPuan kazanıp bu puanları harcama ve Maximum'a özel kampanyalardan faydalanma imkânı elde edecek. İş Bankası Genel Müdürü Cahit Çınar, bu işbirliğinin teknolojik altyapı ve yaygın erişim sayesinde ödeme sistemlerinde daha geniş bir etki alanı yaratacağını belirtti. DenizBank Genel Müdürü Recep Baştuğ ise yeni işbirliğinin bankanın ödeme sistemleri stratejisinde yeni bir dönemi başlatacağını ifade etti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "27d6a753531d",
-   "baslik": "Piyasanın enflasyon beklentisi artarken, hanehalkının geriledi",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-23T07:07:38+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/piyasanin-enflasyon-beklentisi-artarken-hanehalkinin-geriledi-3795408",
-     "tarih": "2026-11-23T07:07:38+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/23/ver1795417686/3795408/jpg/1280x720",
-   "yorum": "Kasım 2026'da 12 ay sonrası enflasyon beklentileri %24,04’e yükselirken, hanehalkı beklentisi %43,24’ten %16,06’ya geriledi. Katılımcılar, fiyat artışını en çok yakıt‑enerji ve gıda gruplarında gördüklerini belirtti. Konut fiyatı beklentisi %30,10, dolar kuru beklentisi ise 58,18 TL olarak kaydedildi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "d7b3250b19c9",
-   "baslik": "DenizBank kredi kartları Maximum ekosistemine katılıyor",
-   "marka": "İş Bankası",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-23T06:58:23+00:00",
-   "kaynaklar": [
-    {
-     "ad": "DHA | Demirören Haber Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOG13YzV6UWw1T19MYUtNYUh3Ri1uenJlbFBfNGVwMllsakQ1bG12S3FnTF9BT2ZqVU16YU13ZnJfVndrMWN4MFFfa0JrUnNObXFpQWVkOUF4aEtoeGgyc0d1REhwSVBqRC1sN0hyUmlPd01KbjdyVDg4aE5pMnJnOGh3U25kRUhGTFo2SFB3anZ2MkFNd3JGb3d5RTBmVVlMUlE?oc=5",
-     "tarih": "2026-11-23T06:58:23+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/denizbank-kredi-kartlari-maximum-ekosistemine-katiliyor-3929359",
-     "tarih": "2026-11-23T07:36:20+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Banka Dünyası",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85NlpYdnBYWUF5eTlnN3RtR3l2UkpjUzhlc0ozRmpaNkFnc1FUWDVvajlOT0RWZFpDZURxSVoyODNFS1o3ZFI3aEVBN1doZE0yNFR1MG5hT01Ld3VTUUt3cVdubWtSQldJWkJMMXZNSQ?oc=5",
-     "tarih": "2026-11-23T07:20:56+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Urfa Değişim",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZXhwUXNWTG16YUpteHAxZ0NhOWxHVWd0eERYdzhOd0VFTm8zMEJUOW9KaDNSVks3ZUJNQVRoTmhNMDFhYy00eDBsa2RvV3dCaEZKRTNjRWozdVdxQUlVSXpzdGl2VUJidXRyUWVwWHJDRmtnRWx4cURHM1lVcTN0R0E0WGhnd3J1amZ0czRlUW5GS0lrZVJLX2h3aVppdw?oc=5",
-     "tarih": "2026-11-23T07:40:46+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Hisse.net",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRWlvcENVdlJ0dUJuMWJTR3kwclp1QUhtcjFVOW5MenlEMFJ5RXUtTExRbzcyYWg5UXRnMVl5YVgwZ0ZPanZ4NlZyS1U1ampLMWhMNlg1TXZ2bGRPZm5RRUZNVXFoRHJnQ0lmM2VDd1dvcW9LNmFxdFBtV0FIRmhmTnVYczlMZ2ZTLTZjeVdYNVBFZ0N4Vm9nRmhtRdIBoAFBVV95cUxOamRlTVV1Z0RmUlllVmZIeTdUSll2YUNOQzU4ejV5RGotczB5WEpEOG15YkJDa0E5ZVFEUmpwdWM2WXRmVHhRdEtyV09RVWx3OVVNd3RQRzA3eWw2NjZDSnBqUW1RZmhuRmtYUUxxQ1hPdGJvSmFGZnR6YkpuNGlJeWhHV2R6YkJjb1k5R0tlMzR5cGlacUh2UmJ3ZWV4aENJ?oc=5",
-     "tarih": "2026-11-23T12:12:57+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Pusula Haber",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUlXcml6ajRSeWZmRU1fT0hnZHNmbWMxN2tNakFfeE9McktDV0Z6Vm92Q2dlMkFhcXJTRkZZRzFiREo4dHpONUJZWFBMTHJSaEJjSS1RT2Y4WXVYSWEyamIwbHBQRnJUaW9MMnRUck1EZmFVY25XQ0JTWWlBSjBBNy1OX3ppaVA5RXA5dVd5WUNnclM1aHFTY19EQnZORGdYeWQ0MVFmSXd5c1BPc0c0X1BSTWpzZW9NYXNkYw?oc=5",
-     "tarih": "2026-11-23T12:32:06+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Genç Gazete",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUXBqMTRxeHI0aHpxUnV3TkFJelZ5RTc4SW9FQUZBSlFaOHRyT25aX2M3cmRhbldWb0NWWlQ5VkVTLVo3TjZFUTdEYUJRN1FRVE1UdF8xNWl6NkxTUkdTVlRCTFhyVUJ2cHh2SFQ0WEYwVnEzNU9FMXRTYWJ2eFlqTWh2NnZESk5zV2c?oc=5",
-     "tarih": "2026-11-23T13:27:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yozgat Çamlık Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTm5YTHVYMkU5QUdVRmxnd1ZYbl9NSnF1eVd6Z0dEMy1aTjUtVHhCMHZkM3c4RHZmOW90TlZRdllQZk1qTmd5WlpRWVVVeDBncHRRWV9DSFRyd1JOT2k5RDFQTVk3bTJOdFhJWmlvcFgtY2RqeTc5OEFic0xCNnp6TDFSYkdSbmwybWF0NVRCZGZIVE4wOU9QV3JGUERzMGY3OWtPcHJBbFJnMWlfUDdwaVVUd0otYy0wNkpLeFEyaw?oc=5",
-     "tarih": "2026-11-23T15:13:12+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber Ege",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdGhWQ3JMcG9EaEk1OXc4dzlIX3hsOERqMjRUS19UcHZBeV9yc3BhazU1Mmx0MFd5UFhRdnVxTlpFOEJGTklSMHNJVjJTNzlpNjdRanFoUTY5amtYYlkybmJ6VHFsbmltOVM1VjNyRWIzTE9lMmlCMlc3OVNGZjQyclJkQkt5M0RnWEtVV3dCajNYOWRmdmJzUFg3NGd4R1NTaktyOVVieUxkeUU?oc=5",
-     "tarih": "2026-11-23T20:43:24+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/11/23/ver1795419371/3929359/jpg/1920x1080",
-   "yorum": "İş Bankası Genel Müdürü H. Cahit Çınar ve DenizBank Genel Müdürü Recep Baştuğ, DenizBank kredi kartlarının 6 Aralık 2026 itibarıyla Maximum ekosistemine katılmasını sağlayan bir anlaşma imzaladılar. Bu sayede DenizBank kart sahipleri, Maximum’un 500 bini aşkın iş yeri ağında taksitli alışveriş yapabilecek, MaxiPuan kazanıp kullanabilecek ve özel kampanyalardan yararlanabilecek. İş Bankası da bu iş birliğiyle kendi kart kullanıcılarına daha geniş bir iş yeri ağı sunacak.",
-   "neden": "",
-   "gundem": true,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "f3cd34c75415",
-   "baslik": "İş Bankası ve DenizBank’tan Maximum iş birliği",
-   "marka": "İş Bankası",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-23T06:58:23+00:00",
-   "kaynaklar": [
-    {
-     "ad": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/yerel-haberler/istanbul/is-bankasi-ve-denizbanktan-maximum-is-birligi-2986769",
-     "tarih": "2026-11-23T06:58:23+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "İhlas Haber Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUGZ4cC13VHg1cTE0bmR2dlRlOFRTMGJnODFyRURlRFVsbzdmR2RteFpxOVlWdUVvYUVOcU1BaHJ0enduSTNRTWRWaDJjbGFCUUVrVW15RVBCSzNJVnNvaFVkdFloNTQ4eEtpbDhYQ1Eta1pmWVRVUnhTLV9jVENlM3BJV2ZFOW53cWdNWlF6amlWZ3FmdWVJS2U4TFRZWl9CQTFMMUxabU0zLVkwOXc?oc=5",
-     "tarih": "2026-11-23T07:05:47+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Banka Dünyası",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85NlpYdnBYWUF5eTlnN3RtR3l2UkpjUzhlc0ozRmpaNkFnc1FUWDVvajlOT0RWZFpDZURxSVoyODNFS1o3ZFI3aEVBN1doZE0yNFR1MG5hT01Ld3VTUUt3cVdubWtSQldJWkJMMXZNSQ?oc=5",
-     "tarih": "2026-11-23T07:20:56+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Urfa Değişim",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZXhwUXNWTG16YUpteHAxZ0NhOWxHVWd0eERYdzhOd0VFTm8zMEJUOW9KaDNSVks3ZUJNQVRoTmhNMDFhYy00eDBsa2RvV3dCaEZKRTNjRWozdVdxQUlVSXpzdGl2VUJidXRyUWVwWHJDRmtnRWx4cURHM1lVcTN0R0E0WGhnd3J1amZ0czRlUW5GS0lrZVJLX2h3aVppdw?oc=5",
-     "tarih": "2026-11-23T07:40:46+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber Ekspres",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPalhjbUlnWGJubmlsc3BtVkl4UUhVcmc4SXVqY2g4QnJoWEVMbjNlVGtCV1FTSjdTc0NaZDZMWVpsanItWklTWnRYelVObUQzTHhtSVhOYVRJbWtrNnAzb3pSN2lac3owRzdJNVZUNC1XSkk0MW4tZkNaYlNiNVJCMW9pVWZURWdMVGJrTA?oc=5",
-     "tarih": "2026-11-23T09:37:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Önce Körfez",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWI5OUtPWmFzWFl6OEtkLWlJRVBQMzM2aVF1a0hmZWdrQUJxai1UQzB3TWJya1FWZTB0VlNJYTdwZmwtUTdJdl8wcDVhcTBrX1JockhERmdiVDFvSmlCWENHaDAyR2pnN3hGMm1nWTVmYzBtMnVkb0ZRU1dQUnVRSW5EVEd1bHNNUVBNODNHQTFYaTJvUmxOZWtGd1NCLUZwekw3SVF3?oc=5",
-     "tarih": "2026-11-23T10:05:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Hisse.net",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRWlvcENVdlJ0dUJuMWJTR3kwclp1QUhtcjFVOW5MenlEMFJ5RXUtTExRbzcyYWg5UXRnMVl5YVgwZ0ZPanZ4NlZyS1U1ampLMWhMNlg1TXZ2bGRPZm5RRUZNVXFoRHJnQ0lmM2VDd1dvcW9LNmFxdFBtV0FIRmhmTnVYczlMZ2ZTLTZjeVdYNVBFZ0N4Vm9nRmhtRdIBoAFBVV95cUxOamRlTVV1Z0RmUlllVmZIeTdUSll2YUNOQzU4ejV5RGotczB5WEpEOG15YkJDa0E5ZVFEUmpwdWM2WXRmVHhRdEtyV09RVWx3OVVNd3RQRzA3eWw2NjZDSnBqUW1RZmhuRmtYUUxxQ1hPdGJvSmFGZnR6YkpuNGlJeWhHV2R6YkJjb1k5R0tlMzR5cGlacUh2UmJ3ZWV4aENJ?oc=5",
-     "tarih": "2026-11-23T12:12:57+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Saray Medya",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ1RDbmdwVmMwZy1XQ0RMa2JOU0hjTkEySEx6b1A0b3VGRXQwWHgwZy1zc3ByXzE3NG5zd2duaG12N20xUlVhWHlRRTZTNU8yX211MVJ5VTkyd0tBVEgwVHFQdmQyN1hoVEEtcmhLWUFCajhLbVFFVGZpdnJoSU9KOGtLY3FVRUF3bTUyNnRMcGdocGZPbXY2YWtfMmhlZUV5ZHIwX09YWk1FQQ?oc=5",
-     "tarih": "2026-11-23T13:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Genç Gazete",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUXBqMTRxeHI0aHpxUnV3TkFJelZ5RTc4SW9FQUZBSlFaOHRyT25aX2M3cmRhbldWb0NWWlQ5VkVTLVo3TjZFUTdEYUJRN1FRVE1UdF8xNWl6NkxTUkdTVlRCTFhyVUJ2cHh2SFQ0WEYwVnEzNU9FMXRTYWJ2eFlqTWh2NnZESk5zV2c?oc=5",
-     "tarih": "2026-11-23T13:27:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yozgat Çamlık Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTm5YTHVYMkU5QUdVRmxnd1ZYbl9NSnF1eVd6Z0dEMy1aTjUtVHhCMHZkM3c4RHZmOW90TlZRdllQZk1qTmd5WlpRWVVVeDBncHRRWV9DSFRyd1JOT2k5RDFQTVk3bTJOdFhJWmlvcFgtY2RqeTc5OEFic0xCNnp6TDFSYkdSbmwybWF0NVRCZGZIVE4wOU9QV3JGUERzMGY3OWtPcHJBbFJnMWlfUDdwaVVUd0otYy0wNkpLeFEyaw?oc=5",
-     "tarih": "2026-11-23T15:13:12+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber Ege",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdGhWQ3JMcG9EaEk1OXc4dzlIX3hsOERqMjRUS19UcHZBeV9yc3BhazU1Mmx0MFd5UFhRdnVxTlpFOEJGTklSMHNJVjJTNzlpNjdRanFoUTY5amtYYlkybmJ6VHFsbmltOVM1VjNyRWIzTE9lMmlCMlc3OVNGZjQyclJkQkt5M0RnWEtVV3dCajNYOWRmdmJzUFg3NGd4R1NTaktyOVVieUxkeUU?oc=5",
-     "tarih": "2026-11-23T20:43:24+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Notbir",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZHBielB1V3Q3M28tRkUtTV9nNlZHV3o3X1ZObEpmSWFKUTRNcUtkVmIySG5Lb3A1LW5tVTUzby0zdEFlQU1XTzNpSzRKaWpwc0s5Q1ZjQVdNM3BreG5RZ3VOY2lvWHJHdVVwQlFpT050VDRuRE4yYm5lYWVZZk9ONlFtVXlCNERMVE5DM0M5NU0?oc=5",
-     "tarih": "2026-11-23T22:41:50+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber Gündemim",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3duZ0V4NndvOXVwT1BmWVdJbEhrbk83WG5DMTlzR2Q5UFNwUEtXUnZ4TS1JeGs4bkt1MzBYekZtNDdSRnB0VkZJRGE0R21nZnh3SkhrWFNUS2F3SmhFZ3BDaER0aUtfS0tFcUpyX3Q2R0tPSjFpVzdieUNWaDRLUnFXUlpULVBCNUQtYzRCb1JZdTdVZlVqb3cxZ1R1WHdFUy1Qc1JqeUpKYkVQOGZBNmpwcHYyblJK?oc=5",
-     "tarih": "2026-11-24T04:42:29+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "YatırımX",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSk5qTldHUkFyU3Z2YUprVHBvRjJseWExQXBoODJTRGd5VUZaSjB3bG1uNm9xSHNaSTFiQnM5dnczY1BOV1FxVFlQTWx1Yk4teGVLR2VmVUlhNXg1ZE9RUjdvdGZBWFc2aHZNRDhibWtiT1RyUUFSaWdMbzM0amlfbEpMTHVNdlBHQlZYRFBRVkZta3k3aHpPVmxTeXAtcmtzN3JVNlB5Mm0zbXFUZk1UVg?oc=5",
-     "tarih": "2026-11-24T14:09:05+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDN0YnlmeE1SUVYwMjVXY2R3TE05YUI0ZlctNTFwcXpodHhiaHRINmNfUWRaUzJiREF4VFJzcy1vdW1jLUNNemNTd3BsZ3NCVzVhaHFnaUxoSldESkwzN1pieGlVdldqX1YxQ3U0b3FLQm5Tc2E5Y0dWcFIyekRwazRPWVNINkpIMTJRdkpJSzgya2hoX2otbw?oc=5",
-     "tarih": "2026-11-24T13:47:13+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Manşet Haber",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTm5GYXVvYWdtaVYza0hOdGRhenRQd1BDRGZvcko5OEZfWDZyOGFtZEdESXA0bGN2ZU1FcU5KSERMUXRlSnhYR2J5ZlZ6TEM2T1liX0tza3hxMkdoYVgwV1ZENzFzc2RlNzF3VFRFZHNMc0dpTjR1SC02aGlxelpBMGl3?oc=5",
-     "tarih": "2026-11-24T08:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://image.dha.com.tr/i/dha/75/0x0/6b03e55a7e2e42e2857e137c.jpg",
-   "yorum": "İş Bankası ve DenizBank, Maximum'un 25. yıl dönümünde ödeme sistemleri alanında iş birliği yapacaklarını duyurdu. Bu iş birliği kapsamında DenizBank müşterileri Maximum üyeliğiyle ilgili hizmetlerden faydalanabilecek.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "8d38b12aab70",
-   "baslik": "Mobilde üretim ağı genişliyor",
-   "marka": "Gündem",
-   "kategori": "telefon",
-   "oncelik": 2,
-   "tarih": "2026-11-22T21:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/ekonomi/mobilde-uretim-agi-genisliyor-haberi-848479",
-     "tarih": "2026-11-22T21:00:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/11/22/r1-j63u_cover.jpg",
-   "yorum": "Türkiye'de cep telefonu aboneleri 102,2 milyona ulaştı.",
    "neden": "",
    "gundem": false,
    "onem": 3,
