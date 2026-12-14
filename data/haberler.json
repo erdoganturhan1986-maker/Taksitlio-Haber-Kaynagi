@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-13T08:52:16.076462+00:00",
+ "guncelleme": "2026-12-14T01:18:58.817116+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "e23af967a2ce",
+   "baslik": "Ekonomik stres endeksi en yüksek seviyesinde!",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-13T21:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/ekonomik-stres-endeksi-en-yuksek-seviyesinde-haberi-937294",
+     "tarih": "2026-12-13T21:00:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/13/ekonomik-stres-endeksi-en-yuksek-seviyesinde-edm3_cover.jpg",
+   "yorum": "QNB ekonomistleri, bireylerde yüksek kredi ve kredi kartı borçluluğu, şirketlerde artan kapanma ve karşılıksız çek oranları ile sıkılaşan para politikası ve fon krizi sonrası ekonomik stres endeksinin 2018 sonrası en yüksek seviyeye ulaştığını açıkladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "2d80d7c5904c",
    "baslik": "Türkiye'ye doğrudan yatırım girişi 10 ayda yüzde 17 azaldı",
@@ -4997,116 +5019,6 @@
    ],
    "gorsel": "https://im.haberturk.com/l/2026/11/24/ver1795495804/3929602/jpg/1920x1080",
    "yorum": "Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı, Vergi Usul Kanunu Genel Tebliği'nde değişiklik yaparak elektronik belge düzenlemelerinde kapsamlı değişiklikler getirdi. Yeni düzenleme, 1 Ocak 2027 tarihinden itibaren mükelleflerin faturalarını güvenli mobil ödeme, elektronik belge yönetim sistemi, taksi mali cihazlar veya yeni nesil ödeme kaydedici cihazlar üzerinden e‑Arşiv Fatura olarak düzenlemesine olanak tanıyacak. Sinema işletmeleri de e‑bilet uygulamasına geçmek zorunda kalacak ve bazı bilgi fişi ve rapor gereklilikleri kaldırılacak. Ayrıca yeni nesil ödeme kaydedici cihazların arızalanması veya çalınması durumunda kağıt belge düzenleme imkanı sağlanacak.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "2a5260036164",
-   "baslik": "KOBİ'ler için de yeniden yapılandırma gündemde",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-23T21:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/kobiler-icin-de-yeniden-yapilandirma-gundemde-haberi-932932",
-     "tarih": "2026-11-23T21:00:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/23/kobiler-icin-de-yeniden-yapilandirma-gundemde-j1n1_cover.jpg",
-   "yorum": "Ekonomim haberine göre, bireysel kredi kartları ve ihtiyaç kredilerinde TGA (tahsilatı gecikmiş alacak) oranlarının tarihsel ortalamaların üzerine çıkması üzerine hükümet yeniden yapılandırma gündemine aldı. BDDK ise aynı durumun KOBİ kredilerinde de alarm verdiğini ve yapılandırma ihtiyacı olduğunu vurguladı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "35593e09a0a6",
-   "baslik": "TCMB Başkanı Karahan: TL’ye talep zayıflarsa stopaj hamlesi gelebilir",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-23T21:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/tcmb-baskani-karahan-tlye-talep-zayiflarsa-stopaj-hamlesi-gelebilir-haberi-932933",
-     "tarih": "2026-11-23T21:00:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/23/tcmb-baskani-karahan-tlye-talep-zayiflarsa-stopaj-hamlesi-gelebilir-k26s_cover.jpg",
-   "yorum": "TCMB Başkanı Fatih Karahan, Türk lirası talebinde zayıflama görülürse stopaj gibi tasarruf destekleyici adımların değerlendirilebileceğini söyledi. Politika faizinin temel araç olduğu, gerektiğinde makroihtiyati ve likidite araçlarının da devreye alınabileceği vurgulandı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "da0a1349ebc4",
-   "baslik": "ABD'de yüksek gelirli tüketiciler de taksitli ödemeye yöneldi",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-23T18:57:09+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/abd-de-yuksek-gelirli-tuketiciler-de-taksitli-odemeye-yoneldi-3795491",
-     "tarih": "2026-11-23T18:57:09+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/23/ver1795460313/3795491/jpg/1280x720",
-   "yorum": "ABD'de ödeme şirketi Block, yüksek gelirli tüketicilerin de BNPL (şimdi al, sonra öde) hizmetlerini tercih ettiğini gösteren veriler yayımladı. Araştırma, yıllık geliri 100 bin doların üzerinde olan hanehalklarının %69'unun bu hizmeti kullandığını ortaya koydu. BNPL, tüketicilere alışveriş tutarını daha küçük taksitlere bölme imkanı sunarak peşin ödeme ve kredi kartı kullanımına alternatif sağlıyor. Block'un Kredi ve Risk Değerlendirme Başkanı Juan Hernandez, tatil döneminde harcamaların birkaç maaşa yayılmasıyla borç yükünün hafiflediğini belirtti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "0ede4ec9a25d",
-   "baslik": "Piyasa beş ay sonra likidite açığına geçti",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-23T11:32:02+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/piyasa-bes-ay-sonra-likidite-acigina-gecti-3795445",
-     "tarih": "2026-11-23T11:32:02+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/23/ver1795433545/3795445/jpg/1280x720",
-   "yorum": "TCMB, Haziran ayından bu yana ilk kez net fonlamada pozitif 184 milyar TL net borç verici pozisyonuna geçerek piyasa likidite açığına işaret etti; Karahan, likidite yönetimi ve rezerv araçlarıyla müdahale edilebileceğini vurguladı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "5ad2e5559af0",
-   "baslik": "Merkez Bankası Başkanı Karahan'dan para politikası ve enflasyon mesajları",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-23T10:05:35+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-baskani-karahandan-para-politikasi-ve-enflasyon-mesajlari/4134258",
-     "tarih": "2026-11-23T10:05:35+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/23/thumbs_b_c_48df93caf5857bb91ad0f8676e7c27d3.jpg",
-   "yorum": "TCMB Başkanı Karahan, para politikası ve enflasyonla ilgili açıklamalarda bulunarak, politika faizinin temel araç olduğu, gerektiğinde makroihtiyati ve likidite önlemlerinin devreye alınabileceğini belirtti.",
    "neden": "",
    "gundem": false,
    "onem": 3,
