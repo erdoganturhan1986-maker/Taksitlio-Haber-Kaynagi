@@ -1,7 +1,185 @@
 {
- "guncelleme": "2026-12-14T21:30:22.437167+00:00",
+ "guncelleme": "2026-12-16T00:41:54.251488+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "4382802cc385",
+   "baslik": "Elektronik ve perakende ticarette idari para cezaları artırıldı",
+   "marka": "Gündem",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-12-15T22:42:08+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/elektronik-ve-perakende-ticarette-idari-para-cezalari-artirildi-3797825",
+     "tarih": "2026-12-15T22:42:08+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/16/ver1797374556/3797825/jpg/1280x720",
+   "yorum": "Ticaret Bakanlığı, 2027 yılında yürürlüğe girecek yeni idari para cezası tebliğlerini Resmi Gazete'de yayımladı. Elektronik ticarette işlem hacmi eşiğinin altında kalan işletmeler için yıllık üst ceza limiti 1,829 milyar 291 milyon 386 TL olarak belirlendi. Perakende sektörü için fahiş fiyat artışı cezası 2,308 milyon 836 bin TL, stokçuluk cezası ise 27,706 bin TL olarak artırıldı. Küçük, orta ve büyük ölçekli işletmeler için toplam ceza sınırları da yeni oranlarla güncellendi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "3fd0ccf0b431",
+   "baslik": "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-15T22:16:56+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti/4160652",
+     "tarih": "2026-12-15T22:16:56+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/tcmb-zorunlu-karsilik-uygulamasinin-suresini-uzatti-3935267",
+     "tarih": "2026-12-15T22:25:23+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/16/thumbs_b_c_02d25c8e1e7008c5845ea96f468fc03c.jpg",
+   "yorum": "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattığını açıkladı. Yeni düzenleme, bankaların kredi verme kapasitesini desteklemek amacıyla zorunlu karşılık oranlarını uzatıyor. Açıklama, ilgili haber ajansları tarafından duyuruldu.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "1d26cc3f636f",
+   "baslik": "Yazar kasalarda kurallar değişiyor: 1 Ocak'tan itibaren zorunlu olacak",
+   "marka": "Gündem",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-12-15T21:29:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/yazar-kasalarda-kurallar-degisiyor-1-ocaktan-itibaren-zorunlu-olacak-haberi-937785",
+     "tarih": "2026-12-15T21:29:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/16/yazar-kasalarda-kurallar-degisiyor-1-ocaktan-itibaren-zorunlu-olacak-0krd_cover.jpg",
+   "yorum": "Hazine ve Maliye Bakanlığı, 1 Ocak itibarıyla yeni nesil ödeme kaydedici cihazların ürettiği elektronik belgelerin kağıt çıktısının zorunlu olacağını duyurdu.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "def825062811",
+   "baslik": "Merkez Bankasından kredi büyümesine ilişkin karar: Süre uzatıldı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-15T21:08:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/merkez-bankasindan-kredi-buyumesine-iliskin-karar-sure-2028e-uzatildi-haberi-937778",
+     "tarih": "2026-12-15T21:08:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/16/merkez-bankasindan-kredi-buyumesine-iliskin-karar-sure-uzatildi-bdtt_cover.jpg",
+   "yorum": "Türkiye Cumhuriyet Merkez Bankası, kredi büyümesi ve kredili mevduat limit artışlarına ilişkin zorunlu karşılık uygulamalarının süresini 28 Ocak 2028 tarihine kadar uzattı.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "5e6b1037c980",
+   "baslik": "Vestel, İtalya'daki bağlı ortaklığı için tasfiye kararı aldı",
+   "marka": "Gündem",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-12-15T17:47:14+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/vestel-italya-daki-bagli-ortakligi-icin-tasfiye-karari-aldi-3797799",
+     "tarih": "2026-12-15T17:47:14+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/15/ver1797356960/3797799/jpg/1280x720",
+   "yorum": "Vestel Elektronik, İtalya'daki bağlı ortaklığı Gruppo Industriale Vesit S.p.A. için gönüllü tasfiye sürecini başlatacağını KAP üzerinden duyurdu. Şirket, bu adımı Avrupa pazarında uzun vadeli değer yaratma ve rekabet gücünü artırma stratejisinin bir parçası olarak nitelendiriyor. Tasfiye, operasyonel verimliliği yükseltmek, organizasyon yapısını sadeleştirmek ve ticari faaliyetleri daha sürdürülebilir bir modele taşımak amacı taşıyor. Vestel, İtalya pazarındaki satışlarını doğrudan ihracat ya da yerel iş ortaklıkları üzerinden sürdürmeyi planlıyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "404de68bc991",
+   "baslik": "Kuveyt Türk'ten KOBİ'ler için yeni kampanya",
+   "marka": "Kuveyt Türk",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-15T08:54:10+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/finans/kuveyt-turkten-kobiler-icin-yeni-kampanya/706221",
+     "tarih": "2026-12-15T08:54:10+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/15/thumbs_b_c_0b5f7b17e9852719a03ab101ce0e386a.jpg",
+   "yorum": "Kuveyt Türk Katılım Bankası, KOBİ'lere yönelik \"Bana Göre Bankacılık\" kampanyasını başlattı. Kampanya, işletmelerin ihtiyaçlarına uygun finansal çözümleri tek çatı altında sunmayı hedefliyor. Dijital POS uygulaması CebimPOS, cep telefonunu güvenli bir ödeme cihazına dönüştürerek KOBİ'lerin satış ve stok yönetimini destekliyor. Ayrıca KOBİ Avantajlar Dünyası ve Elite Kart gibi sadakat ve seyahat ayrıcalıkları da kampanyanın içinde yer alıyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "fc6cdd251ca3",
+   "baslik": "Türk mobilya sektörünün gözü 2030 Dünya Kupası projelerinde",
+   "marka": "Sektör: mobilya",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-12-15T08:27:24+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/turk-mobilya-sektorunun-gozu-2030-dunya-kupasi-projelerinde-/4159434",
+     "tarih": "2026-12-15T08:27:24+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlhXNmNucDBuM3BCWEZZdlhsSUpMNTNuMnFsYWcwT2JKUzdEQ0JnTzItU1RObVEwa0Z2cW95RnlWcGpZX2tyVXg1Uk9TVEZEOGFoRkY3bTBGQ1RVYnRDc2VGdmNmRThjc2c3LXhLTUVDYi10ek85VWJaWDJZOUFkNGxDR0VrU2JGVnJmeDVIb2N2ZFozSi1kdmVKNWloZktW?oc=5",
+     "tarih": "2026-12-15T08:46:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ticari Hayat",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTJNb1BxWTdFNXh1OXFEU0Y2c3dEREN5cDFNanRXcHpXRUxpVHk4a2h5WG5NTDA3ZUF1cWJfZ3Z6LWkwUEdaXzlYREs1dWdrVFdNc2NwTkZ2TW1HLW5MRldEN1pXQ2N1dzdPbXljQTlRbE4zc2lsejd4U0FDQzd6RzVYTUhQWVFyTWVfSER2TGlnQQ?oc=5",
+     "tarih": "2026-12-15T09:34:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Sanayi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ3ZXcWFHejJITmFuanZqblNPV19YZ0JPSmxXNlpoYi1ZUWduZFhqd2VMbmJERTZkUDdrVjJmeDVCUGpNNElWVTFjSy02R3BvSUNlUDNPYW1FTHpXQTAyb3B3RF95YkVIcWlVTjM5YTh0ckxnRlRpcDUxYllpcExOc2ZqYk1Ub2ZCSFhVOTFvSlNzMlhId1I0UVhCNA?oc=5",
+     "tarih": "2026-12-15T09:41:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/15/thumbs_b_c_35178a67e5f6674c512dff06b320b91b.jpg",
+   "yorum": "Türk mobilya sektörü, 2030 Dünya Kupası projelerine odaklandığını duyurdu.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "ac87855c4fb7",
    "baslik": "BMD Başkanı Öncel: Perakendede Kasım satışları Ekim'in gölgesinde kaldı",
@@ -661,6 +839,36 @@
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU1ZIaDVCcmZ5b1N6b0pWMGpHRi1raWs0NU1ES2k0QVNsbzc3RGZPVFBibmVnejdmazhiYTFfSHVVTUxSdzBXM0RqY3NZWlNiUHpNZi1WZ01PYk9ra1RMZmprZkNOS3E1cU43T1hQR3JoUkF5WmJicXdsTndhVjV1VUh4RXV4aUttRmhZYQ?oc=5",
      "tarih": "2026-12-12T20:01:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Son Dakika",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWVhM09MSzZFX21TWEVNQVlLTy1jSWtkUzhYU2VVVkoxZ1BlNHlRdTRmS2loSF9KaVFOV0RVV3J5Vm5hczhHaEFmUEF5RTVSb2lkM1pHU2NXb2JOdjBDd3dnUGQ0MFdyREZnRHBhUzF4WU9zQUhLTlZxQ3Azd3dHdW54bWtWaEVOY0VXUVp0Uy00TGtXN3Q5bUUyQ2NEQdIBmAFBVV95cUxOWjdpUGxqY3k3T0tjRzVfeG9BbWFEYnhZYWtGaTUyUjZ0NWNhdENwYXJ6Zl9EcFBpellvbDA3bUpUc1JvNFQzOURrcGk5T09oa3hCWlhQQTAtbEFHLU5OTUpoR3pCVko1OGI0ZEtCX0djS3ZuWG1qSWR5T1JpQTY1dUFwMVpIZFZvenpHWmhya1RqMjU0SkFSRw?oc=5",
+     "tarih": "2026-12-11T07:09:48+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Aydın Haber, Son Dakika Aydın Haberleri | Aydinpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkRmQTQtWjJXQUplV0k4ODBfQmpvemJWMHhhMHFaUHI1RkJYaW0tYk4xNThGb3RfRE8tbDJXaldpeUROc184RFp3cVJCcTVXLVBQZEJCNlJaU2xGcTJPZ0RCdG9aSHpsLWJ2eEpicEVvZlY3UWV3WTRtdEJJRF9uVGxTdjNVeW5iS0RaZE9wdHhrU2ZGZFAyeFR5MElXQ1FfSFhSTHo5RFRPUkhHbERQcGV2MERpOXhX?oc=5",
+     "tarih": "2026-12-11T07:52:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Mardin Life",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzVkLXNKTTRKRlhsSmVfX2FkTWJzYnZwNEtreUpoQUp0U2wzM09yaktZZmVRN3laNmZPbXZCRlF5WUtiZ2FqMUJ6NE9ON3BxLWp6bGxPN3YtX1FDek1jbXRsZ185YTdzejYwdTBoRG9JR1N3NXRFS1dMS3ZjN0xlWndJT3hvbUxxWnpnUDBMc9IBlAFBVV95cUxPWVdhU1pTZmQ2Y2RkZlNSMjNZeHV5b0NKS0FxWEJwdW56a2lGSVRDdVJZWmthM1V6RGxjdkJneGVFYWQ3MWg5ekFWY054Q2Iwb2N5aVZlNnpqYzVUWkk4X2JiSHpYLWVmMUVjNkZ2WFo0cmsxa2J0dVNtQTltQ0hTTmNhQnZibzZsVmlnV2UxOGd1Vk4z?oc=5",
+     "tarih": "2026-12-11T08:21:14+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Aksaray Yenigün Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU3B2ZHVrYWI4ZHpVT01FbUhyOVdPLTZjRHFDeG9USXQ5aS1Ya2JYRmM3LUxWZFNWdlp4eVJUSFJhMURmZjMzUTRmRkxKTTJwVzVMTVJGdXppUDlrODRJMk9CQWdBRDh2V3AyckgyWHVES2hYdmo4ZnlRX1AtaDFub1dHdmNtMWJTdTFrQW9Kaw?oc=5",
+     "tarih": "2026-12-14T10:00:48+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Çanakkale Kalem Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjdPeF9ReGJwR3FYSXBWcENIOGtWVVQ5eUlieXlXZlFKREdXYXhhOU1MU21WdHJ0LU5CU0NZY1VTR3BmTXN5MVMzR2E3Mk5lLWpKc2xDN1NvZ0ZDckxIQzhCUEtNNGJQMTJfemlnOWxDUkU5OVM4eGdhaGRvX3hJX2V1OHZxZnZuaE5CU1dTbnZQTHo4Q1JtNVhGbFA5T1VibHhuU2NnNnQ4Z2M?oc=5",
+     "tarih": "2026-12-15T21:31:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/04/22/enflasyon-stok-market-istock-1-vbuy.jpg",
@@ -962,6 +1170,34 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "918c85ab970c",
+   "baslik": "GG Arena by Teknosa League of Legends turnuvası final karşılaşmasıyla sona erdi",
+   "marka": "Teknosa",
+   "kategori": "elektronik",
+   "oncelik": 1,
+   "tarih": "2026-12-08T07:43:20+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/teknoloji/gg-arena-by-teknosa-league-of-legends-turnuvasi-final-karsilasmasiyla-sona-erdi-/706086",
+     "tarih": "2026-12-08T08:33:52+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Yeşil Afşin Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYnBjZklUbUJTdnJRRW5JRnVSV0xTSTNnbnVYeXJuTkxuM0JGRURRakdCTHYwVFBnSEUtU3EtS0w0VmVWS1VuYW90ZjJDYktlZUtUemxmVXdueXFLTDIyckY4NzhUS0h3WW1NWWF6YWVxOGxvbWNyTHFBQ24yeHRqZm95dkN2QTVtVzJlRTh0NHNnRHNT?oc=5",
+     "tarih": "2026-12-08T07:43:20+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/08/thumbs_b_c_0d2c192eb7c7601b8202e72fce35009f.jpg",
+   "yorum": "Teknosa tarafından düzenlenen GG Arena League of Legends turnuvasının finali gerçekleşti. İkinci sezonunda 183 takım ve 1.098 oyuncu katıldı, toplam 531 maç oynandı. Finalde Çakıl takımı 3-2 galip gelerek şampiyon oldu ve 250 bin liralık Teknosa hediye çeki kazandı. Turnuva boyunca 125.924 izleyiciye ulaşıldı ve katılımcılar Preo ürünleri ile 50 bin liralık hediye çekleri elde etti.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -1532,6 +1768,18 @@
      "ad": "İş'te Gündem",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjRrVWtmYm5PNjdtcG5QRDZqNVI4OXlUU3IzeTNCU0NSTV9jWlB5em1uNnR4OFJfM2pON1lwYTZ4d19CT0pCT3dhSkx5T2pPdnVuNEdPNjh0WmF6TjNSMVJQN3RNNF9FbUlEZUV1bVJQVUMyVDVmcVJrLWxnZ2RrUnlGdmdNaGNBRUlsYTBPVG11ZmFOd0JSYTU1dw?oc=5",
      "tarih": "2026-12-03T05:53:44+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Nirvana Haber",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvYXFicEJ2Zi1EeW4ybW5xRVJ3dEVmQzRpM2lFZE4zeW8zM2hVQWljSW1HUmZ1dkVESjRFSldnWGtYdy1yMXF1Um9iNDVWTTdtWnNaVjEwLU9XVVRjeHc0M3lFYjg0TmVkT2RscWZIb1UxT0J6UWhDTHV1TW9sUQ?oc=5",
+     "tarih": "2026-12-02T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Tek Referans",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGw4T3k5RnJ2M0FvbmlrVm9odURrMWJHWVVObFh1RkRWeGIzNmt3WldHTWRfNTkycHhRanBNVndicTNhMTh0UzJIYnhtVldjclBYdUVpUjIyMUdzdFJuaVpyaEx6TFBwdjRTMjNNVk1LcEs4Q1pQY2txa3ZkeHc2N3ZMZm9vV1E0cU1DcHZOYlNndVB1MlVPR0RiSVJrWUdqMkRoX25qeDY2eFZUTzdIbldR?oc=5",
+     "tarih": "2026-12-02T13:11:27+00:00",
      "guvenilir": false
     }
    ],
@@ -3559,6 +3807,12 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2xaRnF1UC10QjFVNWNWOVpLQzI5RWZGcHFPWnJHS0tfUjc0TTltTGpkdXJxa0hpc1FwdXlvSjRBczVLNlJMNWRNQ09LTWVBWm8tc1JsT09VM1NGUHRSRzFkejk3LXA3eFV0UGdaVUlXNTJRUWlkTmFScE5uR0IzMGdsYlhYSkl0SGdSdGdQZDdoNnZGLXNVUllfRUZyMlZ6TlE?oc=5",
      "tarih": "2026-11-28T19:04:23+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "AjansHaber",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXFBZkVNZGFmdHZFN3NEcF9pdC1rU0lvVDltc0VlMFhEY3l0RVNkTGIwUlJGYWRTZFRfOVFJSzB5NzRaV21EcU5JZENuQ05iQkpGbGtEazA3bDRUY1IzeWx4X0V1czFtbTh3Q1AzaUZJWGpCSl9BclJJZzg4NlZwUFhnWTZCYVdaTVlabnJfN1I4TkI3R21IOWNVME0xQkEw?oc=5",
+     "tarih": "2026-11-28T08:00:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": null,
@@ -3883,434 +4137,6 @@
    ],
    "gorsel": "https://geoim.bloomberght.com/l/2026/11/26/ver1795677926/3795727/jpg/1280x720",
    "yorum": "Bloomberg HT'nin haberine göre, son günlerde Türk varlıklarındaki hareketler TCMB faiz beklentilerini tersine çevirdi. Önümüzdeki iki toplantı arasındaki ortalama TLREF swapları yüzde 36'nın altından yüzde 37'ye yaklaştı ve 1 ay vadeli TL faiz swapı yüzde 36,67 seviyesinde kaydedildi. Merkez Bankası rezervlerinde son 10 günde yaklaşık 23 milyar dolarlık bir azalma yaşandı. Ayrıca 5‑yıllık CDS 290 baz puana ulaştı ve Borsa İstanbul 25 Kasım’da yüzde 3 civarında değer kaybetti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "c55b22cbb57a",
-   "baslik": "Kayseri Ticaret Odası Başkanı Ömer Gülsoy: Finansman sıkışıklığı üretimi zorluyor",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-25T21:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/ekonomi/kayseri-ticaret-odasi-baskani-omer-gulsoy-finansman-sikisikligi-uretimi-zorluyor-haberi-848881",
-     "tarih": "2026-11-25T21:00:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/11/25/g1-vzsr_cover.jpg",
-   "yorum": "Kayseri Ticaret Odası Başkanı Ömer Gülsoy, enflasyonla mücadele sürecinde üreticilerin finansmana erişiminin zorlaştığını ve kredi maliyetlerinin düşürülmesi gerektiğini vurguladı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "1486078a3284",
-   "baslik": "Arçelik (ARCLK) Beko B.V.’nin sermaye artırımına katılacak",
-   "marka": "Arçelik",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-25T15:18:20+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Paratic Haber",
-     "url": "https://paratic.com/arcelik-arclk-beko-b-v-nin-sermaye-artirimina-katilacak/",
-     "tarih": "2026-11-25T15:50:19+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Borsatek",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qTlB1U1lfSWdKV1RyWkxpTFExcV96bjFkMTVTV0NhRWhMdEYzOTczdTdRaHlvdlFsVFpuVVJ2bjY5Wl9PSmRDZ1FyeXptVHNkX1hpUGFWR0ZJQzhxYUMtcXdCWWRvQy1ubjNhcFN4Z3VpeVVvYk9j?oc=5",
-     "tarih": "2026-11-25T15:18:20+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Rota Borsa",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanZZaUZpajNPOHFPTGlfOEpwQng2MlFSeTlOMkEtUHFlZk1adVdlX19wdDR1cVhzYjMzdG1nemZJTzNxRXR6QS1ia044LWRtUzc1eHAydWQ3VEFTQkdnZlZ1TmZ4N2h3aHBZSkFEQnFPcW1vTk5KVGNNRVh1eWdyS01pbUVxN0FZeVhjOFMxcjR2cVJleE80?oc=5",
-     "tarih": "2026-11-25T15:26:32+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQWZELUtTbzE4OU5zLUtTS01XRDZvZnNtMm1kc1FSYVdQM1FMRVJoS2I4eFZ5SkZ4Z042TWRPVklYYUVHY3VzejNzcGRKNllVMmFsb08tQnVST0I5ZVU1UHNBd3ZLTFhiTWtsSEhWdkNWTG8xQVc1bTQxam0wRmxEdGtnN056clhLYXMtRGhn?oc=5",
-     "tarih": "2026-11-25T15:30:37+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "hibya.com",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTctU2RlLTdMZHcwbEc3VUk4Q2xiamxnaWF3c09lcHg2a0ZhUzdwdGZiVFdRSFRWUDJNUXRjVHhXYzRnamFtQTBMd0pIYkJOR0dOZW9qWTdvSFZnaHdhRjFXdHI2XzF0OVoyc01HTlZtTDJzNmtoaS1iYlZfVHNGUFJ1LS1RWk8zRjhPZkhwT21ZSnlUUGxrMVdiZzExQQ?oc=5",
-     "tarih": "2026-11-25T15:40:20+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Patronlar Dünyası",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkhkUHhhVFctNFh4c0pWU0hNWTRRVmpwQjNhcWdiV25kOU5HWU9WRFFJdGYyUlNhNE8tRFB0WmNaal91MGR6OUlfcmFIdEdWX0RsSGJvWWVfNmlmdUJUYzVkWlRsN0N0aW9QZWxEcGE1bzRzMXhucllmUjgtRFQyOXZZRV9uTjNZTVZaV2RIMzczYUxFTnpJXzRnYTY3SXg0dXRkUk4tM3RkbVYtZDJxNTRMQkU1VzgxbTR0dGxEcWNWaFR5WV84NDFBMA?oc=5",
-     "tarih": "2026-11-25T18:26:51+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "EKOTÜRK",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjFQT1U5X2NPbmotbDJwTEQ5OURpcTdkcGxQckFQRGY2VGdGRlpSR1JsYno2M1FHcXpNT3piRWxrVFAxaHJ5T0dpSEdueTdNTEJITTQyUF9SaEY5bGVpamlyNU9JcmtVRWMweGpPdW5oeV9uOXVmcTJDVmFCTHlzSzh3ME5HVXVYU0E?oc=5",
-     "tarih": "2026-11-25T19:05:13+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Ekonomim",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM0NhX2xiZG1tSThseDFuQ1hRTXdURndhUVM3NzZEX0tPcTlpUi1PQnRYdDQ3UHIzN211dVc3WjM4THdUbFpCc1NkWUhsbV9xQTBMVGJ5X1MyY2taNDF3aGg4NERpOXdYRXphbEpiOXdmemxVa0dfLUM3VnpPd1oydUxOTHoza2tSWExZamtpbVhvYWduOGxzSlFDak5PRmRCb1lkWDh1REVUZWZWaGVBWEoyTFRHWHdEaFgzMTFGeEgyOUY3V1lOTw?oc=5",
-     "tarih": "2026-11-26T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Investing.com Türkiye",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbF9Hb3kzOGo3bjhUUkNTV0VNRGRFc0pHUU83RGxLaWtjbWhIaG5adUhrN1g5TDVERUt6bVBFRVhBUENSdkdhUl9NUF9aU3paSTVUNFFNMGkteEZkZm9vR1NoVFA3V3JSd3NkOXZYUm5PdlZvRmFSRlN4MW9yZ25rSDJ2bkRNSkk4VHNIeVM4ekxkNElHcU5SSUxFRk0xMTRELVo3ZXZYajVSUmVw?oc=5",
-     "tarih": "2026-11-26T08:10:30+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "YatırımX",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEM3aHYwWFZwYTByc1dfbFhjWWV6eURMY2VOLS1sUUxGNEpnT1gyblZDMW5nLVhOVjdxOUI5ZUxFcGVIeGtJblNXV0UwWlB5ak45eWNyUDFEQk9XaU0yR2QwUEx3a1lwY3ozeS1yNnNSeHNvQTBLZUxlT05GVVJoYlBfNlRfamFvLWpDbndHX1NkNWFCbndzLUxSMUN0cDMyMTFxRzdEOWdIQQ?oc=5",
-     "tarih": "2026-11-26T09:03:16+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "urfadabugun",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3Y3WWhwc2hzUE9nOERJTmdfRy1aUXFVQUtEVEd2bEFCZG5WZVRFeU01bnE1dFBLbUNaa3VjMmFvb2d2dEhXX2xhRWZUSXh5ZGhiTUNyWWZzNU10TDZJTjdEelprdkIwc0ppOFpEOWFHYjdlT3ByX0g4LWk5YWV1c0xQMG95emFxeGJpNlA5SHI0NkNNa0gyLTgwYmJQTDlUZHVwd1ZPSGdMOHNvSzM5LXBscG4wc0c0?oc=5",
-     "tarih": "2026-11-25T15:40:20+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "ParaMedya",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbW5KbXU3cWZLcmRMZUNQOExtS05qNHU2LUxySGRFY1dra2tCdjFBMW1uOXpwaWJHenFKSldvaEtPN3c3TWlVamJDemtJbnNQUTVIaW5YSkhSRWcyVHcyMktPS1JUZXJBVVlmSkc5bWYyR1ZwQ0tTdklkd28zRDk0V1hKWVpKbG5PTFZZd2FJcHBSbFFMYUlObFpR0gGfAUFVX3lxTE1qSllQN3hqRlFXaUtNSy1td0RWdDU4WE5RVW5NLUVfSHhRVG1Xbm5RQ0hfei1xVnlfNHRla0swQWxLcExkUEpJcnlnVDdPXzVPbkNJWjRnZG5aNFhYQ09aLU1GR19SdU11MU1DVmJUUmptajZKQm5CYTNZYkNESW9sSjBsV3pUVTVLSFpXSnQ3Y3o1UG1Rdmp4SmxZTGptSQ?oc=5",
-     "tarih": "2026-11-27T20:09:17+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Afyon Star Haber",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM25sdFNHRVl0dlgtenI2d1pEZlJqYXVLM1I3NnRvMTY1cWVvTUh2bFNuT3VRN242dWx6d0NLSzYwSnBYOThrVzBrbl9xbGJNcFpFaHVpYUtSMlZvVkExMmVtV2dpOWVjTkp0U21ZOVFLYlFXVnFYaGxSVXh4Nkk3YTdKcmVSeElzVTFoNWpJZk1lQzZ2R2ZkaFVkLUNPOXNDS0Y5Nl8tZUd2eHJ1dkJ6TVpsMA?oc=5",
-     "tarih": "2026-11-25T15:50:04+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://img.paratic.com/dosya/2026/11/arcelik-arclk-beko-b-v-nin-sermaye-artirimina-katilacak.jpg",
-   "yorum": "Arçelik, Hollanda’da bulunan bağlı ortaklığı Beko B.V.’nin sermaye artırımı için 273,1 milyon Euro tutarında nakdi taahhütte bulundu. Şirket, bu tutarı 2026 içinde nakit olarak ödeyecek. Sermaye artırımı, Beko’nun finansman ihtiyacını karşılamayı amaçlıyor. Açıklama, Kamuyu Aydınlatma Platformu (KAP) üzerinden yapıldı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "b7f5da7614b6",
-   "baslik": "Akıllı telefon almak daha da zorlaşabilir! Fiyatlar yükseliyor, seçenekler azalıyor",
-   "marka": "Sektör: cep telefonu",
-   "kategori": "telefon",
-   "oncelik": 2,
-   "tarih": "2026-11-25T12:10:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya Gazetesi",
-     "url": "https://www.dunya.com/foto-galeri/teknoloji/akilli-telefon-almak-daha-da-zorlasabilir-fiyatlar-yukseliyor-secenekler-azaliyor-galeri-848851",
-     "tarih": "2026-11-25T12:10:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Akıllı telefon fiyatlarının yükseldiği ve model çeşitliliğinin azaldığı belirtiliyor, bu durumun telefon alımını zorlaştıracağı vurgulanıyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "434b13b18c55",
-   "baslik": "İTO'dan ticari kredi faizlerinde indirim çağrısı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-25T09:39:25+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/itodan-ticari-kredi-faizlerinde-indirim-cagrisi-3795628",
-     "tarih": "2026-11-25T09:39:25+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/ito-dan-ticari-kredilerde-faiz-indirimi-cagrisi-3930016",
-     "tarih": "2026-11-25T10:21:19+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/25/ver1795599600/3795628/jpg/1280x720",
-   "yorum": "İstanbul Ticaret Odası (İTO) Başkanı Şekib Avdagiç, konut kredileri, kredi kartı ve kredili mevduat hesabı faizlerindeki indirimleri olumlu karşıladığını belirtti ve ticari kredilerde de benzer indirimlerin talep edildiğini ifade etti. Politika faizinin %36 seviyesine gerilemesine rağmen ticari kredi faizlerinin bu seviyenin üzerinde kaldığını vurguladı. Merkez Bankası'nın KOBİ kredilerinde büyüme sınırını artırmasını da destekledi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "0b9c1fb75577",
-   "baslik": "Arçelik ve ODTÜ-ROMER'den ev robotları alanında işbirliği",
-   "marka": "Arçelik",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-25T08:28:08+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/genel/arcelik-ve-odtu-romerden-ev-robotlari-alaninda-isbirligi/705816",
-     "tarih": "2026-11-25T08:28:08+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdlY4NFp4V2VfVTVWdC1lZXE5LU1zYzFwcDNpUVRQYi0yMjY5UTFGXzEwTU55UFVfZW9ibnplcXU2UnR6cnNaNG9QTHlGUFBCZzQ5UWdkai1UVTk4ZzBka2ZsdGxJMTRjeWNWNGRGcGptbXV4VHlxa0RuNjM0cUJleDNkNkJvdlRWbDlYd2pZaUIta2ZmWFhNck5fMXBIOGM0MjNuNEJuM2dqNHJtZEhNclMtcDM1OFZh?oc=5",
-     "tarih": "2026-11-25T13:58:59+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Havadis",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPanI0SFpndDZlQ0xYUmJaT1pYc3ZhclZtSlhJWnhrR1JjOEdNTnRRU2x4MlpKM0t4M0xnQzdOOGl1elBTa2R1M3BPNUpIdzMxOVVzRDFtVXRoM1BOenVNNnNZVndnbmtWMGphS3NabFV2YkNIZmhGYTVyb2VvSDRkWTBMOVdlQjF5SS1sUlNkSktJa1Noajk0cXVYeGRwX2lVRXVVZTJ3?oc=5",
-     "tarih": "2026-11-25T11:08:42+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Ankara Masası",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZFpMZjVrc1pJcU05eEMyZ2xQVk5ub3BjQUs2YnZKU1NGangxSy0xdE1hUGlVMW1HNG9qN3RFa0duMVkzejBrX2M0cXdFdlg1Njd3RVNnUnVQZ3FWRWtuOEhZMnpmZkpZd1lSSkxKbWpaeTYwdnRPUmk0RWhNMFloWVdhbEY5RWpnMGY1VUhYQWY?oc=5",
-     "tarih": "2026-11-25T11:12:38+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Aksiyon.com.TR",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaFRqQkc2NTBUUnFuX2p6NXdnNUFLbWZjZS1XRXEyUFpfMFVzZk13OEw4LVpmTFZldnNqaUhmYW5rTDEyM3VqdUhnQXkyOERoczJvSVhOMjdaalAwdUc0aGc4YnNZX1ppOEhhNktycVhKV2tGc1RNbnZhM2JnZ2ttdVdoeVhVUE14b01CRE01OEtVYmdXeVk5blBxZkJxQUppY1NCa2ZXd1g2ek5kYnI2Vi0zbVFDdkHSAbwBQVVfeXFMTW5uMzEyMXp4WmJXLVdVSHF3Y1BFR09MOWpJSFEyQ2JvVDA1cnBzaGFzMlBQYkt6QmpPT3ozOE13eVpkREVqS2FYUWp4d3V3TEF1bERvbGw4cGhtQWVhZVlvTjVHVXMwYTEtTnZvT1BiRGloVlVZQTdhMndGVHhxb1hjZHdWdmxTM0ZSTXB4X0d5aUl4emttMjFsc3FSLWhqRm9NZmtXSm15RFRycHVmUXk2LU96YjFrM1poYi0?oc=5",
-     "tarih": "2026-11-25T11:54:25+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Ekonomi Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2dycjBXMDRLOUZxdTZJZy1MdUhMUzNUaXRHcUJaOVdkbFNfV29SUFBoNzVnOG1YcjQzQ0doZXVGOGptZnZNTjI4c1daUzlGRk1xTkMtTFM3aVBHaEtTMXlGWDNrMS1NRktCVWZTOE9BVlp3ZGtTdTZFN2JIZnRZUGVsR1UzM2psaVNTazRNbUZ6SHdRU1E?oc=5",
-     "tarih": "2026-11-25T12:16:17+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber Kenti",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOHdXX0l6V2ZEXzRNSk16UG8tdGt3Q0tYbVZkb1dVUWZKdXo2RGdERmdLSTY5bE9kd3pVYWhNYjR0MUtiRE0td255cDdHVFNsYmNVaXdvREVRcVp5OEVvMDlUYTJkRDlJQlF6OVRDSTdNS3pmWjdJWlZidUhicHRZT1FtbmgteUk0M29JYTdOYw?oc=5",
-     "tarih": "2026-11-25T12:16:52+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Ekonomist",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSnctcnZKeTFpVm1wb2daSjVBeDBvX0pGOHNVNF91cDVsR3hqc2tDVElLbnJvcmdqQUpvZ0hTN0NuaWdrZzFZV1YxWFd1YkNzNEEwT2tIdTRsUnRWYUM3cnUtdEpyMmdROXpRcE1GTzJOYlktMmNDZEl1NmFFN2dHQ3BKWUhqandobVE1NXR6YzdjRGJjXzh3NVVuNDhZdk9waTg0OXZxd2JEZw?oc=5",
-     "tarih": "2026-11-25T12:42:57+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Türkinform",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNHZRTW9NNXFfMW5QWkRBdVJwbzRyWmFVQWE4bVNjSmpMSVMtN0FmZXBFbThKemY1S2NZdWxxZHYzVERtdE9ybFFvQ0tsbkg4aEltTVlyNEN1RmJzMlYxZ2hoOHA1Q3UzUDdlN0ZBTDdhM05rcHh2dUUyY3hjcjRqZHhQZlBULVJGeWZNVg?oc=5",
-     "tarih": "2026-11-25T13:17:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yorumla",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTZvNEFnMjUxRlJCOUNsVldhRl9zN01tTlRkY2dqdmstMk41cmdJenZNdkF1elZVbGp0Z3p4d0tiNnUwUDJObThJSldCZDhWcHhDTVo4QXNjeXJvSnN4dkdXMUdsTURZWnFhRmwzNldqTHVuOFpONjltMmt3Z2xrSXliclRsV0NEb0dmak9ONk1LbnVTNXdUVG9na2VCWXdHYlJTamUzRkxtUQ?oc=5",
-     "tarih": "2026-11-25T14:42:42+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "www.baskenthaber06.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVW1sdkxRMV9JTDZrbW9PdWtTUHNHS0g0MTRDTjItcDFXTE1WY2pOUFpNZjVUcllQak5RU2oxd2xEUkRndWV4X1NTdXpDWjB2Mm5rRkZYT0Y2N1ktcWhVbUtkeGpidnhyY3RUVWNxMG90Ukk1eHdPRzVtRDcxbTJYNDA1WGc2UmRNRXVKcUUxRi1rOHJaRlJlbEhqY0pfLUxobGNGUg?oc=5",
-     "tarih": "2026-11-25T15:22:30+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber Ege",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMHF3TGtSandRYjBidk1icGYzYi1HMVhrZERPQWhUQVhJRHI5Q3NXXy1YQVh0S0x5SnVBcDBkaVc3YXM0Y0dCNHZvSEM5TWxNaU9hdE1xRkdvN0ZwcWZfZUprZ2NfNktUaW9oQ2dhb0FnMWxpYmVZdUg0UTBfMllmeXh2cTlMOVhxMFM0c04wMnVrTjJNYmdLNWgwaklPZVVjRkNiZDVZV0pGQWlJajZYTnlFWkJiajdr?oc=5",
-     "tarih": "2026-11-25T17:43:36+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Saray Medya",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQazVPckVvUmdYQnF6T3BkbVUzM1FicE51d0RpWG1LcWp3cll5dTIwWVhHZlowRDBMaEZKWVdmQ2ZKdllmRzJwZGVJMXZRd0ROVVgtMFhhRnBUaUttYXF4Y3FfV3dfa3ZGZWFjNHVScHBkUjBHNXNyUVoxNWZZa0lzc0JXanRtOWcydWxoOGRwRldmUQ?oc=5",
-     "tarih": "2026-11-25T18:02:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Alparslan Diyarı",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeS1TbDlydTdtQlJNZW1tb18zdTJydGw0Q19Ib0M1dFlQaW1ueERRd09KajI2RXpMNEJfNEl6SmVNdmQ2YmFiTlhETThxc0dCUmNjNmp1N0lWall6Znd2UU1Pa1ppaW5yMVRXbFZGVGJycTNvYTE3VUg3bF9INl9jUXNyR3ZNME1mbEVRUE1IdlNhWlE4cFNjUnhR?oc=5",
-     "tarih": "2026-11-25T22:27:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "HaberXR",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2NETXhDckgwTVUtNXp4N2VyQ1NIbGRuWFRwcEJUd2Y3a2lWRFV4Rko2VjRjQ1JGMEdpOThOQW1zdE5zcXlPZm1jTGhOQmg3MU5TcWxTeDBqbU5PdGNzNERCc1dkNHdQNGcyalBnenVXQXhYTllKNzdHWjN4c3R5MzlKQ1Y3SEZKZkxFNW1HdHpOY1pvSmYzY3BubF9NQ1JpOTBRQ1RfLWVaWTg?oc=5",
-     "tarih": "2026-11-25T11:34:55+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Mersin Haber",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQlVPdktfSlZTYTNKV2NveUJLdDJ5OWZDZVUyTm0xdnNiRDRNYUQ0OTdRSTFhMlNTdUxwem93ODJzRXpGcDlMLVVuY3dfSGdwZHpaclFreWczQmdmSmZ3YTVKM1pQTDNOUm43U0d1M2JHcUxpMV9nRC1TTXVRTWFJQTAwa3pTd2JOQU5WVGVTVzVYd20zSjc2UGNPdDFpc0hsV0dkRFRDaGk5OG11Sy1vMFVB0gFXQVVfeXFMT0lXUWktNzlNaU1aMnJxQ0s0QldiZVFqbjdweXJyVEtLaXByaXkwZHZYQUhSejdnOFVkaWdSN24tTDUzWW1UeUozMjFuODVpSFhDeFkzeXQ0?oc=5",
-     "tarih": "2026-11-25T11:48:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Olay Gazetesi Bursa",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeDlQcWNyNDc4QktSU3RVVWJFVDdBelB2LTZBREFCcWZxdHVTdmw0RWN6a3g2RDQtZV9CZG1ycGpaQ0p0U2ZtT3JmZHNjRGpJX2VVYUxTcTY5aWREWmExY21DczNNaHZwQ2ZWYlNLMk9mdk9UZ08taTJkdHBBRVlJa2RRaUJzWjJJa3lVMUt1RVZwMFBBTWZITTBMVGhOMXhXQzNUONIBpAFBVV95cUxOeDlQcWNyNDc4QktSU3RVVWJFVDdBelB2LTZBREFCcWZxdHVTdmw0RWN6a3g2RDQtZV9CZG1ycGpaQ0p0U2ZtT3JmZHNjRGpJX2VVYUxTcTY5aWREWmExY21DczNNaHZwQ2ZWYlNLMk9mdk9UZ08taTJkdHBBRVlJa2RRaUJzWjJJa3lVMUt1RVZwMFBBTWZITTBMVGhOMXhXQzNUOA?oc=5",
-     "tarih": "2026-11-25T11:48:15+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Adıyaman Güne Bakış Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQW5qbVNHQWNINDBzUUdkX3hXMzYwT1dzYnh4N0FOemJmUVdYWjRRVnB3X0lrZmN2YXdoNzhyX1RPYnJWR3lYMmR3N2FPb1pzd3B0aXZ1N3N6eDd2V0lJdjl1RDFRcmFjSmNSUTcwbUlDLURqdVE1U0h2cEZia1lGQkxVUkRWQ3NQLTUyNGxqUHhpZkZ4WHBSSV9tR05DbnBpZ2JnTjZwUmNuQnJldEFsMTFRUjRvdEZV0gG4AUFVX3lxTFBBbmptU0dBY0g0MHNRR2RfeFczNjBPV3NieHg3QU56YmZRV1haNFFWcHdfSWtmY3Zhd2g3OHJfVE9iclZHeVgyZHc3YU9vWnN3cHRpdnU3c3p4N3ZXSUl2OXVEMVFyYWNKY1JRNzBtSUMtRGp1UTVTSHZwRmJrWUZCTFVSRFZDc1AtNTI0bGpQeGlmRnhYcFJJX21HTkNucGlnYmdONnBSY25CcmV0QWwxMVFSNG90RlU?oc=5",
-     "tarih": "2026-11-25T11:58:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWThOZmJWY040MkVEZFdnTjU1SWo4eE9wLVkwNk95QVVSQ09fd3diOHl6OGM4RjJjNUd6VVF3dU4tVFhScnZyZ09FcVVHRHZsZmRXcm9Ecm1vLXpmWEpqZWZwTFlUd19weWhnWjlJU29KS0NhMUVaSkNiVGZCMkc4SGtXU3YyYkN2RW1SWlNhdzBSMUtfTWhaU1dUVXBYQkVSXzVPVG93?oc=5",
-     "tarih": "2026-11-26T02:18:12+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber Gündemim",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVklCTldyVkVITEdyaWF6aE5WWTlWWlI2ZHdob1phbGV4QmR1aWZmT21ZdEUyNGFHTUthQUNQbjBmRnUxQldIdXk5ZS1yZkVsNy15Sk5ZeF9RTTRhOG5HbUM0WXpoanNqZlNRVHJwd3VubzQzVkdwb2k0NzhYQWpBaWFNbjhxQXVrNHhDZ0xwYURHRFJ2MWZqTkJLZW40MVVLU25sZG10VTRzV2hhUVM1RHQ3QnBHTFY4MGhjMzd0M2Q?oc=5",
-     "tarih": "2026-11-26T04:02:54+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haberton",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdU5XUGpGNi00SEx3MDRuM2JmUE9sYkNva0h5ajU1MnRnajhTQjhBdTA5ZFMyTHhnTlM3ZmV0c0lKODVLN2oxemJ2c0M3VWQtU0FzeWxlNk9oR0RJSHRUV2xrZzZYOWVmWlZkUXM5YmdNZDdFbE5SR09Id2lXT1B4UC1rVXg4bHc5bGg0NFljSy1CNmEyaS16WmpRWjZCaUFjUm5HOFluRXlaZUtwUkpoaFJ5TlQ?oc=5",
-     "tarih": "2026-11-25T11:29:47+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/25/thumbs_b_c_a5860eeb23dd90a00bd5b5a34b2f36f2.jpg",
-   "yorum": "Arçelik, Orta Doğu Teknik Üniversitesi Robotik ve Yapay Zeka Teknolojileri Araştırma ve Uygulama Merkezi (ROMER) ile ev robotları alanında AR‑GE işbirliği başlattı. İşbirliği kapsamında akademik bilgi birikimi, Arçelik'in ürün geliştirme ve tasarım deneyimiyle birleştirilecek. Şirket, mutfak, salon ve yatak odası gibi farklı ev bölümlerinde kullanılabilecek akıllı robotik sistemlerin prototiplerini oluşturmayı hedefliyor. Bu amaçla ROMER bünyesinde Home Robotics Arena adı verilen bir araştırma ve geliştirme alanı kuruldu.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "a6112efebebb",
-   "baslik": "Arçelik ve ODTÜ-ROMER'den fiziksel yapay zeka alanında stratejik iş birliği",
-   "marka": "Arçelik",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-25T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/arcelik-ve-odtu-romer-den-fiziksel-yapay-zeka-alaninda-stratejik-is-birligi-3930085",
-     "tarih": "2026-11-25T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb05VMHRyR0lJT0RrUFVsSlRKRm5PTGxaWnlpZThPQ0FIUGpydjhfZHNBbnB0MC03OXI1bWtiYUJGVDNKSGxGanlQd3hseTNfLWpvRGQtQ3pRTzNiUG4zWFM3QzR4RURCUFlBVl9oQUt6djRPZldadElvckF2ZzhILWdqV3VBeW1KQ3VTazJ2NEdPdDJiSXhjbFRySlJPUWdmXzIxdjhfUQ?oc=5",
-     "tarih": "2026-11-25T08:28:08+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Aksiyon.com.TR",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaFRqQkc2NTBUUnFuX2p6NXdnNUFLbWZjZS1XRXEyUFpfMFVzZk13OEw4LVpmTFZldnNqaUhmYW5rTDEyM3VqdUhnQXkyOERoczJvSVhOMjdaalAwdUc0aGc4YnNZX1ppOEhhNktycVhKV2tGc1RNbnZhM2JnZ2ttdVdoeVhVUE14b01CRE01OEtVYmdXeVk5blBxZkJxQUppY1NCa2ZXd1g2ek5kYnI2Vi0zbVFDdkHSAbwBQVVfeXFMTW5uMzEyMXp4WmJXLVdVSHF3Y1BFR09MOWpJSFEyQ2JvVDA1cnBzaGFzMlBQYkt6QmpPT3ozOE13eVpkREVqS2FYUWp4d3V3TEF1bERvbGw4cGhtQWVhZVlvTjVHVXMwYTEtTnZvT1BiRGloVlVZQTdhMndGVHhxb1hjZHdWdmxTM0ZSTXB4X0d5aUl4emttMjFsc3FSLWhqRm9NZmtXSm15RFRycHVmUXk2LU96YjFrM1poYi0?oc=5",
-     "tarih": "2026-11-25T11:54:25+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber Ege",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMHF3TGtSandRYjBidk1icGYzYi1HMVhrZERPQWhUQVhJRHI5Q3NXXy1YQVh0S0x5SnVBcDBkaVc3YXM0Y0dCNHZvSEM5TWxNaU9hdE1xRkdvN0ZwcWZfZUprZ2NfNktUaW9oQ2dhb0FnMWxpYmVZdUg0UTBfMllmeXh2cTlMOVhxMFM0c04wMnVrTjJNYmdLNWgwaklPZVVjRkNiZDVZV0pGQWlJajZYTnlFWkJiajdr?oc=5",
-     "tarih": "2026-11-25T17:43:36+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Alparslan Diyarı",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeS1TbDlydTdtQlJNZW1tb18zdTJydGw0Q19Ib0M1dFlQaW1ueERRd09KajI2RXpMNEJfNEl6SmVNdmQ2YmFiTlhETThxc0dCUmNjNmp1N0lWall6Znd2UU1Pa1ppaW5yMVRXbFZGVGJycTNvYTE3VUg3bF9INl9jUXNyR3ZNME1mbEVRUE1IdlNhWlE4cFNjUnhR?oc=5",
-     "tarih": "2026-11-25T22:27:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/11/25/ver1795615075/3930085/jpg/1200x628",
-   "yorum": "Arçelik ve ODTÜ‑ROMER, ev robotları alanında stratejik bir iş birliği başlattı. ODTÜ‑ROMER’in akademik uzmanlığı, Arçelik’in ev teknolojileri ve ürün geliştirme deneyimiyle birleştirilecek. Ortaklık, bilimsel gelişmeleri günlük yaşamı kolaylaştıran akıllı robotik sistemlere dönüştürmeyi hedefliyor ve prototiplerin test edileceği Home Robotics Arena’yı kuracak. Proje, Türkiye’de derin‑teknoloji ve üniversite‑sanayi iş birliğine örnek teşkil etmeyi amaçlıyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "02a6e56a5768",
-   "baslik": "Arçelik ve ODTÜ-ROMER’den fiziksel yapay zeka alanında iş birliği",
-   "marka": "Arçelik",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-25T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/egitim/arcelik-ve-odtu-romerden-fiziksel-yapay-zeka-alaninda-is-birligi-2988505",
-     "tarih": "2026-11-25T11:27:19+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Ekonomi Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2dycjBXMDRLOUZxdTZJZy1MdUhMUzNUaXRHcUJaOVdkbFNfV29SUFBoNzVnOG1YcjQzQ0doZXVGOGptZnZNTjI4c1daUzlGRk1xTkMtTFM3aVBHaEtTMXlGWDNrMS1NRktCVWZTOE9BVlp3ZGtTdTZFN2JIZnRZUGVsR1UzM2psaVNTazRNbUZ6SHdRU1E?oc=5",
-     "tarih": "2026-11-25T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Aksiyon.com.TR",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaFRqQkc2NTBUUnFuX2p6NXdnNUFLbWZjZS1XRXEyUFpfMFVzZk13OEw4LVpmTFZldnNqaUhmYW5rTDEyM3VqdUhnQXkyOERoczJvSVhOMjdaalAwdUc0aGc4YnNZX1ppOEhhNktycVhKV2tGc1RNbnZhM2JnZ2ttdVdoeVhVUE14b01CRE01OEtVYmdXeVk5blBxZkJxQUppY1NCa2ZXd1g2ek5kYnI2Vi0zbVFDdkHSAbwBQVVfeXFMTW5uMzEyMXp4WmJXLVdVSHF3Y1BFR09MOWpJSFEyQ2JvVDA1cnBzaGFzMlBQYkt6QmpPT3ozOE13eVpkREVqS2FYUWp4d3V3TEF1bERvbGw4cGhtQWVhZVlvTjVHVXMwYTEtTnZvT1BiRGloVlVZQTdhMndGVHhxb1hjZHdWdmxTM0ZSTXB4X0d5aUl4emttMjFsc3FSLWhqRm9NZmtXSm15RFRycHVmUXk2LU96YjFrM1poYi0?oc=5",
-     "tarih": "2026-11-25T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber Ege",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQWxxVUxiQ2Y1cVF3RG5WeFFaaXVmT2VqSHZjNTM5SkJiRVhpYXpJRHJQcmZqTmNHcTJzSEFKQ1ZzWGkybWZVOTJvWFdUSThYaTd6UGpqVllPS2NXN2MxcXFPTmdBTmZZVV9ZUlhieHVzVTFmZzNmeXJraVB0RlVfalpKVGhOd0NrekJhcTFSU0dYNmVEZFdYbk9LTzVKbl92WUVZZkQyczVXaUFlcTNiYTVXVk1peDgzd3JQNHd3?oc=5",
-     "tarih": "2026-11-26T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Alparslan Diyarı",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeS1TbDlydTdtQlJNZW1tb18zdTJydGw0Q19Ib0M1dFlQaW1ueERRd09KajI2RXpMNEJfNEl6SmVNdmQ2YmFiTlhETThxc0dCUmNjNmp1N0lWall6Znd2UU1Pa1ppaW5yMVRXbFZGVGJycTNvYTE3VUg3bF9INl9jUXNyR3ZNME1mbEVRUE1IdlNhWlE4cFNjUnhR?oc=5",
-     "tarih": "2026-11-26T08:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://image.dha.com.tr/i/dha/75/0x0/6b06c5f63a6c09d3442a9c21.jpg",
-   "yorum": "Arçelik, ODTÜ‑ROMER (Robotik ve Yapay Zeka Teknolojileri Araştırma ve Uygulama Merkezi) ile ev yaşamında kullanılacak fiziksel yapay zeka çözümleri geliştirmek amacıyla iş birliği yaptı. İş birliği, robotik ve yapay zeka teknolojilerinin tüketici ürünlerine entegrasyonunu hedefliyor. Anlaşma 25 Kasım 2026 tarihinde duyuruldu. Bu gelişme, Arçelik'in gelecekteki ürün portföyüne yenilikçi özellikler kazandırabilir.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "fca8b3171441",
-   "baslik": "TCMB, dolar/TL swap ihaleleri açtı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-25T07:10:11+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/tcmb-dolartl-swap-ihaleleri-acti-3795615",
-     "tarih": "2026-11-25T07:10:11+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/tcmb-doviz-karsiligi-tl-swap-ihaleleri-acti-3929972",
-     "tarih": "2026-11-25T08:29:37+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/25/ver1795590662/3795615/jpg/1280x720",
-   "yorum": "Türkiye Cumhuriyet Merkez Bankası, 1 hafta, 2 hafta ve 1 ay vadeli dolar/TL swap ihaleleri açtı ve her bir ihale birer milyar dolar büyüklüğünde. Bu adım, bankaların döviz karşılığı TL likidite sağlaması amacıyla gerçekleştirildi. Aynı dönemde net rezervler, swap hariç 17 milyar dolardan 11,2 milyar dolara geriledi.",
    "neden": "",
    "gundem": false,
    "onem": 4,
