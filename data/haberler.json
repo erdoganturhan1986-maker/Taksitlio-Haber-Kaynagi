@@ -1,7 +1,113 @@
 {
- "guncelleme": "2026-12-16T00:41:54.251488+00:00",
+ "guncelleme": "2026-12-16T15:36:36.298408+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "83c1450cf635",
+   "baslik": "Restoran ve kafelerde hesap ödeme sistemi değişebilir: 1,5 milyon çalışanı ilgilendiriyor",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-16T15:36:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/restoran-ve-kafelerde-hesap-odeme-sistemi-degisebilir-15-milyon-calisani-ilgilendiriyor-haberi-937988",
+     "tarih": "2026-12-16T15:36:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/16/restoran-ve-kafelerde-hesap-odeme-sistemi-degisebilir-15-milyon-calisani-ilgilendiriyor-qgk4_cover.jpg",
+   "yorum": "TURYİD Başkanı Kaya Demirer, kredi kartıyla bahşiş ödenmesine yönelik hazırlanan yeni düzenlemenin ayrıntılarını açıkladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "d70a8c21f698",
+   "baslik": "Akıllı telefonlarda yıllar sonra büyük değişim, bataryalar sökülüp takılabilecek",
+   "marka": "Gündem",
+   "kategori": "telefon",
+   "oncelik": 2,
+   "tarih": "2026-12-16T14:50:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/sektorler/teknoloji/akilli-telefonlarda-yillar-sonra-buyuk-degisim-bataryalar-sokulup-takilabilecek-haberi-937978",
+     "tarih": "2026-12-16T14:50:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/16/akilli-telefonlarda-yillar-sonra-buyuk-degisim-bataryalar-sokulup-takilabilecek-y3no_cover.jpg",
+   "yorum": "Avrupa Birliği, akıllı telefon ve diğer elektronik cihazlarda gömülü batarya tasarımlarına yeni kurallar getirdi. 18 Şubat 2027 tarihinden itibaren piyasaya sürülecek cihazların bataryaları kullanıcı tarafından değiştirilebilir olmalı. Bu düzenleme, yedek parça erişimi ve tamir kolaylığı açısından üreticilere yeni sorumluluklar yüklüyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "33b657993b43",
+   "baslik": "Bankacılık sektörünün temsilcileri TCMB Başkanı Karahan'la buluştu",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-16T12:34:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/bankacilik-sektorunun-temsilcileri-tcmb-baskani-karahanla-bulustu-haberi-851220",
+     "tarih": "2026-12-16T12:34:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi/4161277",
+     "tarih": "2026-12-16T12:36:08+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi-3935461",
+     "tarih": "2026-12-16T12:47:59+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/05/14/fatih-karahan-smm2_cover.jpg",
+   "yorum": "Türkiye Bankalar Birliği (TBB) Yönetim Kurulu, Türkiye Cumhuriyet Merkez Bankası (TCMB) Başkanı Fatih Karahan ile bir araya geldi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "bc8589014069",
+   "baslik": "Kuveyt Türk'e International Finance Awards 2026'dan \"En Yenilikçi İslami Kredi Kartı\" ödülü",
+   "marka": "Kuveyt Türk",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-16T08:24:54+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/finans/kuveyt-turke-international-finance-awards-2026dan-en-yenilikci-islami-kredi-karti-odulu/706259",
+     "tarih": "2026-12-16T11:46:12+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Fintechtime",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc3JVbTNhbHNxOEJxYUxaMTNNdWJhdzU5M2Jjd2tkYmZUTU5Qc05KNzBDQW04MVpKYTFLdEFNbW1TVnRWaWtwSk0zZHJscVdpRXlTN3lKY3p1Mkg2VzdxVGIzTEY5NGx1MGxhU1BkNVd5LXVWeTFxTlZHeXA3WkZCeXVjeFZLTUhiamY0R25xWEJvMXJNSXZFZUtnOHQxVU5xYzZuS2pn?oc=5",
+     "tarih": "2026-12-16T08:24:54+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/16/thumbs_b_c_06b410fcaed7d0e76715a8a46683f77d.jpg",
+   "yorum": "Kuveyt Türk'ün yeni nesil “Sağlam Kart” kredi kartı, International Finance Awards 2026’da “En Yenilikçi İslami Kredi Kartı” ödülünü kazandı. Kart, yıllık aidatsız olması, Altın Puan birikim sistemi ve eğitim‑sağlık harcamalarında vade farksız taksit gibi özellikleriyle öne çıkıyor. Banka, bu ödülle ürününün yenilikçi yapısını uluslararası alanda tescilledi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "4382802cc385",
    "baslik": "Elektronik ve perakende ticarette idari para cezaları artırıldı",
@@ -14,6 +120,18 @@
      "ad": "Bloomberg HT",
      "url": "https://www.bloomberght.com/elektronik-ve-perakende-ticarette-idari-para-cezalari-artirildi-3797825",
      "tarih": "2026-12-15T22:42:08+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/e-ticarete-iliskin-ihlallerde-uygulanacak-idari-para-cezalari-yeniden-belirlendi/4160846",
+     "tarih": "2026-12-16T07:34:12+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/e-ticarette-cezalar-artirildi-3935353",
+     "tarih": "2026-12-16T07:56:02+00:00",
      "guvenilir": true
     }
    ],
@@ -269,6 +387,28 @@
    ],
    "gorsel": "https://cdn.iha.com.tr/Contents/images/2026/12/13/20261212aw853006-0.jpg",
    "yorum": "Kayseri'deki Kumsmall Alışveriş Merkezi'nde yeni bir mobilya mağazası açıldı. Açılış töreni yoğun katılım ve uzun kuyruklarla gerçekleşti. Ziyaretçilere alışveriş zorunluluğu olmadan hediye dağıtıldı ve özel indirim kampanyaları sunuldu. Bu etkinlik, mağazanın tanıtımı ve müşteri çekmesi amacıyla düzenlendi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "7e49b6ec331b",
+   "baslik": "Mobilya mağazası açılışında izdiham",
+   "marka": "Sektör: mobilya",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-12-12T11:46:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Habertürk",
+     "url": "https://yerel-haberler.haberturk.com/kayseri-haberleri/mobilya-magazasi-acilisinda-izdiham-119550072",
+     "tarih": "2026-12-12T11:46:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://im.haberturk.com/yerel_haber/2026/12/12/ver1797076894/119550072_640x360.jpg",
+   "yorum": "Kayseri’deki Kumsmall Alışveriş Merkezi’nde yeni bir mobilya mağazası açıldı ve açılışta uzun kuyruklar ve yoğun katılım yaşandı. Açılışa özel kampanyalar ve 200 kişiye hediye dağıtımı yapıldı, bu da ziyaretçi ilgisini artırdı.",
    "neden": "",
    "gundem": false,
    "onem": 3,
@@ -869,6 +1009,18 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjdPeF9ReGJwR3FYSXBWcENIOGtWVVQ5eUlieXlXZlFKREdXYXhhOU1MU21WdHJ0LU5CU0NZY1VTR3BmTXN5MVMzR2E3Mk5lLWpKc2xDN1NvZ0ZDckxIQzhCUEtNNGJQMTJfemlnOWxDUkU5OVM4eGdhaGRvX3hJX2V1OHZxZnZuaE5CU1dTbnZQTHo4Q1JtNVhGbFA5T1VibHhuU2NnNnQ4Z2M?oc=5",
      "tarih": "2026-12-15T21:31:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Anka Haber",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT3hLYUFrRTJ3VWEtMnYwcmlLT25EWmJyUjNDeDNHME9uaWVJcDlKN09xamY5ZWpHaVRWSVpYRGFqYTJPSUJ6Qjl2dUVPOXhpa1dORFIzU0p0WFh4WHhBTlAzcGw0S0IxVm1GQ3d4NlN6cVVqdE5icng0dXFLcEpOY2F3eWxqeG56ZGdSanpkVkhkRDR4bktuVTllR2lTTy1sTHh2VTk5SHBXRDZldjU2TE9ZZmlGUDJ0T0tia3pid0Z3cHJNNUNQQ3dn?oc=5",
+     "tarih": "2026-12-11T07:18:37+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "İlke Haber Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaFY5Q1pKRjZ3ZVZHRGcxSFotZUZtVmZZN2IyM0JCMTJ2V09tVGJqM1NVVndreVp3SnRrVU9jNnBqSXNtTE1taklTZE44Q3Z2ZHZXdEV5d0NOOFVTckpwUFlUZTVpSnhwY25CTWhOR1pOaEt3d0JoeWpObzFZQXczQlBpdEtCYTc1dHM0?oc=5",
+     "tarih": "2026-12-11T07:49:56+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/04/22/enflasyon-stok-market-istock-1-vbuy.jpg",
@@ -1098,6 +1250,28 @@
    "neden": "",
    "gundem": false,
    "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "444b0c7b1a3a",
+   "baslik": "Kuveyt Türk özel bankacılık hizmet ağını genişletiyor",
+   "marka": "Kuveyt Türk",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-09T12:42:45+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/finans/kuveyt-turk-ozel-bankacilik-hizmet-agini-genisletiyor/706125",
+     "tarih": "2026-12-09T12:42:45+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/09/thumbs_b_c_f6581cf48c07961465ded88e7a54c0fc.jpg",
+   "yorum": "Kuveyt Türk Katılım Bankası, İstanbul Nişantaşı'nda yeni bir özel bankacılık şubesi açtı. Şube, yüksek segment müşterilerine birebir finansal danışmanlık, varlık yönetimi ve katılım temelli yatırım çözümleri sunuyor. Açılışta bankanın yöneticileri ve uluslararası temsilciler yer aldı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -1347,6 +1521,40 @@
    ],
    "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/07/thumbs_b_c_0f2ab2f3cc3b97df7f6d2157c76e1dc5.jpg",
    "yorum": "Türk mobilya sektörü, küresel pazarda rekabet gücünü artırmak amacıyla sürdürülebilir üretim odaklı stratejiler geliştirecek.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "151f0e720069",
+   "baslik": "Kombi ve petek bakım hizmetinde kullanım oranı yüzde 73'e çıktı",
+   "marka": "Sektör: ısıtma ve soğutma",
+   "kategori": "iklim",
+   "oncelik": 3,
+   "tarih": "2026-12-07T07:30:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/ekonomi/kombi-ve-petek-bakim-hizmetinde-kullanim-orani-yuzde-73e-cikti-2995719",
+     "tarih": "2026-12-07T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "İşçi Haber",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWp2S0IxQUFDcDM4VlB6a3RRVF9OZ0d0RXZmeTlleHJkWEZjZWxpenA2LUNMUkRQMTU4ZjA1cEplbm1tb1JPenlkNVZDWlZ5WS1maDNiR3NTVENMM3k0RTVRenFvMW9uMUVleGFJNm5JMWRRVFBKdVRpWkdUNHhtcFVKRlM5SlhrdWNTcTJ1ek9sZGpyc0tidFRfSElkam1XWUdmYlByOHg?oc=5",
+     "tarih": "2026-12-07T07:30:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber Extra",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1dsSTdTWjRUdnNVVDNvZWpqcDlZdjNQTFFZTXZibk9vRmFHeWFyU25YT0lidXFab09yREZqaDJ2ZUxYa1V4UWFHRTd0MjdtajdZdHRLNzJZdEZHdjZnMm9URmp4OW9QanladGttWmc4a2FxZFpyTDRMRFlIRzY0UTBoSHBsUU9nTDk5WnZNejdLMFk5U0x5ZDZ2YWd1UkpsWW9OanBDQXpZZjBjR1J1LWRGdw?oc=5",
+     "tarih": "2026-12-07T08:34:22+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://image.dha.com.tr/i/dha/75/0x0/6b16611afc48d8fd90f7f962.jpg",
+   "yorum": "MediaMarkt Türkiye'nin verilerine göre, kombi ve petek bakım paketinin kullanım oranı son altı ayda %27'den %73'e yükselmiştir. Soğuk havaların etkisiyle bu hizmetlere talep artmıştır. Haberde, kullanım oranının %73'e çıktığı belirtilmiştir. Veri 07.12.2026 tarihli olarak paylaşılmıştır.",
    "neden": "",
    "gundem": false,
    "onem": 3,
@@ -3910,236 +4118,6 @@
    "neden": "",
    "gundem": true,
    "onem": 5,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "655762fdd7ce",
-   "baslik": "İş Bankası Maximum Mobil'i yeniledi",
-   "marka": "İş Bankası",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-26T14:02:57+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/finans/is-bankasi-maximum-mobili-yeniledi/705857",
-     "tarih": "2026-11-26T14:21:23+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "FintekWins",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1veUd3bnF2ajYxQ2RhS2RQbHEzQ2JtOUR4RU9TcDdmUXY5RFkzdVFuQU0wYktxcGw2N2NOVHpqUERud2t1ZmV1MWZZYjFJc1pNNzJ4eFgzb21oRzRHTmxGU1hOQjBvckpVM2hrMlM1cw?oc=5",
-     "tarih": "2026-11-26T14:02:57+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "DHA | Demirören Haber Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDktanoyTFVCTDFLMGxPLUVtWk1kN3lhMnVEOFNEMmU3MHNOM1Fwbld4Ymd1Y2pnVXNHUElrWmNvaHF2a2xreFJvOXBBcWgzdXFiUjZFaUdVNFBYYkFkV3FUVFVCb1Y3V3pXVEZpMGFhY2NQbUd3VERtejVGXzloeHdSQmltR09GYWcwQmdaQWdWcGxqYUpjVkM1cGZ3YlFFazkw?oc=5",
-     "tarih": "2026-11-26T12:29:45+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Fintechtime",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTEwcFBWaFpDdnA5VnlkT0kyemoxY3dJRGR0bG44SWpsRzZydFpfV295SGNaVURPUno2cHlmMy1fUWx0ZmFnT3lkUkpvcFNnY2Y3bHRfcnRqekNLeGJGNDd0WWNuTTNQbDJUOFlWMk9fMXlDWW5aZ2h0VDhlcUEwZFE2a2VuSUZQT0FCOWt2enVfNWJxa1JFTUppc3NHVFJTVzRXVWRWOA?oc=5",
-     "tarih": "2026-11-26T08:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/26/thumbs_b_c_7d22ad21aedc34ac6dae88113a5fd80b.jpg",
-   "yorum": "Türkiye İş Bankası, kart ve kampanya yönetimi uygulaması Maximum Mobil’i yeniden tasarladığını duyurdu. Yeni sürüm, tek bir cüzdan üzerinden kart yönetimi, temassız ödeme, QR kodlu ödeme ve taksitlendirme gibi özellikleri içeriyor. Kullanıcılar uygulama üzerinden farklı temalı kartları seçebiliyor, kampanyalara katılarak MaxiPuan ve indirim kazanabiliyor. Aralık ayı boyunca uygulamayı güncelleyen müşterilere ek %10 MaxiPuan fırsatı sunulacak.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "f7efb8c01314",
-   "baslik": "Merkez Bankası anketi ortaya koydu, vatandaşın önceliği değişmedi",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-26T13:02:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/foto-galeri/ekonomi/merkez-bankasi-anketi-ortaya-koydu-vatandasin-onceligi-degismedi-galeri-933640",
-     "tarih": "2026-11-26T13:02:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/26/merkez-bankasi-anketi-ortaya-koydu-vatandasin-onceligi-degismedi-dohc_cover.jpg",
-   "yorum": "TCMB’nin Kasım 2026 Hanehalkı Beklenti Anketi, önümüzdeki 12 ay için enflasyon beklentisinin %43,24 olduğunu gösterdi. Katılımcıların %37,7’si gıda, %38,3’ü ise yakıt ve enerjiyi en çok fiyat artışı yaşayan kalemler olarak işaretledi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "75d57e4b59c3",
-   "baslik": "Scope Ratings'ten Türkiye için yeni tahminler! 2027'de faiz ve enflasyon ne olacak?",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-26T12:38:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/ekonomi/scope-ratingsten-turkiye-icin-yeni-tahminler-2027de-faiz-ve-enflasyon-ne-olacak-haberi-848980",
-     "tarih": "2026-11-26T12:38:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/11/26/turkiye-ekonomisi-hpqb_cover.jpg",
-   "yorum": "Scope Ratings, Türkiye ekonomisi için 2027 yılında %3,5 büyüme, ortalama %25,1 enflasyon ve yıl sonu politika faizinin %30 olacağını öngördü. Raporda enflasyon düşüş beklentisi ve bütçe açığındaki artış tahmini de yer aldı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "d33b4de15ec3",
-   "baslik": "İş Bankası, Maximum Mobil uygulamasını yeniledi",
-   "marka": "İş Bankası",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-26T12:29:45+00:00",
-   "kaynaklar": [
-    {
-     "ad": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/yerel-haberler/istanbul/is-bankasi-maximum-mobil-uygulamasini-yeniledi-2989160",
-     "tarih": "2026-11-26T12:29:45+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Fintechtime",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTEwcFBWaFpDdnA5VnlkT0kyemoxY3dJRGR0bG44SWpsRzZydFpfV295SGNaVURPUno2cHlmMy1fUWx0ZmFnT3lkUkpvcFNnY2Y3bHRfcnRqekNLeGJGNDd0WWNuTTNQbDJUOFlWMk9fMXlDWW5aZ2h0VDhlcUEwZFE2a2VuSUZQT0FCOWt2enVfNWJxa1JFTUppc3NHVFJTVzRXVWRWOA?oc=5",
-     "tarih": "2026-11-26T12:54:20+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "FintekWins",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1veUd3bnF2ajYxQ2RhS2RQbHEzQ2JtOUR4RU9TcDdmUXY5RFkzdVFuQU0wYktxcGw2N2NOVHpqUERud2t1ZmV1MWZZYjFJc1pNNzJ4eFgzb21oRzRHTmxGU1hOQjBvckpVM2hrMlM1cw?oc=5",
-     "tarih": "2026-11-26T14:02:57+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Kamu3",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PYXZKVHhXeXM2NUVTclVsVlN2dGd5b1JUVnFvQkVlaGhqb2E0YS1IZk9JcVktNElqNHJ0R01iYnVLUFFOVDdXYXdmNUQ4RG1NMXRPbkdHTHVhYTg3dkNETldRRkU?oc=5",
-     "tarih": "2026-11-26T12:20:07+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOVdud05GV1ZZR0NZTWNtQ1lLWHF5UjZycU9QVU5JVW9lbWk1cGRuLVY2YU14RUp1NkdrQUJKdkU4emZER19xa3dxMTRxV3RQYkUxbk5iZVhNTUpSN2VzTHhtam5uckNjODlKMUFjWENRVnBOeTYzLWxMUVZYWnUyLUFhNDVSVEpEeWJz?oc=5",
-     "tarih": "2026-11-26T14:21:23+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dha.com.tr/i/dha/75/0x0/6b08272eb7098878eb0c39d9.jpg",
-   "yorum": "İş Bankası, kart ve kampanya yönetimi uygulaması Maximum Mobil’i yeniledi. Yeni sürümde kullanıcı arayüzü değiştirildi ve kişiselleştirilmiş özellikler eklendi. Uygulama, kart yönetimi ve ödeme işlemlerinin daha kolay yapılmasını sağlıyor. Yenilik, 26 Kasım 2026 tarihinde duyuruldu.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "9f25aa1a4d37",
-   "baslik": "Kartlı harcamalarda zayıf seyir sürüyor",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-26T12:11:43+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/kartli-harcamalarda-zayif-seyir-suruyor-3795759",
-     "tarih": "2026-11-26T12:11:43+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/26/ver1795695353/3795759/jpg/1280x720",
-   "yorum": "TCMB verilerine göre kartlı harcamaların yıllık artış hızı 20 Kasım haftasında %32,2’ye geriledi. En yüksek seviye 2022’de %155,3 iken 2023 %151,4, 2024 %135 olarak gerçekleşti. 2025 yılı için hareketli ortalamalar üzerinden %34,6’ya kadar düşüş öngörülüyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "bbedcf7fa3a1",
-   "baslik": "TCMB'den yeni dolar/TL swap ihaleleri",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-26T08:09:01+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/tcmb-den-yeni-dolartl-swap-ihaleleri-3795732",
-     "tarih": "2026-11-26T08:09:01+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-doviz-karsiligi-tl-swap-ihaleleri-acti/4138385",
-     "tarih": "2026-11-26T09:00:44+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/26/ver1795680573/3795732/jpg/1280x720",
-   "yorum": "TCMB, 26 Kasım tarihinde bir hafta, iki hafta ve bir ay vadeli üç ayrı dolar/TL swap ihalesi düzenledi ve her bir ihale için 2 milyar dolar tutarı belirlendi. Bir gün önce, 25 Kasım’da da aynı vadelerde üç ihale açılmış ve bu ihalelerin toplam tutarı 1 milyar dolar olarak gerçekleşmişti. İhaleler, rezervlerdeki erimeye yanıt olarak devam ediyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "f5557139e642",
-   "baslik": "Arçelik Hollanda merkezli Beko B.V. için 273 milyon euroluk nakit destek kararı aldı",
-   "marka": "Arçelik",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-26T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/arcelik-hollanda-merkezli-beko-bv-icin-273-milyon-euroluk-nakit-destek-karari-aldi-haberi-933540",
-     "tarih": "2026-11-26T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "YatırımX",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEM3aHYwWFZwYTByc1dfbFhjWWV6eURMY2VOLS1sUUxGNEpnT1gyblZDMW5nLVhOVjdxOUI5ZUxFcGVIeGtJblNXV0UwWlB5ak45eWNyUDFEQk9XaU0yR2QwUEx3a1lwY3ozeS1yNnNSeHNvQTBLZUxlT05GVVJoYlBfNlRfamFvLWpDbndHX1NkNWFCbndzLUxSMUN0cDMyMTFxRzdEOWdIQQ?oc=5",
-     "tarih": "2026-11-26T09:03:16+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Arçelik, Hollanda merkezli Beko B.V. için 273 milyon euroluk nakit destek kararı aldı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "5822b56eae61",
-   "baslik": "TCMB'den faiz indirim beklentisi terse döndü",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-26T07:23:32+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/tcmb-den-faiz-indirim-beklentisi-terse-dondu-3795727",
-     "tarih": "2026-11-26T07:23:32+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/26/ver1795677926/3795727/jpg/1280x720",
-   "yorum": "Bloomberg HT'nin haberine göre, son günlerde Türk varlıklarındaki hareketler TCMB faiz beklentilerini tersine çevirdi. Önümüzdeki iki toplantı arasındaki ortalama TLREF swapları yüzde 36'nın altından yüzde 37'ye yaklaştı ve 1 ay vadeli TL faiz swapı yüzde 36,67 seviyesinde kaydedildi. Merkez Bankası rezervlerinde son 10 günde yaklaşık 23 milyar dolarlık bir azalma yaşandı. Ayrıca 5‑yıllık CDS 290 baz puana ulaştı ve Borsa İstanbul 25 Kasım’da yüzde 3 civarında değer kaybetti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
