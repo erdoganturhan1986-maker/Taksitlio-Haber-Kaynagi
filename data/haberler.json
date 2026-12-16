@@ -1,7 +1,35 @@
 {
- "guncelleme": "2026-12-16T15:36:36.298408+00:00",
+ "guncelleme": "2026-12-16T22:45:21.224259+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "3dcf0203cdd9",
+   "baslik": "Merkez Bankası reeskont ve avans faizlerini indirdi",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-16T21:04:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/merkez-bankasi-reeskont-ve-avans-faiz-oranlarini-yeniden-belirledi-haberi-938029",
+     "tarih": "2026-12-16T21:04:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/tcmb-reeskont-ve-avans-faiz-oranlarini-yeniden-belirledi-haberi-851267",
+     "tarih": "2026-12-16T21:09:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/10/tcmbye-gore-bir-numarali-suclu-kuresel-piyasalar-6ha0_cover.jpg",
+   "yorum": "TCMB, reeskont ve avans işlemlerinde uygulanan yıllık faiz oranlarını 200 baz puan indirdi.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "83c1450cf635",
    "baslik": "Restoran ve kafelerde hesap ödeme sistemi değişebilir: 1,5 milyon çalışanı ilgilendiriyor",
@@ -44,6 +72,34 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "ff0d52d9f02b",
+   "baslik": "TCMB Başkanı Karahan, Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-16T12:36:08+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi/4161277",
+     "tarih": "2026-12-16T12:36:08+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi-3935461",
+     "tarih": "2026-12-16T12:47:59+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/16/thumbs_b_c_d788136f8debdf4ed9eaa19bd13fb840.jpg",
+   "yorum": "TCMB Başkanı Şahap Kavcıoğlu, Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya gelerek bankacılık sektörüyle ilgili konuları görüştü.",
+   "neden": "",
+   "gundem": false,
+   "onem": 1,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -109,6 +165,34 @@
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
+   "id": "ae1663ca8639",
+   "baslik": "E-ticarete ilişkin ihlallerde uygulanacak idari para cezaları yeniden belirlendi",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-16T07:34:12+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/e-ticarete-iliskin-ihlallerde-uygulanacak-idari-para-cezalari-yeniden-belirlendi/4160846",
+     "tarih": "2026-12-16T07:34:12+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/e-ticarette-cezalar-artirildi-3935353",
+     "tarih": "2026-12-16T07:56:02+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/16/thumbs_b_c_5d00e419be2d2a13fe7f17cbe00520bc.jpg",
+   "yorum": "E‑ticaret ihlallerine uygulanacak idari para cezaları, 27,83% yeniden değerleme oranı baz alınarak güncellendi. İlgili hizmet sağlayıcılar için 36 584‑365 857 TL arasında para cezası, ödemeyi geciktirenlere ise tutarın iki katı kadar ek ceza öngörülüyor. Kampanyalı satışa zorlamalar için en yüksek ceza 1,829 milyar 291 milyon 386 TL olarak belirlendi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
    "id": "4382802cc385",
    "baslik": "Elektronik ve perakende ticarette idari para cezaları artırıldı",
    "marka": "Gündem",
@@ -140,6 +224,28 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "1f5a30de51c4",
+   "baslik": "TCMB, zorunlu karşılık uygulamasının süresini uzattı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-15T22:25:23+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/tcmb-zorunlu-karsilik-uygulamasinin-suresini-uzatti-3935267",
+     "tarih": "2026-12-15T22:25:23+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://im.haberturk.com/l/2026/12/16/ver1797373301/3935267/jpg/1920x1080",
+   "yorum": "TCMB, zorunlu karşılık uygulamasına ilişkin tebliği Resmi Gazete'de yayımlayarak, nakdi kredilerin büyüme oranı %0,5'i aşarsa bu tutarın karşılığını TL cinsinden bloke etmeyi zorunlu kıldı. Aynı düzenleme, tüketicilere tahsis edilen kredili mevduat limitlerinin %1'i aşması durumunda da zorunlu karşılık uygulanmasını 31 Aralık 2026'dan 28 Ocak 2028'e uzattı. Belirli koşullarda aşan tutarın bir kısmı muaf tutulabiliyor.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -4021,6 +4127,12 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXFBZkVNZGFmdHZFN3NEcF9pdC1rU0lvVDltc0VlMFhEY3l0RVNkTGIwUlJGYWRTZFRfOVFJSzB5NzRaV21EcU5JZENuQ05iQkpGbGtEazA3bDRUY1IzeWx4X0V1czFtbTh3Q1AzaUZJWGpCSl9BclJJZzg4NlZwUFhnWTZCYVdaTVlabnJfN1I4TkI3R21IOWNVME0xQkEw?oc=5",
      "tarih": "2026-11-28T08:00:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Teknoblog",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWG1uWGlMdGRsOXpTX3VNTU5aV19ULWhwQTVmRHdUWmNjcDJSazdLbDZUWWdxNlZhYklNM2hneFBjbHBQUk1aakc0VkR3QXNVWHY3TDZnZFJ0elhqQm1MODBPbGw3N0EzRjc3WTU2SXZlekM5ZVlWaWdhczF6SW1hcHh3?oc=5",
+     "tarih": "2026-12-01T08:00:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": null,
@@ -4028,96 +4140,6 @@
    "neden": "",
    "gundem": false,
    "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "c61c19d2f1f0",
-   "baslik": "BDDK Başkanlığına Yusuf Kenan Bağır atandı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-26T22:40:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/bddk-baskanligina-yusuf-kenan-bagir-atandi-haberi-933725",
-     "tarih": "2026-11-26T22:40:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/son-dakika-bddk-baskanligina-yusuf-kenan-bagir-atandi-3930465",
-     "tarih": "2026-11-26T22:53:24+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/bddk-baskanligina-yusuf-kenan-bagir-atandi-3795861",
-     "tarih": "2026-11-27T03:19:19+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/25/son-dakika-besiktasi-batuma-goturen-ucak-inis-yapamadi-qgo9_cover.jpg",
-   "yorum": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan karara göre, Bankacılık Düzenleme ve Denetleme Kurulu (BDDK) Başkanlığına Yusuf Kenan Bağır atandı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "b19d9757f3a4",
-   "baslik": "WEEF 2026 Fuarı İstanbul'da kapılarını açtı",
-   "marka": "Gündem",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-11-26T20:17:36+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/weef-2026-fuari-istanbulda-kapilarini-acti/4139771",
-     "tarih": "2026-11-26T20:17:36+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/26/thumbs_b_c_830a65a10d0e221e6c150c0864762a0a.jpg",
-   "yorum": "WEEF 2026 fuarı İstanbul’da açıldı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "9e70a68cc493",
-   "baslik": "Merkez Bankası'ndan iki yeni karar: Repo ihalelerine ara verildi, zorunlu karşılık oranı yükseldi",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-26T19:21:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/ekonomi/merkez-bankasindan-iki-yeni-karar-repo-ihalelerine-ara-verildi-zorunlu-karsilik-orani-yukseldi-haberi-849018",
-     "tarih": "2026-11-26T19:21:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/tcmb-bir-hafta-vadeli-repo-ihalelerine-gecici-ara-verdi-3795855",
-     "tarih": "2026-11-26T19:21:46+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/tcmbden-turk-lirasi-likidite-yonetimi-ve-zorunlu-karsiliklara-iliskin-yeni-adimlar/4139619",
-     "tarih": "2026-11-26T19:27:26+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/11/26/tcmb-om6g_cover.jpg",
-   "yorum": "Türkiye Cumhuriyet Merkez Bankası (TCMB), zorunlu karşılık oranını yüzde 86'dan yüzde 90'a yükseltti.",
-   "neden": "",
-   "gundem": true,
-   "onem": 5,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
