@@ -1,7 +1,69 @@
 {
- "guncelleme": "2026-12-17T17:19:22.360063+00:00",
+ "guncelleme": "2026-12-17T21:28:34.301709+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "455f42edb31f",
+   "baslik": "Kredi kartı borç limitleri değişti, yapılandırma faizleri düzenlendi! Karar Resmi Gazete'de",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-17T21:05:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/kredi-karti-borc-limitleri-degisti-yapilandirma-faizleri-duzenlendi-resmi-gazete-yayimlandi-haberi-938298",
+     "tarih": "2026-12-17T21:05:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/kredi-karti-faizlerinde-yeni-duzenleme-borc-dilimlerinin-sinirlari-yukseltildi-haberi-851417",
+     "tarih": "2026-12-17T21:14:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/tcmb-kredi-karti-faizlerinde-esas-alinan-borc-sinirlarini-yukseltti-3798161",
+     "tarih": "2026-12-17T21:17:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/tcmbden-kredi-karti-azami-faiz-oranlari-finansal-tuketici-ve-ticari-musterilere-uygulanan-ucretlere-iliskin-duzenleme/4163257",
+     "tarih": "2026-12-17T21:23:50+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/11/kredi-karti-ve-ek-hesap-faizleri-dusuruldu-yeni-oranlar-ne-soyluyor-cksw_cover.jpg",
+   "yorum": "Merkez Bankası, kredi kartı azami faiz oranlarının uygulanacağı bakiyeler için eşikleri 1 Ocak 2027 tarihinden itibaren 30 bin TL'den 40 bin TL'ye, 180 bin TL'den 200 bin TL'ye yükseltti.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "6f373353c8d1",
+   "baslik": "Bireysel kredilerde takip oranı ticari kredinin 2 katını geçti",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-17T21:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/bireysel-kredilerde-takip-orani-ticari-kredinin-2-katini-gecti-haberi-851406",
+     "tarih": "2026-12-17T21:00:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/17/b1-c3f6_cover.jpg",
+   "yorum": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) haftalık verilerine göre, toplam kredi hacmi 29,8 trilyon TL'ye ulaştı. Takipteki alacaklar 1,5 trilyon TL'yi geçti. Bireysel kredi ve kredi kartlarında takip oranı %5,9, ticari kredilerde %2,8 olarak belirlendi. İhtiyaç kredilerindeki takip oranı ise %7,3'e yükseldi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "285fe22e2512",
    "baslik": "Haluk Bürümcekçi ekonomide yeni açığı açıkladı: İlk kez bu yıl yaşandı",
@@ -126,6 +188,12 @@
      "ad": "Teknoloji haberleri - LOG",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXNuTFdpY0RfSTB6Wm5PeDhOYVVmRXNtREpmQXExVXRRc2JCRHUwUGZ4eWNKajBjN3cxajh5QjBhc0Y5anJfZzg5MklMV0dOSU9aYU9EWVRHOUpyck40LVBXYzhGME5vTHI4TmFsZjNxZ1JBRmVKUWsyTXhaMkZjbWs0bF8yRW1zQmdCeC1HbXRqTnY2UWd5WGE4YlBLRFBfR25N?oc=5",
      "tarih": "2026-12-17T13:05:44+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "TeknoTalk",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BYV91Z3ZMUTBKaGVZczg4YUY5N3N6eHgwWmpUZDNEdDdaM19lSEZoRzFhRUFHT002N3UxZUVPenpJU0htdGd5eGZQS2phbXhlTWE5U3VJX1RzWDdFLWZ5VnZaRTRJWjM0OE1rNlBoYUNBSVNoYmhoWHBGYzk?oc=5",
+     "tarih": "2026-12-17T20:47:20+00:00",
      "guvenilir": false
     }
    ],
@@ -642,6 +710,12 @@
     },
     {
      "ad": "24 Saat Gazetesi Ankara",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmFYV0ZISVVNNFdFMFZhVDBCZFp0YjVRSGhwVkJOZUNBOEFZTUpSc1F4ZmdPd2xGWk1TSGhLdm1LRkUzSmNsMWI1eEh2RlVFRnFHNGJRaXhKMGM4aWdJRWQ5ZHltLURTRzJoTzlZUE9uOXhZWDJRTkhscTRFQlVZd0VoM1BzZXBuNXUxSmVFc2ZrcHhaY1N5RjF3OA?oc=5",
+     "tarih": "2026-12-17T09:03:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "24 Saat Gazetesi",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmFYV0ZISVVNNFdFMFZhVDBCZFp0YjVRSGhwVkJOZUNBOEFZTUpSc1F4ZmdPd2xGWk1TSGhLdm1LRkUzSmNsMWI1eEh2RlVFRnFHNGJRaXhKMGM4aWdJRWQ5ZHltLURTRzJoTzlZUE9uOXhZWDJRTkhscTRFQlVZd0VoM1BzZXBuNXUxSmVFc2ZrcHhaY1N5RjF3OA?oc=5",
      "tarih": "2026-12-17T09:03:00+00:00",
      "guvenilir": false
@@ -1735,6 +1809,12 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUnQtUHl4QzNHa2RDLVdFV0NlcWNsTzJnalNWNHNfWnpnbGtsX2ZlVkdMbV9vc3U1dG1Ba1BfamZTbDZSY1F3UWM3SU4zWUZzYjZWWWZHdEJKQ1BjbE9ORzl5bzFVeXJNc0VHOTByZGZCNHRqWXlJUElObG1ya1ZWa0Y0OG02QjJ5cEU4NHZkUQ?oc=5",
      "tarih": "2026-12-12T09:06:10+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Ortadoğu Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRGFid3NBbWtqbjl3R0Iwb29BZWo5anpyYTRSa19GenRhdEp1S090TTYwY1FvZDh4UUVaaW50OGJvU0Y2MllwVE9DSkthNnBCdnVlQ3pyaUQtNXB0RFFfQ2dLU1hDZWpoQklFeHVaZmFtRjNWczFlSVZ4andQN1NpMk05R1gwYjJueVVsTEtpQzFDV2F3dl9iSVk1RXNsZGV2djAyS2R1T044b0p2Z3VFZWVwclBBZld2RVF5eDM5aFVNLUEwOWlITEdUVXJPNHF6Q2k1WlRiYUVlcXYzbDhFRTNFT0FvM1FtNGhtTE1oS1lWOTlqV003RE5Saw?oc=5",
+     "tarih": "2026-12-10T10:40:59+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/10/thumbs_b_c_1762542657aee757db1aa2bf9dd4b639.jpg",
@@ -2163,6 +2243,12 @@
     {
      "ad": "Batman Çağdaş",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXJuSDdJS3lKX1VMdjBtZ1lvZFJ3dDZOdXFsZWlnUHl4UTJTREswbkYtT0NEelZnSklUT2drNUd6NDluYlMwek1BY3lOWE54cmVRTXd5OXNFbWRuQkpET29VODJraF92c1ZMbzREZlM4VVlGQ29Xdk0ydmg0WWFRUFdmYm9CdF81eENn?oc=5",
+     "tarih": "2026-12-07T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "https://www.bursa.news/",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3lsN1pRdWdzbzByRldaRDMtNWZDdVdZZnpXaFp4OFB5MVdWZUo5ZnlwUUJKSWhxamNrM0NCbHJfLTg5RjV0QzhrUW5LZHpXNlR0UldpTjZVRjFzc0FRdVhSbEp5WWZ1OXVYdkpCQnNqZVQ0VmFDNTZxWjVIWWNtNnR0STV0RmV5c2xNdThCeDVra0hlTXVr?oc=5",
      "tarih": "2026-12-07T08:00:00+00:00",
      "guvenilir": false
     }
@@ -3920,46 +4006,6 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "db4a82357fe3",
-   "baslik": "TCMB, bir elektronik para kuruluşunun faaliyet iznini iptal etti",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-27T21:08:48+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/tcmb-bir-elektronik-para-kurulusunun-faaliyet-iznini-iptal-etti-3795988",
-     "tarih": "2026-11-27T21:08:48+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/tcmb-bir-odeme-kurulusunun-faaliyet-iznini-iptal-etti-haberi-933931",
-     "tarih": "2026-11-27T21:14:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-fintlixin-faaliyet-iznini-iptal-etti/4141068",
-     "tarih": "2026-11-27T21:40:23+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/tcmb-bir-elektronik-para-sirketinin-iznini-iptal-etti-3930769",
-     "tarih": "2026-11-28T07:01:07+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/28/ver1795813754/3795988/jpg/1280x720",
-   "yorum": "Türkiye Cumhuriyet Merkez Bankası (TCMB), Fintlix Elektronik ve Para Ödeme Hizmetleri A.Ş.'nin faaliyet iznini iptal etti. İptal kararı, Resmi Gazete'de yayımlanan tebliğde 20/6/2013 tarih ve 6493 sayılı kanun kapsamında, 17/10/2024 tarih ve 11727/21326 sayılı kararına dayanılarak verildi. Karar, kanunun 16. maddesinin birinci fıkrasının (b) bendine ve 19. maddesine göre alındı. TCMB, elektronik para kuruluşunun faaliyet izninin iptaline ilişkin bu adımı açıkladı.",
-   "neden": "",
-   "gundem": true,
-   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
