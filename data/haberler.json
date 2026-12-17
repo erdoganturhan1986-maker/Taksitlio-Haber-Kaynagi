@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-17T11:13:32.480028+00:00",
+ "guncelleme": "2026-12-17T17:19:22.360063+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "285fe22e2512",
+   "baslik": "Haluk Bürümcekçi ekonomide yeni açığı açıkladı: İlk kez bu yıl yaşandı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-17T16:32:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/haluk-burumcekci-ekonomide-yeni-acigi-acikladi-ilk-kez-bu-yil-yasandi-haberi-938261",
+     "tarih": "2026-12-17T16:32:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/17/haluk-burumcekci-ekonomide-yeni-acigi-acikladi-ilk-kez-bu-yil-yasandi-2ost_cover.jpg",
+   "yorum": "Ekonomist Haluk Bürümcekçi, Türkiye'nin yurt dışıyla gerçekleştirdiği kartlı harcamalarda uzun yıllar fazla veren dengenin tersine döndüğünü ve bu yıl ilk kez açık verdiğini açıkladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "571ae8c4228c",
    "baslik": "TCMB: Enflasyonda gıda dışı gruplarda olumlu görünüm izlendi",
@@ -87,6 +109,24 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUtaSTRYYmNHRXdyNVozV2k0ZFZtNU1DZFVoTGFhS2pCYXJ3eFdraDU1al8xQUJLejdCNGZxYzU0d2ROSFFTQ0p6VEdrOUxONVNBeThYNG05Wm14cVFnWGlQYnRsSi15d05XM2x2anN3UUloT21Iakg2QzF5NjVLVg?oc=5",
      "tarih": "2026-12-17T08:58:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Yozgat Çamlık Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlB1cTBKZTRsZ3pNLWtuLWZPV0NueWc2U0RmcXJzNFZBUG9obnhqZ3ktSDlFVVdMMGxkYkgwemh0MW9VX0NCcEw2XzlDRnZfd1MtS181Z3pIOHZvWlR2ZGdVSW04WklseVFlcHhTZzdPUXlDdXc0M2JmdFZVWGctM1JFWVlVX3Z4bFdtSmJ2N0RjcDN4bVRnNHphbWlmdmZDZ2k0RXRtcGJxTGhSTXBQZzd1OTlTY09mUXZkU254cEI3UQ?oc=5",
+     "tarih": "2026-12-17T09:57:04+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberizlenim",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMVUwYUZVTUMzQ1VUS290WXNVSXh5QW1sZFpXR0hOTGRCdEZKUDJkQS1nOVFkNjJVTVlnYU1uT1J3aGNTZ1dUdnRXeUM2anhlYVFELU5IcWVvRERpcWdmQkltYnZ6T09fVWlPSXZESE1ONnd2QzlrbFkxTTlFWnZCdDFVek4zMk9Ic2Q5ckVya1Q2STNiMjMtbVhLZklEaUdncm04cGlBNTBvdVh2SlJ6YW1ycmFqVl9nNkRqTEMtSWNkYTVsSTZv?oc=5",
+     "tarih": "2026-12-17T10:55:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Teknoloji haberleri - LOG",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXNuTFdpY0RfSTB6Wm5PeDhOYVVmRXNtREpmQXExVXRRc2JCRHUwUGZ4eWNKajBjN3cxajh5QjBhc0Y5anJfZzg5MklMV0dOSU9aYU9EWVRHOUpyck40LVBXYzhGME5vTHI4TmFsZjNxZ1JBRmVKUWsyTXhaMkZjbWs0bF8yRW1zQmdCeC1HbXRqTnY2UWd5WGE4YlBLRFBfR25N?oc=5",
+     "tarih": "2026-12-17T13:05:44+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/17/thumbs_b_c_7b795edc457b2fcc60351070be3b59a5.jpg",
@@ -115,6 +155,12 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQREU1X253d21jaXYzSHlVVFdONGlOUWxWQVJFbHRXUVhzbUdmMzBlLTd2YmJaRFVUZkV6eFdHc3J1N09lclVCdEMweDNRUnlINTNmd2dUa0dMZC1VbGVHei1vQzNtSEkwSElfNk1EaDNPc25iZHZ3VFhaN1BRRDk2MkIzd1VJMVp1UmtVU2dobUg1ODdNZWRRRV83RUdUTHE5ZVZNb3RmRS0?oc=5",
      "tarih": "2026-12-17T08:05:51+00:00",
      "guvenilir": true
+    },
+    {
+     "ad": "SacitAslan.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDRHLXRKOWtCaEVvMFE3b25POE45NVV4QkRVTWVmLWdFTDVrZVJ3NEt5V04xOTFlYWZRMkpZVDRGYWJWdk5PbVM4R05UREN4SUcxVHZibjFsZGQxWnlRdFNhcldSX2kzVEl6R0Q5OTY3LTRzZmJFQVFPTndGU3NCRUx4X3BkNjNHdnBvUDZuYXh3ZVpkMXUxVDBveG1QdEV4cDFUbklB0gGrAUFVX3lxTE1IeWJmcDFyT0J0Wmt5dTlIOWNnZ1k0dUx0WmJGck1rU0dzekpfc2lvQV8zRDh3UldQLWZqUlVneGM2VVJveVZZUzEzZFFwdHhEdWZJWTZPbWxGR1ZpVmFpYXQ1X1VFTE4xckx1aVFlQl95S09LLWREZWpWZDBRZGszZlY0T3ZIZUZ1Tm5YM0h5dG1BeUcxdm4tSkZMWU85dkJYWmZsMWRObFFqMA?oc=5",
+     "tarih": "2026-12-17T14:30:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/17/thumbs_b_c_d94a109330cc43c0ef1ab15ddf43f456.jpg",
@@ -777,6 +823,12 @@
      "url": "https://yerel-haberler.haberturk.com/kayseri-haberleri/mobilya-magazasi-acilisinda-izdiham-119550072",
      "tarih": "2026-12-12T11:46:00+00:00",
      "guvenilir": true
+    },
+    {
+     "ad": "Kars Manşet",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNnpqa0FqSTlYcWpWQjJ2ZnFseW42Zmw3YWZNRDBtR3pIZzVUbEFFRFpXRXhqYktWaS11S1ZuOHJoaE5ZS1dQYjlvZzZlWi1Gc2lTMFVGM0tzb3RFaDBzc1ZRcWRpcy02VTRLZzFicE5UVm5BTEhWbXBMOHVLSjJuUEFTYnFaMFRUb1BPQldpdGJ3UjFOS0Q00gGXAUFVX3lxTE02emprQWpJOVhxalZCMnZmcWx5bjZmbDdhZk1EMG1HekhnNVRsQUVEWldFeGpiS1ZpLXVLVm44cmhoTllLV1BiOW9nNmVaLUZzaVMwVUYzS3NvdEVoMHNzVlFxZGlzLTZVNEtnMWJwTlRWbkFMSFZtcEw4dUtKMm5QQVNicVowVFRvUE9CV2l0YndSMU5LRDQ?oc=5",
+     "tarih": "2026-12-12T11:46:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://im.haberturk.com/yerel_haber/2026/12/12/ver1797076894/119550072_640x360.jpg",
@@ -1399,6 +1451,12 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUThmckYteXdic2lwLWwwRUoyYTZQbGxfclE1UlpPbDdFQkFYSTVhX0RvNlhTZ3dOUGF6c1hRbzV0RmdubGR4d2tTbTBOa3c5UDhKVEY1ZkNuVWhCYmljY1NTQzBBcEgxcHFOMENUSUg4bGZLenFLTF9yU0xMaDZBdXdWZXVqNzdLcWxrNkZWLUJzMS03V1F3VmxuRHRzVlNqVWVERFNiajZ0WUJtTEV0RnZOSjhSRk0?oc=5",
      "tarih": "2026-12-11T07:51:32+00:00",
      "guvenilir": true
+    },
+    {
+     "ad": "Ordu Ulak",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdThLTENZXzNNOW82cVFIMkFNQTJSeFJVNHRkY0EtM3lGcmNNOUFIX2lmUXQ4S2F0MkpXMlp5X0pJTWdIc3JucTA3b0ZtS09PaTZwTnAtd2Y0Ql9jU0xVTHJCSG4tcW5fNGZiTTJjVlFXdUlOYi0ydkx6OW9qWC03UjFiV2dEQzE0b3ZXRnh4LS1YUmQyWml4UU5TMA?oc=5",
+     "tarih": "2026-12-12T08:59:40+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/04/22/enflasyon-stok-market-istock-1-vbuy.jpg",
@@ -1664,6 +1722,18 @@
      "ad": "Haber 7",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMVpfYjREcE9lQWdKU2tZX0k1bXNBb1Aya3JKeHE0UVFHOV9Xc2Q3U0piZzR5UXVHVnIyZm9sNl9uQ01uM1RyMmI3RTJoRnRXb2ZXeEt4RG84clhqSTNsNDB0RURKUEtXMlJNSVhzSlJaa21QbEs4TU53aG0xTFJHYXVlXzlMU1B6c1RWSXZzblFoQnJnMjJGZUVBQmxJRi05OHhjYTBSZjBSRDkzM2xyeHlxVHNRRDdKVFE0NzBwWENXUHB0S19UX0R4OTDSAdQBQVVfeXFMTXhUeVlSRWtCM3pJQVdCX2hTWEYzVkJwWHNfSUxfdWJvaWlEVS1oWHhUbGp2MVR2TDlHWkhLblF0bF9XTEFOVVFLS09iQ3lObm9YR0lHNTVvWDVEUmlNQzlsUkJQV3V2ZUVSUXdvc3NicG5wc2w3QmRaWUhzWTFKdGpYUVNIQlJwaUQ1UGRKU1RZUkFTb0c0NFZoa2ROak1hQ3l0NVJhTHNmdzFjdGJGbDhqM3dXYVotTTNQUEhWRXpOSGtQbkMtTllnRno2NWd2NXFXQWU?oc=5",
      "tarih": "2026-12-14T07:23:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeşil Afşin Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWhTNUY5RkZTRFN3eWwwWTF6cnR3RC1ubDROX1JyYkNGMjNMcUNhalEzVldWcklER3RDXy1nZ24zd1RfV0huQzRwdFdtRjZLZXVfQkk0V0MteTNWZV9JZDVfQ0RRUnJvM1dLSVJBS25hRzF0MFNKOWZTSlRHaUQweg?oc=5",
+     "tarih": "2026-12-11T11:01:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Enerji Ekonomisi",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUnQtUHl4QzNHa2RDLVdFV0NlcWNsTzJnalNWNHNfWnpnbGtsX2ZlVkdMbV9vc3U1dG1Ba1BfamZTbDZSY1F3UWM3SU4zWUZzYjZWWWZHdEJKQ1BjbE9ORzl5bzFVeXJNc0VHOTByZGZCNHRqWXlJUElObG1ya1ZWa0Y0OG02QjJ5cEU4NHZkUQ?oc=5",
+     "tarih": "2026-12-12T09:06:10+00:00",
      "guvenilir": false
     }
    ],
@@ -2087,6 +2157,12 @@
     {
      "ad": "KARAR",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjR2Vi0tYjZIT19jYTRENlhtcGdyemMxQUthLUY4dF9RRmo5UGFqOWpkMXM4QnJwOVE2cTllUHpickJ6UWVrSGhyT0pMaVF3dUpEWk43LVRhd2UtUFU3OGZnMWZ0OWtRNkR2XzJSZnhYaFR6UFBCUW5ua01wVFR5bjRuaVh1a1dpaTRPWGNFVVhCTE1HeG83WXBEZlUyRDFvM2c?oc=5",
+     "tarih": "2026-12-07T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Batman Çağdaş",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXJuSDdJS3lKX1VMdjBtZ1lvZFJ3dDZOdXFsZWlnUHl4UTJTREswbkYtT0NEelZnSklUT2drNUd6NDluYlMwek1BY3lOWE54cmVRTXd5OXNFbWRuQkpET29VODJraF92c1ZMbzREZlM4VVlGQ29Xdk0ydmg0WWFRUFdmYm9CdF81eENn?oc=5",
      "tarih": "2026-12-07T08:00:00+00:00",
      "guvenilir": false
     }
@@ -3881,96 +3957,6 @@
    ],
    "gorsel": "https://geoim.bloomberght.com/l/2026/11/28/ver1795813754/3795988/jpg/1280x720",
    "yorum": "Türkiye Cumhuriyet Merkez Bankası (TCMB), Fintlix Elektronik ve Para Ödeme Hizmetleri A.Ş.'nin faaliyet iznini iptal etti. İptal kararı, Resmi Gazete'de yayımlanan tebliğde 20/6/2013 tarih ve 6493 sayılı kanun kapsamında, 17/10/2024 tarih ve 11727/21326 sayılı kararına dayanılarak verildi. Karar, kanunun 16. maddesinin birinci fıkrasının (b) bendine ve 19. maddesine göre alındı. TCMB, elektronik para kuruluşunun faaliyet izninin iptaline ilişkin bu adımı açıkladı.",
-   "neden": "",
-   "gundem": true,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "04f1a91bf325",
-   "baslik": "Teknosa iş ortaklarıyla “Birlikte Güçlü” mottosuyla buluştu",
-   "marka": "Teknosa",
-   "kategori": "elektronik",
-   "oncelik": 1,
-   "tarih": "2026-11-27T13:55:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Gazete Oksijen",
-     "url": "https://gazeteoksijen.com/yasam/teknosa-is-ortaklariyla-birlikte-guclu-mottosuyla-bulustu-297576",
-     "tarih": "2026-11-27T13:55:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZTkwU1JuWnM3MlhMR1d2Wm8wbGRuN0JreHNQQXR1bm10QWVTc2xia3pEMzdXd252S1RNM3F5WmhkSFlWZTJxMVB4eWpZNzlpRjItbERGRlY0RDVBR2c1U0sxLUlsaEVmU2w1b0FtQ200SE05eFl1QlBvUWFEdElzcW9YU1RoSGRRc1RVbFJNUmFDNWppVXFIUURSeTlESEJ6QlpmZmRoak5NTU0?oc=5",
-     "tarih": "2026-11-27T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "gdh dijital",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOczl0b05ZWmNqbXpaUVJXZ29nRDFpdk5PeVpkS294YkQ2MnhuSzRFY1o5MVRPSjctVGhTOHluZUNGNERUT2NkeWdrTDh0Ul94T25JZU9ITWc4TzFPcS1HeF9RRm9ha3lvOUhfN2JLZ0w2QmhZemhldWFRLWx5U0ZkZ09iN2dsNDIyREFGN2ZITUlKVEgwVXdBZHlrbnFFbkZMbG1pQXV2OEYzSjI0WHFvOENjdGMxaWQ0SnhHektRd0VOeHFUeFY0NQ?oc=5",
-     "tarih": "2026-11-27T11:51:27+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zdWhEaDQycUYzU3ljNThKZFBXMWlGQnZxY2ZkaG92Vm56SUJsNTB6ci1kenR2Wi1BVW91VEU4cVpmY2tUZ3dJcjlwcEJraENOejhDcVMwVFBrQ0FsbTRNRjBSb0lScXRyZ0J2UXg1OXZ3N3VaX2x5ejZDNjBDdw?oc=5",
-     "tarih": "2026-11-27T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habername.com",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTJVLV84Vl9GOHI5UXJodXc2UUx6RmpNTEF1TzFrTTJPN1pWQ2FaS1N4M05JamIwMm4zMFdMemRNMC1fT2xReU9hQjQ0WnFEa3g1eFZreGU2OEltNUtZOF90QzNtOFZpZF9GdWlpel9rbzdpUkpIV0puTjh6YlFVWmpIOGFPLUsyazdxLVFfelhjc0VVZ0FSUXlkNXlSZ0JiTEHSAbIBQVVfeXFMTU5PcFRxdjdteWNlWjZsNEhiVXA0Q1ZvTThia2trRzJua0NqMFZwbEs0LWN5S0xvcDZjRHNhWUJBMmZCT20yaGZVQ01GczA0Rkx5R25fbmZDSGpxRE5wSmQ4VlB5T0J6aF9FV1dBVENuN1JMRWtjMDFReDNiZnhCUEVhcFpPMDJYYzY4aUVvcXRYbFdhRUVPQ3l2dlRybzlFcnJ5WmI1b0F5VHh4cEdNaG5OUQ?oc=5",
-     "tarih": "2026-11-27T08:41:26+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Teknosa, \"Birlikte Güçlü\" mottosuyla iş ortaklarıyla bir araya gelerek ortaklık temasını güçlendirdi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "2fea2b243c2f",
-   "baslik": "Reeder yüzde 300 bedelsiz sermaye artırımından vazgeçti",
-   "marka": "Reeder",
-   "kategori": "elektronik",
-   "oncelik": 3,
-   "tarih": "2026-11-27T12:41:42+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Paratic Haber",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUh6Znk1RU0wd0p5VnZILWNxWHJLWUI3LUw0X2hhSW54M0tSanhRdWNKVzI5S09zLVdXWTZnWENuMFR0OHpNeU9HRXJCOXJwLTlyX1M5bWJUZS1sVlJZS2N5VXhvenM0emZnU2RlQk9QYjFpelQxZk5MeHpKRVJ5bW1n?oc=5",
-     "tarih": "2026-11-27T12:41:42+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Reeder, %300 bedelsiz sermaye artırımı planından vazgeçti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "dfb76aee1619",
-   "baslik": "JPMorgan TCMB tahminlerini değiştirdi",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-27T11:31:56+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/jpmorgan-tcmb-tahminlerini-degistirdi-3795959",
-     "tarih": "2026-11-27T11:31:56+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/11/27/ver1795779219/3795959/jpg/1280x720",
-   "yorum": "JPMorgan ekonomisti Fatih Akçelik, TCMB'nin bir hafta vadeli repo ihalelerini askıya almasının ardından Aralık ve Ocak aylarında 100 baz puanlık faiz indirimleri beklemediklerini açıkladı. Repo ihalelerinin Şubat ayında yeniden başlayacağı ve Mart ayında faiz indirim döngüsüne dönüş olasılığı olduğu öngörülüyor. Merkez Bankası'nın döviz kuru istikrarına öncelik vermeye devam edeceği ve dolarizasyonu azaltmak için ek önlemler alabileceği belirtildi. Ayrıca Kasım ayı TÜFE'sinin %1,1 artacağı ve yıllık enflasyonun %30,1 seviyesine yükseleceği tahmin ediliyor.",
    "neden": "",
    "gundem": true,
    "onem": 4,
