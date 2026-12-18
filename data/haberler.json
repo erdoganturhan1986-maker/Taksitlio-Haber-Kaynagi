@@ -1,7 +1,47 @@
 {
- "guncelleme": "2026-12-18T16:54:15.702552+00:00",
+ "guncelleme": "2026-12-18T21:17:40.013852+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "b0e5d856a1df",
+   "baslik": "TCMB, 2027 Para Politikası Metni'ni yayımladı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-18T16:52:49+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/tcmb-2027-para-politikasi-metni-ni-yayimladi-3798289",
+     "tarih": "2026-12-18T16:52:49+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/tcmb-para-politikasi-kurulu-2027-yilinda-8-toplanti-yapacak/4164133",
+     "tarih": "2026-12-18T17:28:10+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/merkez-bankasi-2027-yol-haritasini-acikladi-faiz-ve-doviz-kuru-mesaji-haberi-851515",
+     "tarih": "2026-12-18T18:01:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/tcmbnin-2027-yol-haritasi-belli-oldu-enflasyon-hedefi-yuzde-5-ppk-8-kez-toplanacak-haberi-938488",
+     "tarih": "2026-12-18T18:08:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/18/ver1797612798/3798289/jpg/1280x720",
+   "yorum": "TCMB, 2027 yılı için para politikası metnini yayımladı. Enflasyon hedefi yüzde 5 olarak korunurken, Para Politikası Kurulu'nun 8 toplantı yapacağı bildirildi. Politika aracı olarak haftalık repo ihale faiz oranının kullanılmaya devam edeceği ve faiz adımlarının enflasyon görünümüne göre ihtiyatlı belirleneceği vurgulandı. Merkez Bankası, fiyat istikrarını sağlamak amacıyla gerekli parasal sıkılığı sürdüreceğini açıkladı.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "2d2c870271a7",
    "baslik": "Fitch, Vestel'in kredi notunu yükseltti",
@@ -1686,6 +1726,12 @@
      "ad": "Ordu Ulak",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdThLTENZXzNNOW82cVFIMkFNQTJSeFJVNHRkY0EtM3lGcmNNOUFIX2lmUXQ4S2F0MkpXMlp5X0pJTWdIc3JucTA3b0ZtS09PaTZwTnAtd2Y0Ql9jU0xVTHJCSG4tcW5fNGZiTTJjVlFXdUlOYi0ydkx6OW9qWC03UjFiV2dEQzE0b3ZXRnh4LS1YUmQyWml4UU5TMA?oc=5",
      "tarih": "2026-12-12T08:59:40+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberler",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQTJmZU1PS3dLbHQyWGlRcTBXQzNQeWdVQ3c2bkdLbGJMNHZSOHVDQjk3NTV4Q3diRFJfclpDemE5S2ZEQVIwbXFaMkU1WTFWVlhYUnBXdjYwaWd5NlZieVA0dU12UGVSb0p6WUFsTy1BWE1IcDA4dHI0SDE5eFFBX1dOZnI0c1c0ck9EZmZ6SDZ2dWF4cDFpTVpta9IBlgFBVV95cUxPZExnVFlTYkdjbzRGT1Z2RHljaFc5UHdSZlNiMzh0NjBUOU9kN2NyQ2VWVjd4eWdqSlJMMkMtaFZGV1lxQTRQQmhGa3JCemFBR2NQYUc3R05uSnhIYWdGeXp4NDg2MGkzc1hzdnhTbWU5dFNka1NPY1Q1bjFxMWY4U3hNcGtQdGd0QXNmZV8tSXo0Vmg3LXc?oc=5",
+     "tarih": "2026-12-11T07:06:58+00:00",
      "guvenilir": false
     }
    ],
@@ -3426,6 +3472,30 @@
      "ad": "İstanbul Ticaret Gazetesi",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekw3MW1GLURTRWxtRGdyZTVWeTJFamN1dDFKUXFQbEVSQ21VU3YtWFU3Q2pRMmQzOHFnU3UtN05scWFyMFM4WUNsaURxZW1kZ3l2aXA2TkJmaFFFTnJhMjh0S3BLSlR2MnE3LXhyODVhWmJ5bi1VaXBTV3FfbDc3ZlItRk9rREd6OVV0U2JUbGE5a1ByczB5RXNDUE9zaGdtYXBET2g4Z2F1M3Y4UWtIQ1AtRS01Zw?oc=5",
      "tarih": "2026-12-01T16:56:39+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Paratic Haber",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWlN1UzhBZjNiUWpmblJxdTNGM2xrd29kS1ZQZVd4Z2dmbVRrWDJzaVRwaVlVWkthVU9HWVU5WTFyR0lVdVViQ3F1S0llMXVZQ0t5bHRvOGozUm9CTGViQ3J2LUpIUnNfVDNWa3YyWHdfaGNhMGk2N3VpYUQ0TDFXb0hnTDFrbzBRUWUxY3JxSC1za2d6VXNvb2ZuSk5TVE5H?oc=5",
+     "tarih": "2026-12-01T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Borsatek",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZQkJLVWJOcC12V1EwUFhCYTB2WjlNMS1nbFYxWVZTVnFGQ3Zqc3BrdWRKY2tnbk1fNDNiejV4ZkxCZlBTMVNyVFlxdGpwR1NVZTdMZ3ppV1dBX2YzSFV5a05oc28xY3FQVWhZR1VmckRKVWpOMHJ0NjhEbUNMQQ?oc=5",
+     "tarih": "2026-12-01T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "GZT",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORmQtWDZxcTI1SUFKWnBnbHVkMTcwYURjdUdlaDJrRnlfYVNSYzhpTXNBd01YQUhUUWpTMkJiazVadWQ3VmJDN1hlRlVIS1M0SE9UR19GQ2l3aDdsZmFrYTdSUnRDdVdaQ1ZCOVg2aEg3MEJSSDQyaE1iSkhEcVlRYldiYl9LRGY3cmFqSXNmeEVtWFJKcjNOMkxRU0pPUVM4bC1PT0VZRkZ1a3VleDJZ?oc=5",
+     "tarih": "2026-12-01T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Borsa Gundem",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3ZVMHMzTGZaTEY2UmFQVTNPNWs0anhjVTY3ZW5rSG5KYzM3ZnN4VXdIaUV2Q0FabEgwSkc0OWFXdlc1UU9INU5JODRCbklWYVNQLXJudXRWYjFaNDZVRWVJYjV0QlBvaDZULXlMNHdtZGVZcUlFdlE4WFVET1FPODNZdy1HOVlobkdvQUhDUDBzOTJaMGw5ak5SUlRVMG1MMWpVSFRn?oc=5",
+     "tarih": "2026-12-01T16:34:00+00:00",
      "guvenilir": false
     }
    ],
