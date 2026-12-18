@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-18T10:46:02.563774+00:00",
+ "guncelleme": "2026-12-18T16:54:15.702552+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "2d2c870271a7",
+   "baslik": "Fitch, Vestel'in kredi notunu yükseltti",
+   "marka": "Gündem",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-12-18T15:11:18+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/fitch-vestel-in-kredi-notunu-yukseltti-3798269",
+     "tarih": "2026-12-18T15:11:18+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/18/ver1797606837/3798269/jpg/1280x720",
+   "yorum": "Fitch Ratings, Vestel Elektronik'in uzun vadeli yerel ve yabancı para cinsinden kredi notlarını C seviyesinden CCC seviyesine yükseltti. Şirketin Eurobond takas işleminin tamamlanması ardından not önce RD seviyesine düşürülüp, ardından CCC'ye çıkarıldı. Fitch, 2035 vadeli kıdemli teminatsız tahvillerin notunu C'den CC'ye, 2032 vadeli yeni tahvillerine ise CC notu verdi. Vestel, bu gelişmeleri Kamuyu Aydınlatma Platformu (KAP) üzerinden duyurdu.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "59a58bd85579",
    "baslik": "İhtiyaç kredilerinde takip oranı tüm zamanların zirvesinde",
@@ -44,6 +66,28 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "7f82f6f47419",
+   "baslik": "Kredi kartı ve ihtiyaç kredileri yapılandırılabilecek",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-17T21:49:44+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/kredi-karti-ve-ihtiyac-kredileri-yapilandirilabilecek-3935864",
+     "tarih": "2026-12-17T21:49:44+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://im.haberturk.com/l/2026/12/18/ver1797544142/3935864/jpg/1920x1080",
+   "yorum": "BDDK, finansal istikrarı korumak amacıyla, gecikmiş kredi kartı borçları ve 30 günü aşan ihtiyaç kredileri için yapılandırma imkanı sundu. Başvuru yapan tüketiciler, yapılandırma tarihinden üç ay içinde talepte bulunmalı ve en fazla 48 ay vadeyle yeniden ödeme planı alabilir. Ayrıca, 250 bin TL ve altındaki tüketici kredileri için azami vade 36 ay, üzerindekiler için 24 ay olarak belirlendi. Kredi kartı limitinin yüzde 25’i ve 40 bin TL’yi aşmayan tutarlar için taksitli nakit çekim süresi en fazla üç ay olarak düzenlendi.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -1008,6 +1052,12 @@
      "ad": "Kars Manşet",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNnpqa0FqSTlYcWpWQjJ2ZnFseW42Zmw3YWZNRDBtR3pIZzVUbEFFRFpXRXhqYktWaS11S1ZuOHJoaE5ZS1dQYjlvZzZlWi1Gc2lTMFVGM0tzb3RFaDBzc1ZRcWRpcy02VTRLZzFicE5UVm5BTEhWbXBMOHVLSjJuUEFTYnFaMFRUb1BPQldpdGJ3UjFOS0Q00gGXAUFVX3lxTE02emprQWpJOVhxalZCMnZmcWx5bjZmbDdhZk1EMG1HekhnNVRsQUVEWldFeGpiS1ZpLXVLVm44cmhoTllLV1BiOW9nNmVaLUZzaVMwVUYzS3NvdEVoMHNzVlFxZGlzLTZVNEtnMWJwTlRWbkFMSFZtcEw4dUtKMm5QQVNicVowVFRvUE9CV2l0YndSMU5LRDQ?oc=5",
      "tarih": "2026-12-12T11:46:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yozgat Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDNncFppOS0yM1dRNFBsOUxmYmFVd3d6RVpMN2NIYlotRVdqaFFpaWF4bkNYckxsZ0hyYW0xMWdWdjJmVm92LVhtY1h4a0NhUkdfZThHV2duV1AxQVVtNnhJSHJhQnRjTTZtdzBFQkZsbTdsczNkS2toV3NqWXhtb2FxSUpka2JKaDRVTVUtSGp3UnN2X05J?oc=5",
+     "tarih": "2026-12-12T13:04:24+00:00",
      "guvenilir": false
     }
    ],
@@ -4078,40 +4128,6 @@
    "neden": "",
    "gundem": false,
    "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "dda0b706e0dd",
-   "baslik": "MÜSİAD Londra'da toplanıyor: TCMB Başkanı Fatih Karahan sunum yapacak",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-28T11:48:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/musiad-londrada-toplaniyor-tcmb-baskani-fatih-karahan-sunum-yapacak-haberi-934025",
-     "tarih": "2026-11-28T11:48:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/karahan-londra-da-sunum-yapacak-3795999",
-     "tarih": "2026-11-28T12:01:32+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/ekonomi/merkez-bankasi-baskani-karahan-londrada-sunum-yapacak-haberi-849186",
-     "tarih": "2026-11-28T12:45:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/28/musiad-londrada-toplaniyor-tcmb-baskani-fatih-karahan-sunum-yapacak-iugg_cover.jpg",
-   "yorum": "Müstakil Sanayici ve İşadamları Derneği (MÜSİAD), 28‑29 Kasım tarihlerinde Londra’da Avrupa Genel İdare Kurulu toplantısını düzenliyor. Türkiye Cumhuriyet Merkez Bankası (TCMB) Başkanı Fatih Karahan da pazar günü bir sunum yapacak. Toplantı sonrası Türk şirketleri ile İngiliz yatırımcılarını bir araya getirecek bir yatırım konferansı planlanıyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
