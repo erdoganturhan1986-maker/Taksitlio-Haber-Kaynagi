@@ -1,7 +1,85 @@
 {
- "guncelleme": "2026-12-17T21:28:34.301709+00:00",
+ "guncelleme": "2026-12-18T10:46:02.563774+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "59a58bd85579",
+   "baslik": "İhtiyaç kredilerinde takip oranı tüm zamanların zirvesinde",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-18T06:55:28+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/ihtiyac-kredilerinde-takip-orani-tum-zamanlarin-zirvesinde-3798208",
+     "tarih": "2026-12-18T06:55:28+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/18/ver1797576988/3798208/jpg/1280x720",
+   "yorum": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) verilerine göre, 11 Aralık itibarıyla ihtiyaç kredilerinde takibe dönüşüm oranı yüzde 7,3’e yükselerek 2014’ten bu yana en yüksek seviyesini gördü. Bireysel kredi kartlarındaki takibe dönüşüm oranı da aynı tarihte yüzde 6,3’e çıktı. BDDK, 17 Aralık tarihli kararıyla gecikmiş ihtiyaç kredileri ve kredi kartlarını 48 aya kadar yeniden yapılandırma imkanı tanıdı. Türkiye Cumhuriyet Merkez Bankası (TCMB) ise kredi kartı borçlarının yapılandırılmasında uygulanacak aylık akdi faiz oranını yüzde 2,94 olarak sınırladı. Bu gelişmeler, tüketici kredilerindeki risk artışına yönelik düzenleyici müdahaleyi gösteriyor.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "29cf42be2d68",
+   "baslik": "Mobilya devi IKEA'dan küresel çapta yüzlerce yeni mağaza planı: 9 bin kişiye kadar istihdam",
+   "marka": "Sektör: mobilya",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-12-18T06:07:35+00:00",
+   "kaynaklar": [
+    {
+     "ad": "CNBC-e",
+     "url": "https://www.cnbce.com/sirket-haberleri/mobilya-devi-ikeadan-kuresel-capta-yuzlerce-yeni-magaza-plani-9-bin-kisiye-kadar-istihdam-h44330",
+     "tarih": "2026-12-18T06:07:35+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": null,
+   "yorum": "IKEA, küresel ölçekte yüzlerce yeni mağaza açma planını duyurdu ve bu yatırımla 9 000’e kadar istihdam yaratmayı hedefliyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "d7b8e2464fb9",
+   "baslik": "TCMB, kredi kartı faizlerinde esas alınan borç sınırlarını yükseltti",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-17T21:17:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/tcmb-kredi-karti-faizlerinde-esas-alinan-borc-sinirlarini-yukseltti-3798161",
+     "tarih": "2026-12-17T21:17:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/tcmbden-kredi-karti-azami-faiz-oranlari-finansal-tuketici-ve-ticari-musterilere-uygulanan-ucretlere-iliskin-duzenleme/4163257",
+     "tarih": "2026-12-17T21:23:50+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/kredi-karti-ve-ihtiyac-kredileri-yapilandirilabilecek-3935864",
+     "tarih": "2026-12-17T21:49:44+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/18/ver1797542249/3798161/jpg/1280x720",
+   "yorum": "Türkiye Cumhuriyet Merkez Bankası, kredi kartı işlemlerinde uygulanacak azami faiz oranlarını düzenleyen bir tebliği Resmi Gazete'de yayımladı. Yeni düzenlemeye göre, kredi kartı borçlarının yapılandırılmasında esas alınan tutar sınırları 30 bin liradan 40 bin liraya, 180 bin liradan 200 bin liraya yükseltildi. 2026 yılı Aralık ayı için aylık referans oranı yüzde 2,94 olarak belirlendi ve bu oran üzerinden aylık akdi faiz oranı sınırlandırıldı. Karar, BDDK'nın 17 Aralık 2026 tarihli kararının birinci maddesi kapsamında uygulanacak ve 1 Ocak 2027'de yürürlüğe girecek.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "455f42edb31f",
    "baslik": "Kredi kartı borç limitleri değişti, yapılandırma faizleri düzenlendi! Karar Resmi Gazete'de",
@@ -857,6 +935,34 @@
    ],
    "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/13/ekonomik-stres-endeksi-en-yuksek-seviyesinde-edm3_cover.jpg",
    "yorum": "QNB ekonomistleri, bireylerde yüksek kredi ve kredi kartı borçluluğu, şirketlerde artan kapanma ve karşılıksız çek oranları ile sıkılaşan para politikası ve fon krizi sonrası ekonomik stres endeksinin 2018 sonrası en yüksek seviyeye ulaştığını açıkladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "3c529d0c5945",
+   "baslik": "Türk mobilya sektörünün ürünleri İstanbul'daki uluslararası fuarda görücüye çıkacak",
+   "marka": "Sektör: mobilya",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-12-12T11:54:25+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/turk-mobilya-sektorunun-urunleri-istanbuldaki-uluslararasi-fuarda-gorucuye-cikacak/4156530",
+     "tarih": "2026-12-12T11:54:25+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "İstanbul Ticaret Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQWQyeUppMmduUkdrR3h3WFNDRWVUZjZyTk1iWi1PTjQ5VS1ncTcwaUJZbkg4bW9RM2VVN2NnZnlYSVE3RzEyM2RGdnNiS2FpU2tKZmtNcExrbGE5THRrR2tfOFVKNlpnRnMwZld2RWMxRkRMRnVoMk41YTZkSUE0NWYxRlVZcGVCc09lSkZMR2xmeE10RGc1QmVONDY4RFVobFBZaGxBaDh2TTFl?oc=5",
+     "tarih": "2026-12-12T12:08:49+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_05ebca7ec23a27cae81978967c3dd4f5.jpg",
+   "yorum": "Türk mobilya sektörü, İstanbul’da düzenlenecek uluslararası fuarda ürünlerini sergileyecek. Bu fuar, sektörün yeni tasarımlarını ve koleksiyonlarını tanıtma fırsatı sağlayacak.",
    "neden": "",
    "gundem": false,
    "onem": 3,
