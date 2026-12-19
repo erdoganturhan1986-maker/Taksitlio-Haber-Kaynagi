@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T15:35:12.904529+00:00",
+ "guncelleme": "2026-12-19T19:16:19.954789+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
   {
@@ -72,6 +72,12 @@
      "ad": "Gerçek Haberci",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVViczNvbjZuQV9FUVh1akRXVktwOVk1UXJRUGdDb2JMZWpRbFpXOXlvR3pLY2VjdndnQ2d6elZBRjgteE1sQmxrNlBJWkpTb1A3bUpSZFY2cnV0cmZkM1JnSVBDQVZEeDBJME40WGxmZ2g2UW53TDNVM3R2SlBNdnNLRXV5RlVtQ09hcjFuN2p5U0V5alVDQjdFRmJJTzdDYWNkZEFaTlBuMlJRNHYwQlFB?oc=5",
      "tarih": "2026-12-19T08:15:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "BirGün Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTQybVZiUHdWR0Nac3ZJTkVVSDlYVDdxUVZjZUl4dmZSWFlVTGxfT1JwYU11LWNwQ19SSXM3aG9UcS1kdHUyY3dJQldraEFPVklfOWxqREtQR0lsOHBZeVdSWEtjQk0tSDA3cHluT0dTOGJsenlpMVVpNzlpVllWNTdUVGlQdzc0bmxwTFlpOWF4VHBESnNGUnpsNjdvbE8tcGVnc0dn?oc=5",
+     "tarih": "2026-12-19T05:01:00+00:00",
      "guvenilir": false
     }
    ],
