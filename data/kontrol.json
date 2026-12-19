@@ -1,19 +1,19 @@
 {
- "son_kontrol": "2026-12-19T15:33:51.640134+00:00",
+ "son_kontrol": "2026-12-19T19:35:20.795117+00:00",
  "kaynaklar": {
   "bddk": {
    "ad": "BDDK krediler",
    "siklik": "haftalık",
    "son_veri": "2026-12-11",
-   "durum": "guncel",
-   "adim": "success"
+   "durum": "hata",
+   "adim": "failure"
   },
   "npl": {
    "ad": "BDDK takipteki alacaklar",
    "siklik": "haftalık",
    "son_veri": "2026-12-11",
-   "durum": "guncel",
-   "adim": "success"
+   "durum": "hata",
+   "adim": "failure"
   },
   "faiz": {
    "ad": "TCMB kredi faizleri",
@@ -26,8 +26,8 @@
    "ad": "TÜFE",
    "siklik": "aylık",
    "son_veri": "2026-11-01",
-   "durum": "guncel",
-   "adim": "success"
+   "durum": "hata",
+   "adim": "failure"
   },
   "guven": {
    "ad": "Tüketici güveni",
