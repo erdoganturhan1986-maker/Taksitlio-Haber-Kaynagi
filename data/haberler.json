@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-19T10:16:31.759484+00:00",
+ "guncelleme": "2026-12-19T15:35:12.904529+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "3c0e2beb6cb3",
+   "baslik": "Elektrik ve elektronik sektörü ‘katma değerli’ ihracatla büyüyor",
+   "marka": "Gündem",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-12-19T12:46:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/elektrik-ve-elektronik-sektoru-katma-degerli-ihracatla-buyuyor-haberi-938598",
+     "tarih": "2026-12-19T12:46:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/19/elektrik-ve-elektronik-sektoru-katma-degerli-ihracatla-buyuyor-egxe_cover.gif",
+   "yorum": "Elektrik ve Elektronik İhracatçıları Birliği (TET), 2025 yılında sektör ihracatına en fazla katkı sağlayan firmaları ödüllendirdi. Ticaret Bakanı Prof. Dr. Ömer Bolat, ilk 11 ayda 14,5 milyar dolarlık mal ihracatının 3 milyar dolarının sadece elektrik ve elektronik ihracatçılarının başarısı sayesinde gerçekleştiğini belirtti. TET Yönetim Kurulu Başkanı Mehmet Kavaklıoğlu ise ödül alan firmaların toplam 8,6 milyar dolarlık ihracatla sektör ihracatının yaklaşık yüzde 48'ini oluşturduğunu ifade etti.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "b40046586fb7",
    "baslik": "TMSF'den Mondi Mobilya için milyarlık satış: Borçlar da devredilecek",
@@ -938,6 +960,18 @@
      "ad": "24 Saat Gazetesi",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmFYV0ZISVVNNFdFMFZhVDBCZFp0YjVRSGhwVkJOZUNBOEFZTUpSc1F4ZmdPd2xGWk1TSGhLdm1LRkUzSmNsMWI1eEh2RlVFRnFHNGJRaXhKMGM4aWdJRWQ5ZHltLURTRzJoTzlZUE9uOXhZWDJRTkhscTRFQlVZd0VoM1BzZXBuNXUxSmVFc2ZrcHhaY1N5RjF3OA?oc=5",
      "tarih": "2026-12-17T09:03:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "YeniSöke Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeWUzS1NKaGVoSzJFVGRkeEpwVGxrOWdEd3Joa19Ua05vNUpfNk5FNWNTYVpZX09VVXBHMUxyaGZxX1RVSTRWUXZkWjhQcUJ1MlliYjU4NElaZFA1WDEtaktSRVpQU1ZKR1pvTUxEU3E3SHNPaDZRU0RsbExUNGVJcFhMQktJckxaWE96bE13aUZUUjA5NFlwd2hnVThVSmZlQUhDU2VJUUs0VkxuZW5jcFpFMTNDRnM1ekZWTU90V1EzZUVRT1ozemJvQ0tHdkRSUkJjc2V2XzVTeVdlZElyUHdBXy1NQQ?oc=5",
+     "tarih": "2026-12-18T07:28:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "kayserihaber.com",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRVUwaVZrYUdFLXNEcE1hcGNuNURaYmk3SWJfd0xsaVZDcUZxRGxhdVdXRXFBRld5T29xcXZZSlRtRF95bUI3b2tyd056QWpvYXZQUnI3bFNJVnpzejlYWUl3ZHphNks5aVpjOHZISFdKYUJOdmppMG5hT0dVVmRsN1BEZGIwaVhiOTVvSUdQeU9YV2tnVGlVbTNzT2pkRE5tMjdJUXI1enR2MXVqWnBtX2Rwdm1lZDJJUWFXYXNPOG9BTUd6?oc=5",
+     "tarih": "2026-12-18T10:04:00+00:00",
      "guvenilir": false
     }
    ],
@@ -4203,34 +4237,6 @@
    ],
    "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/30/thumbs_b_c_59bdd6fd0c9f55d9cc93699844c2e6e0.jpg",
    "yorum": "Daikin, Antalya’da düzenlenen COP31 kapsamında binaların karbon ayak izini azaltmaya yönelik enerji verimli iklimlendirme teknolojilerini sergiledi. Şirket, soğutma ihtiyacına göre kapasite ayarlayan yüksek verimli inverter klimalarıyla enerji tüketimini düşürdüğünü vurguladı. Ayrıca, ısı pompalarının ısıtma ve sıcak su sağlama konusunda fosil yakıtlı sistemlere alternatif olduğunu belirtti. Daikin, düşük karbonlu binalara geçiş ve enerji verimliliği yatırımlarının finansmanı konularını da tartıştı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "9d02ab9c4306",
-   "baslik": "Arçelik Yapay Zekâ Önerilerinde İlk Sırada",
-   "marka": "Arçelik",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-11-29T13:45:58+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Mall Report",
-     "url": "https://mallreport.com.tr/arcelik-yapay-zeka-onerilerinde-ilk-sirada/",
-     "tarih": "2026-11-30T06:54:14+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Bisektör",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOdmNDQ1dOdGg2aVBidzI0MGNoaW05dFFvX252MWNNQ2t6c1pqM0NHczJtS1pYYlZwbXY5Y0tFc0lnbm9pdU5UZXNVWktGRzA3VUp2TU1ySmlLTU8zZWRmNTFkaWw?oc=5",
-     "tarih": "2026-11-29T13:45:58+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://mallreport.com.tr/wp-content/uploads/2026/11/Screenshot_1-5.jpg",
-   "yorum": "Perakende.ai ve Herm.io tarafından hazırlanan endeks, beyaz eşya üreticilerinin yapay zekâ yanıtlarındaki görünürlüğünü ölçüyor. Kasım 2026 sonuçlarına göre Arçelik, 89,32 puanla beyaz eşya kategorisinde birinci sırada yer alıyor ve Ekim ölçümüne göre 2,62 puan düşmesine rağmen liderliğini koruyor. Bosch ikinci, Beko üçüncü sırada bulunuyor. Sıralamadaki ilk üç marka, yapay zekâ yanıtlarında yüksek puanlarıyla sektörde güçlü bir görünürlük sağladığını gösteriyor.",
    "neden": "",
    "gundem": false,
    "onem": 3,
