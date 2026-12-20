@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T10:22:23.363143+00:00",
+ "guncelleme": "2026-12-20T15:48:04.374692+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
   {
@@ -3883,6 +3883,12 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmFVRDZqTldEaFNaX3B2aFlHY3VtYnJJejB4ejM5Rzh4RWR0S2U3VDlfS25DWUIxVnhwelBoUmZ5TEp4dGdFWVZkdzhIV0diVEFBYTZCRmhJM1hzSjF2bnhTUC1OcXBMNkd6MUpxVEdQWVUyckxYYTVXbk1hUWdHUw?oc=5",
      "tarih": "2026-12-01T11:21:04+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Akşam Haberleri",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSUZHdDRHMDYtOWVaRHdkY1c2YVM4RHNKX1kyYU5CenRTb0tqVk1NSXhnYWhmbWFINk0yaEZsM3BmQldoZWdNSXNXR2oteWhRbEJPMFFZQ0xqM25LcjRlcjY3b2Z5V0hsRUthRG0tbS1oc0ViMjVjVk92LUQzUEJjRVdlOGRpWE9YVjZpRVBVdGN0VnRNeVQ5MEJYdms5cS1id0ZzaS1QWjF3azlyZFhhcUhxSnZ6RWFhZjUtRUtjVdIBxAFBVV95cUxNRkFKSmNzcXc2YlpTYmU4TTE5ME5kOS1PYndHVFR2RHd2c2NtaGhqaVk1OXM5THhPX1V5aTBwUXJoNzhTVXVFbkRycFZJSGlNeEI4T05mN0lUMlZ5am9USUM3QWxycTJ1elRucEswaHFZT3cyVEJvZEg4UFU1MFRyN1BoOXlvbzJuQ3VxUzlteHphNWZFdndFY1FlMDlJZW9sQXdLdV8xOE5mUVVZeWdGc1Z1LXJCc3RnUjcyYzc2Qzh2SGVJ?oc=5",
+     "tarih": "2026-12-03T08:00:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": null,
@@ -4027,234 +4033,6 @@
    ],
    "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/11/30/yeni-proje-2026-11-30t184942-qk3n_cover.jpg",
    "yorum": "Koç Holding, 12 yıldır CEO görevini yürüten Levent Çakıroğlu'nun emekli olacağını duyurdu. Halihazırda Turizm, Gıda ve Perakende Grubu Başkanlığı yapan Özgür Burak Akkol, 2026 yılı Genel Kurul toplantısına kadar yeni CEO olarak atanacak.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "c32ce86b5b76",
-   "baslik": "Merkez Bankası 10 Aralık'ta ne yapacak? Alaattin Aktaş tahminini açıkladı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-30T15:29:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/merkez-bankasi-10-aralikta-ne-yapacak-alaattin-aktas-tahminini-acikladi-haberi-934381",
-     "tarih": "2026-11-30T15:29:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/11/30/merkez-bankasi-10-aralikta-ne-yapacak-alaattin-aktas-tahminini-acikladi-khnw_cover.jpg",
-   "yorum": "Alaattin Aktaş, Merkez Bankasının fonlama koşullarını değiştiren son hamlesinin ardından 10 Aralık faiz kararına ilişkin tahminini paylaştı.",
-   "neden": "",
-   "gundem": true,
-   "onem": 5,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "c2e9c275bca2",
-   "baslik": "Teknosa CEPA AVM'deki mağazasını yeniledi",
-   "marka": "Teknosa",
-   "kategori": "elektronik",
-   "oncelik": 1,
-   "tarih": "2026-11-30T13:12:31+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/perakende/teknosa-cepa-avmdeki-magazasini-yeniledi/705930",
-     "tarih": "2026-11-30T15:22:30+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Ankara'nın Sesi",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSlEtTkNYdHJOVFZ6a0FVUVB5Sy1UQ0RVdTJ0TzdoNFYwdkYtTG00Z3F1cjczVDI3U185MlAzdldodklPblQ5YnVaQ2ducXctSkU0UkJXRDVkRkdzeFBjUWFub1h0UmRnMU5JMkNCNE14ODF0Si1pSkRjbjZRZVBkdGFCQmpSYXFYNGVxVFVR?oc=5",
-     "tarih": "2026-11-30T13:12:31+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yeşil Afşin Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUE1dWZuU3ZFMHJKaUJUZ3JSRVpJT3BUNjE3LTBLZjRsU1NLdnJlMkVuVWFWYTlMVmlsWG5VSFl3bW9BSnJqTUc1TFdZTl9nSkdGa3Y2d2p2UzZSYzczOUU0V1h1SHRITXN5MjBTbDJoLTBmcUhYSEZwQ2FSRGZXUHRn?oc=5",
-     "tarih": "2026-11-30T13:37:30+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "BESNİ GÜNCEL",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IdURtMWJZNDVOS3h2RXFZbVVIOFZRMG9wUHdyWjVIcmJWSXctb0IyZ2kzOHR4OXdhVzljMll6dW1hdl8zemFzMjh3eGE1bG84Q3AwZXZwMlB6ZlBzbEtnbVdhRjVoMldrVGctNUVJVVlEY19lRk5fQg?oc=5",
-     "tarih": "2026-11-30T14:23:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/30/thumbs_b_c_7cfdcee13f88628a841536c7be511728.jpg",
-   "yorum": "Sabancı Holding iştiraki Teknosa, Ankara'daki CEPA Alışveriş Merkezi'nde bulunan mağazasını yenileyerek alanını genişletti. Yeni mağaza 1.690 metrekare brüt ve 1.098 metrekare sergi alanına sahip ve beyaz eşya ile tüketici elektroniği ürünlerini sergiliyor. Teknosa, müşterilerin teknolojik yenilikleri deneyimleyebileceği bir ortam yaratmayı ve fiziksel‑dijital kanallarını bütüncül bir şekilde geliştirmeyi hedefliyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "f9eda78a2194",
-   "baslik": "Teknosa’nın Ankara’da yenilenen mağazası kapılarını açtı",
-   "marka": "Teknosa",
-   "kategori": "elektronik",
-   "oncelik": 1,
-   "tarih": "2026-11-30T13:04:37+00:00",
-   "kaynaklar": [
-    {
-     "ad": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/amp/kurumsal/teknosanin-ankarada-yenilenen-magazasi-kapilarini-acti-2991487",
-     "tarih": "2026-11-30T13:04:37+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Yeni Çağrı Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80T3c3T3U0X2VtNmdURjVERzRiSF9RVVd6RHNQdnJJU3pwTW1IVTlQYnZITUZtVFE5eGpYYWpocDV0WkpGdWpZVWg3ZDZLbmh2NVlraG8zazFBTko0bUFlR3NiMmQwbURUQ2xwYldpZmIyV1U0aG55SnRB0gF6QVVfeXFMTzRPdzdPdTRfZW02Z1RGNURHNGJIX1FVV3pEc1B2cklTenBNbUhVOVBidkhNRm1UUTl4alhhamhwNXRaSkZ1allVaDdkNktuaHY1WWtobzNrMUFOSjRtQWVHc2IyZDBtRFRDbHBiV2lmYjJXVTRobnlKdEE?oc=5",
-     "tarih": "2026-11-30T13:37:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yeşil Afşin Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUE1dWZuU3ZFMHJKaUJUZ3JSRVpJT3BUNjE3LTBLZjRsU1NLdnJlMkVuVWFWYTlMVmlsWG5VSFl3bW9BSnJqTUc1TFdZTl9nSkdGa3Y2d2p2UzZSYzczOUU0V1h1SHRITXN5MjBTbDJoLTBmcUhYSEZwQ2FSRGZXUHRn?oc=5",
-     "tarih": "2026-11-30T13:37:30+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "BESNİ GÜNCEL",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IdURtMWJZNDVOS3h2RXFZbVVIOFZRMG9wUHdyWjVIcmJWSXctb0IyZ2kzOHR4OXdhVzljMll6dW1hdl8zemFzMjh3eGE1bG84Q3AwZXZwMlB6ZlBzbEtnbVdhRjVoMldrVGctNUVJVVlEY19lRk5fQg?oc=5",
-     "tarih": "2026-11-30T14:23:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Başak Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcm41N3dsSEVfal9jSTdEeldTNGV6Q2ZMNFd6cnUtM0VSbnpSVVJKbjVQcXQ3d3YyLUNNNHhhSHVZb3pMb3RobGZ0X2J5YXVmMU5DVkVxOXluRjBIVHB1YUpQUzk1dUFIQXRyb3RjU05NV2VUYzhTYThpOXkzaFhQazg1dnJmOFljTDFTc3BaVFNhN2RwdXNPSdIBngFBVV95cUxPYUxCZGpUYmNjS2RwTFpmX21uWGdPSHBRMXo5Y0tBWFA1dEVWSFVRenAwRUdCMmEyeGFzdkgyTzdDLWEwRkpveEVCVTFqaE1mQmVSYXFqRDR4Tm9qOUdUZXZTb0NoeUtiTHRaelBmbnVXN2tmVkFWdlRmRTVlWlZoSjQtYlE0UjdBQXVlQ0NLT0lRSUJ3cjlxUTRFRjNVZw?oc=5",
-     "tarih": "2026-11-30T15:03:38+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Son Saat Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWVWSDZOUmpnMDVoVjhWR1RCTDJ4S3hLd1NSWnZnTnpBSTFzQmRXV3RFLVAydjNORFZuMHAyV0tzbVVrTTc4MV9YZ2djckUzRmZ5T1VXQzlCQXBQQkxlcXFmVE9kMjA3djRfTnYtNzZ5MXcwTGxpWmgwSzlZd1Z5bS0ySWtvZjRlRkw0aUNJWGtQd1d4VkNMVVJnSWdCR08yOHFfTmVmYm5xUFlITVdiR2xzdTd5V1FXMHfSAb8BQVVfeXFMUHVUbGVVLTA4VUEtOExORHZoUlN3Z3JNVkZpOFFfRWZzY3BfVllBbmNwcXhOQnJGWld5THhRQjZXQkFYbldOVzZWWDRtdXVjLVhJN0ZLa2s4MkNtd0lGcXk0V2F4MzczemtJcUs3a2RDNnpEY3dNOVlJTklsdVhILWlPa3l5SldEYVRZMEhkaThQT3lxNG9RUHlPYjdQMUhxNmNra1NDWmdGTkVBNnFqUWhvei13MzJfbGlwSHA5RU0?oc=5",
-     "tarih": "2026-12-01T08:30:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWHdXbjRtWW1pMklyT1NPTzVlNTBNak9ZbEpDUlJ5bk9BMVljSnVvNnBsUWhxTVVmdXdjMGd1VXl0MnEtSmtaaU9jdnhhSi04dER3WUJJRjU5dUdvbC1YVHVmNlg5Y0lSMEU2R1NLZWNHTGNnSlcwTkpjRElCUTBvSnpjalRKRVFWMExFc09LTWh3ejViWnBv?oc=5",
-     "tarih": "2026-11-30T15:24:09+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Mall Report",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTYyaTRnVU05a2JicHRjVEpqbmdDUGVscTJmWnNzeDlxU00yUTNhaEl6eHkyNEFiYm5lMU5FWmhNNU5sRXk1VHk4UEV1OXdwaWdyaVh5RGxNMldvVG1xcGxJSjF0VFlPaFFxWUxoc0JfeGJXc3J6OUYwXzl5OEZtWXVVYnUtMGRtOUFqaEM4c1BlU2tSNzZKaGg0c180Z1paY1lET1Vn?oc=5",
-     "tarih": "2026-12-01T14:08:20+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Sabancı Holding iştiraki Teknosa, Ankara’da CEPA Alışveriş Merkezi’nde yeni bir mağaza açtığını duyurdu. Yeni mağaza 690 m² brüt alana ve 98 m² teşhir alanına sahip; beyaz eşya dahil tüm ürün kategorileri sergilenecek. Mağazada geniş deneyim alanlarıyla müşterilerin teknolojik ürünleri yakından incelemesi ve karşılaştırması hedefleniyor. CEO M. Öget Kantarcı, mağaza yatırımlarında müşteri deneyimini merkeze aldıklarını vurguladı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "1830ca9c3ab8",
-   "baslik": "Arçelik \"Türkiye'nin Kahve Alışkanlıkları\" araştırmasının sonuçlarını paylaştı",
-   "marka": "Arçelik",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-11-30T12:16:32+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/genel/arcelik-turkiyenin-kahve-aliskanliklari-arastirmasinin-sonuclarini-paylasti/705928",
-     "tarih": "2026-11-30T12:16:32+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UZUNaa0FXNGR0ZGRIQ1RWX1FPclhCVHFmUUpHczkwQ2hrZzU5TUxxSFF6U2JVWkJFS0JvbHo5bDQyclpzTV8xODZ5UW5TZzlvYU5vYVl3UDRJZkRDeFRqMXlfUFU3QnJ6MldENjJvZGtWc3lGOTBkSTZpUQ?oc=5",
-     "tarih": "2026-11-30T13:02:14+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "BESNİ GÜNCEL",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNHJGS0RBckZaSzZiVlFhaTVHYkxPVEdfQXJMV1cwTDU2bUhhZFNGNW1nVS1sWFR0a2RLOGdjTFFYVjh2SnJaTW1PbzRJVWUxXy1Ud0VuYmIzSzFzNmNla0gxblppRGhaeXc2NmE0ZnZCRFptN0hQcW5kZENmWmd1QW45RWhPa1oxTGFv?oc=5",
-     "tarih": "2026-11-30T13:09:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yorumla",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUFRSLUpvMHVzeGVZVGRnSWtRM1Q4V3hPRkJyVW5fSXB6ekVmTDlMenA5a2lMTFZlVFNZNnBUeHV0S3F4MWg1dFc2cFV6YzdlU0w4Y052bjBjeDNnaDRBbVhSWkhkdDc0S1Z5RUVjb3lSVHhrQmhhR2R3UEUtbzRNM3Y0cXNRUVJOZDl0NWwtTm1rblRPWnUtOWt0YU1tak9tQjlNaXBuWVhtYTU4ZHJ3MkJ4OGw3dw?oc=5",
-     "tarih": "2026-12-01T00:56:42+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/30/thumbs_b_c_cbb58d41294cd9f1dbf120685ed1bccd.jpg",
-   "yorum": "Arçelik, \"Türkiye'nin Kahve Alışkanlıkları\" araştırmasının sonuçlarını paylaştı. 12 bölgeden 1.200 katılımcının verileri incelendi; katılımcıların %92'si son bir yılda Türk kahvesi tüketti ve kişi başına haftada ortalama 10 fincan içiyor. Katılımcıların %56'sı evde otomatik Türk kahvesi makinesi kullanıyor ve bu cihazların kullanımının kahve tüketimini artırdığını belirtiyor. Araştırma, gençler arasında yeni kahve çeşitlerinin yaygınlaşmasına rağmen Türk kahvesine olan ilginin sürdüğünü ortaya koyuyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "fd40fb7397d9",
-   "baslik": "Arçelik'ten kahve araştırması",
-   "marka": "Arçelik",
-   "kategori": "ev",
-   "oncelik": 2,
-   "tarih": "2026-11-30T12:14:46+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/arcelik-ten-kahve-arastirmasi-3931255",
-     "tarih": "2026-11-30T13:02:14+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "N Gazete",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGxUSHdQYzBHd1NHNWtIcUlSOXhsU2VRX0tMSXFfbmJLYlkybTZrQVp3ZE5JbnpiTnF1bExNcjV1MkxtUmJzd0VRZHZHYjdicFEtRExIcFRXdkpBcVg0bnBhX1VYdElQbmZURDFEYlRHelNMSDY0ejNKdEVqUzU5a3I4VTFNY09HbVdhNWRzTjNHS29adjZ6TC05ZUtLTHhMZ2sza1prMGtVNVU4cTgwcmdad3hXY2VLcFJuZnFMeWjSAcABQVVfeXFMTnRsVEh3UGMwR3dTRzVrSHFJUjl4bFNlUV9LTElxX25iS2JZMm02a0Fad2ROSW56Yk5xdWxMTXI1dTJMbVJic3dFUWR2R2I3YnBRLURMSHBUV3ZKQXFYNG5wYV9VWHRJUG5mVEQxRGJUR3pTTEg2NHozSnRFalM1OWtyOFUxTWNPR21XYTVkc04zR0tvWnY2ekwtOWVLS0x4TGdrM2taazBrVTVVOHE4MHJnWnd4V2NlS3BSbmZxTHlo?oc=5",
-     "tarih": "2026-11-30T12:14:46+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "BESNİ GÜNCEL",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNHJGS0RBckZaSzZiVlFhaTVHYkxPVEdfQXJMV1cwTDU2bUhhZFNGNW1nVS1sWFR0a2RLOGdjTFFYVjh2SnJaTW1PbzRJVWUxXy1Ud0VuYmIzSzFzNmNla0gxblppRGhaeXc2NmE0ZnZCRFptN0hQcW5kZENmWmd1QW45RWhPa1oxTGFv?oc=5",
-     "tarih": "2026-11-30T13:09:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/11/30/ver1796043734/3931255/jpg/1200x628",
-   "yorum": "Arçelik, 5 Aralık Dünya Türk Kahvesi Günü öncesinde Rahmi M. Koç Müzesi'nde düzenlediği basın toplantısında, 12 bölgeden 1.200 tüketicinin katıldığı \"Türkiye’nin Kahve Alışkanlıkları\" araştırmasının sonuçlarını paylaştı. Araştırma, gençlerin yeni nesil kahvelere ilgisinin artmasına rağmen Türk kahvesinin hâlâ güçlü bir konuma sahip olduğunu ve haftada ortalama 10 fincan Türk kahvesi tüketildiğini gösterdi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "f07e373b196e",
-   "baslik": "Daikin COP31'de binaların karbon ayak izini azaltmaya yönelik teknolojilerini tanıttı",
-   "marka": "Daikin",
-   "kategori": "iklim",
-   "oncelik": 3,
-   "tarih": "2026-11-30T11:19:49+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/genel/daikin-cop31de-binalarin-karbon-ayak-izini-azaltmaya-yonelik-teknolojilerini-tanitti/705922",
-     "tarih": "2026-11-30T11:19:49+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "www.yapi.com.tr",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMnNMTE9vQlo5VWZXR2x6Z2Zuc3pyblB5WXo3X0ltSEdBVGhBNU5XeWZueHVJZGs4TWx1c0RBZWVKbkliaFlaSVN6Skt5bHlPaTlFbENrNXpZc1dsenFDQ1B2UjR6Qk13eXVfMDVYaHYzWkZQZzVKYkNlMVloa2Z1dFV6enNfTnpFNklaOFNUeldnUmNDUFN5V09qZkROTVk?oc=5",
-     "tarih": "2026-12-01T14:13:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/11/30/thumbs_b_c_59bdd6fd0c9f55d9cc93699844c2e6e0.jpg",
-   "yorum": "Daikin, Antalya’da düzenlenen COP31 kapsamında binaların karbon ayak izini azaltmaya yönelik enerji verimli iklimlendirme teknolojilerini sergiledi. Şirket, soğutma ihtiyacına göre kapasite ayarlayan yüksek verimli inverter klimalarıyla enerji tüketimini düşürdüğünü vurguladı. Ayrıca, ısı pompalarının ısıtma ve sıcak su sağlama konusunda fosil yakıtlı sistemlere alternatif olduğunu belirtti. Daikin, düşük karbonlu binalara geçiş ve enerji verimliliği yatırımlarının finansmanı konularını da tartıştı.",
    "neden": "",
    "gundem": false,
    "onem": 3,
