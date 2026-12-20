@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T15:48:04.374692+00:00",
+ "guncelleme": "2026-12-20T20:16:17.830009+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
   {
@@ -4014,28 +4014,6 @@
    "neden": "",
    "gundem": false,
    "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "c5f5413a4159",
-   "baslik": "Koç Holding'de üst düzey görev değişimi",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-11-30T15:49:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/sektorler/koc-holdingde-ust-duzey-gorev-degisimi-haberi-849394",
-     "tarih": "2026-11-30T15:49:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/11/30/yeni-proje-2026-11-30t184942-qk3n_cover.jpg",
-   "yorum": "Koç Holding, 12 yıldır CEO görevini yürüten Levent Çakıroğlu'nun emekli olacağını duyurdu. Halihazırda Turizm, Gıda ve Perakende Grubu Başkanlığı yapan Özgür Burak Akkol, 2026 yılı Genel Kurul toplantısına kadar yeni CEO olarak atanacak.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
