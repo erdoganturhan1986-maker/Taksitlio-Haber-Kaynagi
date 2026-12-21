@@ -1,7 +1,113 @@
 {
- "guncelleme": "2026-12-20T23:48:33.693608+00:00",
+ "guncelleme": "2026-12-21T12:16:53.228142+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "835fc9e03e31",
+   "baslik": "QNB'den telefona yapıştırılan kredi kartı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-21T11:22:53+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/qnb-turkiye-sticker-karti-kullanima-sundu-3936665",
+     "tarih": "2026-12-21T11:22:53+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://im.haberturk.com/l/2026/12/21/ver1797852166/3936665/jpg/1920x1080",
+   "yorum": "QNB Türkiye, telefon arkasına yapıştırılabilen QNB Sticker Kart adlı yeni bir ödeme çözümünü piyasaya sürdü. Bu etiket, internet bağlantısı, şarj ya da mobil uygulama gerektirmeden yurt içinde ve yurt dışında temassız ödeme imkanı sağlıyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "9eb2369ae99b",
+   "baslik": "QNB Türkiye'den yeni nesil ödeme çözümü: Şarj ve internet olmadan temassız ödeme yapılabilecek",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-21T09:38:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/sirketler/qnb-turkiyeden-yeni-nesil-odeme-cozumu-sarj-ve-internet-olmadan-temassiz-odeme-yapilabilecek-haberi-851721",
+     "tarih": "2026-12-21T09:38:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/21/qnb-1-tfql_cover.jpg",
+   "yorum": "QNB Türkiye, telefon arkasına yapıştırılabilen bir etiket şeklinde yeni bir kredi kartı ürünü olan QNB Sticker Kart’ı piyasaya sürdü. Bu kart, şarj veya internet bağlantısı gerektirmeden temassız ödeme imkanı tanıyor ve 2 500 TL’ye kadar şifresiz işlem yapılabiliyor. Kullanıcılar mevcut kredi kartlarının taksit, puan ve mil avantajlarından da faydalanmaya devam edecek.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "354b3e9488e7",
+   "baslik": "Fitch ve S&P'den Türkiye için 2027 öngörüleri",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-21T08:06:30+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/fitch-ve-s-p-den-turkiye-icin-2027-ongoruleri-3798360",
+     "tarih": "2026-12-21T08:06:30+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/uluslararasi-kredi-derecelendirme-kuruluslari-turkiye-ekonomisi-icin-2027-ongorulerini-acikladi/4165661",
+     "tarih": "2026-12-21T08:21:11+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/21/ver1797840499/3798360/jpg/1280x720",
+   "yorum": "S&P Global Ratings ve Fitch Ratings, Türkiye’nin uzun vadeli kredi notunu BB‑ olarak ve görünümünü durağan olarak koruduğunu duyurdu. Her iki kuruluş da 2027 yılı için değerlendirme takvimlerini açıkladı. Analistlerin tahminlerine göre 2027’de Türkiye ekonomisi %3,5 büyüyecek ve enflasyon yıl sonunda %20,8 seviyesine gerileyecek. Politika faizinin 2027 sonunda %29’a düşebileceği, ancak enerji fiyatları ve küresel piyasa oynaklığının bu süreci geciktirebileceği vurgulandı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "0851e6e7e1a9",
+   "baslik": "Yonga Mobilya’dan So-Mass markası için 421 metrekarelik yatırım",
+   "marka": "Sektör: mobilya",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-12-21T06:52:09+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Paratic Haber",
+     "url": "https://paratic.com/yonga-mobilyadan-so-mass-markasi-icin-421-metrekarelik-yatirim/",
+     "tarih": "2026-12-21T07:28:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Borsatek",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDd2h3RkRQOUlNc2t1WmlrcjVMNGRGakFoTU5Pb25Va0Fab3FrcnRvTjNxQUc3NmNWc2l1VVVJWURiMDQyaDROVFpxYllxTkFobzd6UDhGem50WVBKR2I1eC1VS1BQVld4VXd2RGJiLXN0Vlk?oc=5",
+     "tarih": "2026-12-21T06:52:09+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Afyon Star Haber",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSnpGQmN1dTFqel9MRUpON2RYYVplWGVVaGxRWEFSQjdKRjgtSEFXSThNamlsUGpteGwtOVk5U29NaWFwS1pZMWVYdXBwSlZFRnlBUmtMSjQ4UG5ZN21vd182YXk3emlJSERCNkVyakctSy1HQVNKcjZyUk13WWpFY21EVk5XX2JwWVFVZmpyNWtjdUo2bFg4czVUZC1LV3pNeEpSVXBiSjhGcjND?oc=5",
+     "tarih": "2026-12-21T07:10:06+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://img.paratic.com/dosya/2026/12/yonga-mobilyadan-so-mass-markasi-icin-421-metrekarelik-yatirim.jpg",
+   "yorum": "Yonga Mobilya, So-Mass markası kapsamında İstanbul Şişli Bomonti’de 421 metrekarelik bir deneyim merkezi açacağını duyurdu. Merkez, üç yıllık kira sözleşmesiyle 21‑31 Aralık 2026 tarihleri arasında faaliyete geçecek.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "3c0e2beb6cb3",
    "baslik": "Elektrik ve elektronik sektörü ‘katma değerli’ ihracatla büyüyor",
@@ -3732,288 +3838,6 @@
    "neden": "",
    "gundem": false,
    "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "ce78120128b7",
-   "baslik": "Beyaz eşya sektöründe üretim ve ihracat ekimde geriledi",
-   "marka": "Sektör: beyaz eşya",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-12-01T11:30:11+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/beyaz-esya-sektorunde-uretim-ve-ihracat-ekimde-geriledi-haberi-934603",
-     "tarih": "2026-12-01T11:42:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Dünya Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmN5bmFOWmRxLTFlLVdyWFJ0bHVQdWtSVS1ibXhOd19PYzRaVmtwNXV2VXd3dTlRclo1M0NTVkNZYnFLWUs2bTgyZlVMNEZvdk4tYXBwMjFaZjJ6WGt1c0dkS2ZlUnVRdHVzQzNZZ00wZG1IR0FCaVVpVmZxeF9KQlNGOGNDam1ZVUk5NGwwX3NneXh0V2JBYnliMHBUblJiMXBWTmNyOXloTXNpSWdzcXJheENBVnJNRWJ2WGZvby0?oc=5",
-     "tarih": "2026-12-01T11:51:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHRmNk9Ianp1TzJNcmlhT1ZQcTV1Ym1GTlUzMWdwN1QyRFRQTTFRQVZkR0UzYl9OZlJUM3YtTlF6clRlSm5VenNmVGt6eVpXemJsWVBLeXIyMHduVFFPdTdOLXVRUjVFNWtYclhBWnFaQWtqbEw5dkhHYllUVkh4VEN0NHo3TnJFZjRncmRwZG5NeDl3?oc=5",
-     "tarih": "2026-12-01T11:30:11+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Paranın Yönü",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVG9ZemRtT0M0ZkFfeFlTeXFRaEIyMUx2a2NyMlZ5UmIwQ0dQa05DZzRfU0xDZTR3YXJsLWQyTW1xQVlGSDg4SFM1Q1BjY1hWOVhCYkV0UkstNlJpb0pQOFU4R09QSUZYTzRQd1A1UG1PeGdWbHZtelRZVFJvU0lKVVVuSlptaGNpUHQwMUdXVG8?oc=5",
-     "tarih": "2026-12-01T12:02:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Foreks.com",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLVN1WnR1Z2VGNm9DTUVFYkRlTWZscFdMZHZTUTVmMWdZQ0ZNNzhGTURwenNjNV9JUVgxUDVxVW5MVHZ6c1dkalo3QndkY3gtQkdJQlpuaVhNN1NBbXFCZVZ5c0I5NGlaTjRwY3dXQzFSQUtXTEQzdkRUckxtdHZPOUFVckxIVl96R1lONVJVQjM0S1lOQXA5TTFPODFid0xSZGZGN2owUFFEV2tJR1I3VklqcDZnY0hMY1FhUlhMQWo3ejlSSjVEbFdDUE52clhvSV9YQmRwc0tQZTQ5TVFEamJzcjR1a1RBVVJLa21zYURhWUZuYUNvQUJiNA?oc=5",
-     "tarih": "2026-12-01T12:10:24+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Sanayi Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdndrNUF6UXFfZUUxSk9HS0NIenJMaGU2WnBGWERlX2t3SXZQckNhcnMzdm9vZUFjMmd2WGtJZHRFMTBGbUpibllrVzNmdnhWb1B0REdMTVctWmQ3SVprcE9DNDdxdHZVWjAyaWhFYWxSUjZlUGp3b0tyM1BWTVlxbGhoUXhnNGd5VmhidlNhejdfSlhTS2JScXJXQjRBakhVUVhla0s0Y3M0Wkw0clBUUQ?oc=5",
-     "tarih": "2026-12-01T12:57:58+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Hisse.net",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUUlsR1FMUzdjNzdLa2VjOEN0SXJRajRid2tDNFFpeWo3dUFPMm9xaHVxdTFZR2JncW5maGV3WDhISFVydmhIYUgyYmRKN0JCay12WG11LW9VUHZRU25nTlZaZV8tbGFvTUQycTJpRlQ5Nk0ySU1aSkZhQjFWVEFwUmVPcXZBMDV4MGJoek84dnFHaUJScjQ4T1gxRUlCOTdSMHQ0cNIBpAFBVV95cUxNUUlsR1FMUzdjNzdLa2VjOEN0SXJRajRid2tDNFFpeWo3dUFPMm9xaHVxdTFZR2JncW5maGV3WDhISFVydmhIYUgyYmRKN0JCay12WG11LW9VUHZRU25nTlZaZV8tbGFvTUQycTJpRlQ5Nk0ySU1aSkZhQjFWVEFwUmVPcXZBMDV4MGJoek84dnFHaUJScjQ4T1gxRUlCOTdSMHQ0cA?oc=5",
-     "tarih": "2026-12-01T13:02:10+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Adapazarı Akşam Haberleri Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSUZHdDRHMDYtOWVaRHdkY1c2YVM4RHNKX1kyYU5CenRTb0tqVk1NSXhnYWhmbWFINk0yaEZsM3BmQldoZWdNSXNXR2oteWhRbEJPMFFZQ0xqM25LcjRlcjY3b2Z5V0hsRUthRG0tbS1oc0ViMjVjVk92LUQzUEJjRVdlOGRpWE9YVjZpRVBVdGN0VnRNeVQ5MEJYdms5cS1id0ZzaS1QWjF3azlyZFhhcUhxSnZ6RWFhZjUtRUtjVdIBxAFBVV95cUxNRkFKSmNzcXc2YlpTYmU4TTE5ME5kOS1PYndHVFR2RHd2c2NtaGhqaVk1OXM5THhPX1V5aTBwUXJoNzhTVXVFbkRycFZJSGlNeEI4T05mN0lUMlZ5am9USUM3QWxycTJ1elRucEswaHFZT3cyVEJvZEg4UFU1MFRyN1BoOXlvbzJuQ3VxUzlteHphNWZFdndFY1FlMDlJZW9sQXdLdV8xOE5mUVVZeWdGc1Z1LXJCc3RnUjcyYzc2Qzh2SGVJ?oc=5",
-     "tarih": "2026-12-01T14:01:45+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Adayorum",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQV9NT2xYUDhVVmZsRXgwYThxMGNxRF9MWjJjdGZKUGszWHZtczMwdkxSMnBLN0ozT2hRUHAtSUtJbXlNM2p0R3BVTG1jcWRPNkJMa3RuQzdfekVjeTdnblZQNUhacjhPSndlTVVOdnNXZ0JiazFiMzg4eWNyU0czY2FqajZyZlRuMFZ3YzAyYnphT1FfU2VUblZEbkRXVTFFOVNBNmZWNlhjMm8zUTItYk5TczdYM2Fqd3fSAboBQVVfeXFMTkFfTU9sWFA4VVZmbEV4MGE4cTBjcURfTFoyY3RmSlBrM1h2bXMzMHZMUjJwSzdKM09oUVBwLUlLSW15TTNqdEdwVUxtY3FkTzZCTGt0bkM3X3pFY3k3Z25WUDVIWnI4T0p3ZU1VTnZzV2dCYmsxYjM4OHljclNHM2Nhamo2cmZUbjBWd2MwMmJ6YU9RX1NlVG5WRG5EV1UxRTlTQTZmVjZYYzJvM1EyLWJOU3M3WDNhand3?oc=5",
-     "tarih": "2026-12-01T14:02:12+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "EKOTÜRK",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEI5akVHWmdFS2NGdWNxd3dpZFRNTEpvWlBsX3RmR0J1M3lYd29ETnFMdHQxVW1kcGZrXy10SC03d3VaaXNBd3Qwa0RJSHJsUjJiMFM5eV9PMWZDRFZIWlZXa3BlZ3JuODNpVzlhTlJaLVEwajFucU1DelRlNzFVX0xzczlBM2VxSVZHUEYyN2xvczd3MU5VSWQwTUxoZy1KMm4w?oc=5",
-     "tarih": "2026-12-01T17:23:06+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Para Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVMwRFcxMEF0ZWRWXzhsRjdRTFhsMk1kZkRpWjZFd2daQllRUmVxcVVnZDBuOE41WXItNzNoUkdqZl9KenVxOEFBTGROdlZMVlliUEJFVW1tZkN4WkM5dlp6emxBMmgzNVBjYm1lNXNVeTk0cEFsdEVlbjdLN25IM1hVMDhOWGRHYVVSUjc3UzVITDJZXzRORlRkX3VNbmZIMXFFSVFuTHNta3FTWHlXU1Fn?oc=5",
-     "tarih": "2026-12-03T12:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Beyaz eşya sektöründe üretim ve ihracat, ekim ayında gerileme kaydetti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "081594ba9173",
-   "baslik": "Beyaz eşya sektöründe daralma sürüyor: Üretim yüzde 10, ihracat yüzde 17 geriledi",
-   "marka": "Sektör: beyaz eşya",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-12-01T11:30:11+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya Gazetesi",
-     "url": "https://www.dunya.com/ekonomi/beyaz-esya-sektorunde-daralma-suruyor-uretim-yuzde-10-ihracat-yuzde-17-geriledi-haberi-849501",
-     "tarih": "2026-12-01T11:51:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHRmNk9Ianp1TzJNcmlhT1ZQcTV1Ym1GTlUzMWdwN1QyRFRQTTFRQVZkR0UzYl9OZlJUM3YtTlF6clRlSm5VenNmVGt6eVpXemJsWVBLeXIyMHduVFFPdTdOLXVRUjVFNWtYclhBWnFaQWtqbEw5dkhHYllUVkh4VEN0NHo3TnJFZjRncmRwZG5NeDl3?oc=5",
-     "tarih": "2026-12-01T11:30:11+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Paranın Yönü",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVG9ZemRtT0M0ZkFfeFlTeXFRaEIyMUx2a2NyMlZ5UmIwQ0dQa05DZzRfU0xDZTR3YXJsLWQyTW1xQVlGSDg4SFM1Q1BjY1hWOVhCYkV0UkstNlJpb0pQOFU4R09QSUZYTzRQd1A1UG1PeGdWbHZtelRZVFJvU0lKVVVuSlptaGNpUHQwMUdXVG8?oc=5",
-     "tarih": "2026-12-01T12:02:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Foreks.com",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLVN1WnR1Z2VGNm9DTUVFYkRlTWZscFdMZHZTUTVmMWdZQ0ZNNzhGTURwenNjNV9JUVgxUDVxVW5MVHZ6c1dkalo3QndkY3gtQkdJQlpuaVhNN1NBbXFCZVZ5c0I5NGlaTjRwY3dXQzFSQUtXTEQzdkRUckxtdHZPOUFVckxIVl96R1lONVJVQjM0S1lOQXA5TTFPODFid0xSZGZGN2owUFFEV2tJR1I3VklqcDZnY0hMY1FhUlhMQWo3ejlSSjVEbFdDUE52clhvSV9YQmRwc0tQZTQ5TVFEamJzcjR1a1RBVVJLa21zYURhWUZuYUNvQUJiNA?oc=5",
-     "tarih": "2026-12-01T12:10:24+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Sanayi Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdndrNUF6UXFfZUUxSk9HS0NIenJMaGU2WnBGWERlX2t3SXZQckNhcnMzdm9vZUFjMmd2WGtJZHRFMTBGbUpibllrVzNmdnhWb1B0REdMTVctWmQ3SVprcE9DNDdxdHZVWjAyaWhFYWxSUjZlUGp3b0tyM1BWTVlxbGhoUXhnNGd5VmhidlNhejdfSlhTS2JScXJXQjRBakhVUVhla0s0Y3M0Wkw0clBUUQ?oc=5",
-     "tarih": "2026-12-01T12:57:58+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Hisse.net",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUUlsR1FMUzdjNzdLa2VjOEN0SXJRajRid2tDNFFpeWo3dUFPMm9xaHVxdTFZR2JncW5maGV3WDhISFVydmhIYUgyYmRKN0JCay12WG11LW9VUHZRU25nTlZaZV8tbGFvTUQycTJpRlQ5Nk0ySU1aSkZhQjFWVEFwUmVPcXZBMDV4MGJoek84dnFHaUJScjQ4T1gxRUlCOTdSMHQ0cNIBpAFBVV95cUxNUUlsR1FMUzdjNzdLa2VjOEN0SXJRajRid2tDNFFpeWo3dUFPMm9xaHVxdTFZR2JncW5maGV3WDhISFVydmhIYUgyYmRKN0JCay12WG11LW9VUHZRU25nTlZaZV8tbGFvTUQycTJpRlQ5Nk0ySU1aSkZhQjFWVEFwUmVPcXZBMDV4MGJoek84dnFHaUJScjQ4T1gxRUlCOTdSMHQ0cA?oc=5",
-     "tarih": "2026-12-01T13:02:10+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Adapazarı Akşam Haberleri Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSUZHdDRHMDYtOWVaRHdkY1c2YVM4RHNKX1kyYU5CenRTb0tqVk1NSXhnYWhmbWFINk0yaEZsM3BmQldoZWdNSXNXR2oteWhRbEJPMFFZQ0xqM25LcjRlcjY3b2Z5V0hsRUthRG0tbS1oc0ViMjVjVk92LUQzUEJjRVdlOGRpWE9YVjZpRVBVdGN0VnRNeVQ5MEJYdms5cS1id0ZzaS1QWjF3azlyZFhhcUhxSnZ6RWFhZjUtRUtjVdIBxAFBVV95cUxNRkFKSmNzcXc2YlpTYmU4TTE5ME5kOS1PYndHVFR2RHd2c2NtaGhqaVk1OXM5THhPX1V5aTBwUXJoNzhTVXVFbkRycFZJSGlNeEI4T05mN0lUMlZ5am9USUM3QWxycTJ1elRucEswaHFZT3cyVEJvZEg4UFU1MFRyN1BoOXlvbzJuQ3VxUzlteHphNWZFdndFY1FlMDlJZW9sQXdLdV8xOE5mUVVZeWdGc1Z1LXJCc3RnUjcyYzc2Qzh2SGVJ?oc=5",
-     "tarih": "2026-12-01T14:01:45+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Adayorum",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQV9NT2xYUDhVVmZsRXgwYThxMGNxRF9MWjJjdGZKUGszWHZtczMwdkxSMnBLN0ozT2hRUHAtSUtJbXlNM2p0R3BVTG1jcWRPNkJMa3RuQzdfekVjeTdnblZQNUhacjhPSndlTVVOdnNXZ0JiazFiMzg4eWNyU0czY2FqajZyZlRuMFZ3YzAyYnphT1FfU2VUblZEbkRXVTFFOVNBNmZWNlhjMm8zUTItYk5TczdYM2Fqd3fSAboBQVVfeXFMTkFfTU9sWFA4VVZmbEV4MGE4cTBjcURfTFoyY3RmSlBrM1h2bXMzMHZMUjJwSzdKM09oUVBwLUlLSW15TTNqdEdwVUxtY3FkTzZCTGt0bkM3X3pFY3k3Z25WUDVIWnI4T0p3ZU1VTnZzV2dCYmsxYjM4OHljclNHM2Nhamo2cmZUbjBWd2MwMmJ6YU9RX1NlVG5WRG5EV1UxRTlTQTZmVjZYYzJvM1EyLWJOU3M3WDNhand3?oc=5",
-     "tarih": "2026-12-01T14:02:12+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "EKOTÜRK",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEI5akVHWmdFS2NGdWNxd3dpZFRNTEpvWlBsX3RmR0J1M3lYd29ETnFMdHQxVW1kcGZrXy10SC03d3VaaXNBd3Qwa0RJSHJsUjJiMFM5eV9PMWZDRFZIWlZXa3BlZ3JuODNpVzlhTlJaLVEwajFucU1DelRlNzFVX0xzczlBM2VxSVZHUEYyN2xvczd3MU5VSWQwTUxoZy1KMm4w?oc=5",
-     "tarih": "2026-12-01T17:23:06+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmFVRDZqTldEaFNaX3B2aFlHY3VtYnJJejB4ejM5Rzh4RWR0S2U3VDlfS25DWUIxVnhwelBoUmZ5TEp4dGdFWVZkdzhIV0diVEFBYTZCRmhJM1hzSjF2bnhTUC1OcXBMNkd6MUpxVEdQWVUyckxYYTVXbk1hUWdHUw?oc=5",
-     "tarih": "2026-12-01T11:21:04+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Akşam Haberleri",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSUZHdDRHMDYtOWVaRHdkY1c2YVM4RHNKX1kyYU5CenRTb0tqVk1NSXhnYWhmbWFINk0yaEZsM3BmQldoZWdNSXNXR2oteWhRbEJPMFFZQ0xqM25LcjRlcjY3b2Z5V0hsRUthRG0tbS1oc0ViMjVjVk92LUQzUEJjRVdlOGRpWE9YVjZpRVBVdGN0VnRNeVQ5MEJYdms5cS1id0ZzaS1QWjF3azlyZFhhcUhxSnZ6RWFhZjUtRUtjVdIBxAFBVV95cUxNRkFKSmNzcXc2YlpTYmU4TTE5ME5kOS1PYndHVFR2RHd2c2NtaGhqaVk1OXM5THhPX1V5aTBwUXJoNzhTVXVFbkRycFZJSGlNeEI4T05mN0lUMlZ5am9USUM3QWxycTJ1elRucEswaHFZT3cyVEJvZEg4UFU1MFRyN1BoOXlvbzJuQ3VxUzlteHphNWZFdndFY1FlMDlJZW9sQXdLdV8xOE5mUVVZeWdGc1Z1LXJCc3RnUjcyYzc2Qzh2SGVJ?oc=5",
-     "tarih": "2026-12-03T08:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Beyaz eşya sektöründe üretim yüzde 10, ihracat yüzde 17 oranında gerilemiş ve daralma devam ediyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "498a78a8848d",
-   "baslik": "Karaca yılbaşı koleksiyonunu beğeniye sundu",
-   "marka": "Karaca",
-   "kategori": "ev",
-   "oncelik": 3,
-   "tarih": "2026-12-01T11:27:09+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/genel/karaca-yilbasi-koleksiyonunu-begeniye-sundu-/705955",
-     "tarih": "2026-12-01T11:27:09+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/01/thumbs_b_c_887c2259f3b867b8371bff9b3f4963b1.jpg",
-   "yorum": "Karaca, 2027 yılbaşı koleksiyonunu müşterileriyle buluşturdu. Koleksiyon, Ribbon, Carousel ve Candy Twist gibi üç yeni seriyle beyaz, kırmızı, pembe ve yeşil renklerde tasarlandı. Ürün yelpazesi fincan, çerezlik, servis takımları, kristal bardaklar ve dekoratif objeler gibi sofraları süsleyecek parçaları içeriyor. Ayrıca Flying Tiger Copenhagen, SharkNinja, SMEG, Stanley, Jumbo ve Emsan gibi markaların ürünleri de koleksiyonda yer alıyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "26888df6fa49",
-   "baslik": "Beyaz eşya üretiminde yüzde 3'lük düşüş",
-   "marka": "Gündem",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-12-01T11:18:57+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/beyaz-esya-uretiminde-yuzde-3-luk-dusus-3796205",
-     "tarih": "2026-12-01T11:18:57+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/01/ver1796123981/3796205/jpg/1280x720",
-   "yorum": "Türkiye Beyaz Eşya Sanayicileri Derneği'nin Ekim ayı bültenine göre, beyaz eşya üretimi aynı ayda %3 azalarak 2.466.438 adete düştü. 2026’nın ilk 10 ayında toplam üretim 22,239,605 adede geriledi. İç satışlar %1 düşerek 8,3 milyon adede, ihracat %17 azalarak 14,3 milyon adede indi. İthalat ise %17 artışla 967.680 adede ulaştı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "3fc5fe498155",
-   "baslik": "İstanbul'da tüketici fiyatları aylık yüzde 1,09 arttı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-01T09:10:01+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/istanbul-da-tuketici-fiyatlari-aylik-yuzde-1-09-artti-3796191",
-     "tarih": "2026-12-01T09:10:01+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/01/ver1796116462/3796191/jpg/1280x720",
-   "yorum": "İstanbul Tüketici Fiyat İndeksi Kasım ayında bir önceki aya göre %1,09 artış gösterdi. Yıllık bazda ise %32,32 yükseldi. En yüksek aylık artış %2,21 ile konut harcama grubunda gerçekleşti; gıda ve alkolsüz içecekler %2,11, lokanta ve oteller %1,45 olarak kaydedildi. Ulaştırma harcama grubunda ise %1,61 düşüş yaşandı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "21324f80f0fa",
-   "baslik": "Vodafone Pay'den iki yeni kart",
-   "marka": "Vodafone",
-   "kategori": "telefon",
-   "oncelik": 3,
-   "tarih": "2026-12-01T08:08:34+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/vodafone-pay-den-iki-yeni-kart-3931582",
-     "tarih": "2026-12-01T15:54:51+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Haber Kenti",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWDFVblBBUldONnhqdE42bHVQcFhNODlMNWlQckJ4TXZ0ZThob2pvcExJaFBjSHFzQVk4NV8tcUM3R2dDTldDTERlcUtwSFM3WDJ2bU15U0JCTU5TdjZlQVFtamU4cWpSdXhPc2dNQVB0ajluY3JXT0NnUVVUWDIxaV9RTHoxcjR1bW9BTjFVSVE5MnBSb2ZkNw?oc=5",
-     "tarih": "2026-12-01T08:08:34+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yozgat Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUFVkWFFmcTJqMGRycjJXM3JRWHo5NHBTTlljcVBjRGF4V3N6Xy1Rc2VBS2ZmN3BvRDdudDVfckNjNTd3ZWVYMk1GX0szc0lrbE94M0hnS0JyMExwclREM3MwOFNnQWpCU3JiZWVvZmUxbmFqWDZwckVONU5jOGxHeVJNV0kzT2RyOHN4Rjd5Q0J4cklQMGJEa1dJN0tMbTh3bFpHLUFaWE56TkFjOFNGUEVCQmRyRjJQaEZN?oc=5",
-     "tarih": "2026-12-01T09:16:05+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Mersin Haber",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHhYWXY4YjFLVTJub09tV1Y1ZU94eDJsVmthSTBMMTh0UEFhM0xDeWZwVDFIYVY3TElDcjZlZ2hWVHNhYWxnX2lBa3p5cUlsQXQ3VnJuN1c0T2xLYXhTc25uNjVETUNoUXNLVHN1cUpMNWdZcmRuUjlDeUsxQmlCSFdfbnFESHZsUVR5Z3hySkJkenh2LUVjOXRHMGlyQU56RkxaT1d3NGxUQQ?oc=5",
-     "tarih": "2026-12-01T08:08:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "https://www.buyuksehirarena.com/",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNnN1Z1c2TFFrU2p0WkU3SlliZ0dYaXM0b3dXNUlIcHgyU1Z3elp2VUFIRTRIY3JnbVFaeXFTYzFtZ19uRzRuTUl2UTd6VDlqX2ZIYV9KdTNNanVWTDNmaTAxa1hzaTZSbV9PVzBVY2U5Y3RQRi04NGFmUHhkRFVLMWlGV3FzaHNCa3VXWEdkSmVWVjlVNjM4ZGlzZHVOYmpwYXFtc1BHSmU?oc=5",
-     "tarih": "2026-12-01T08:15:58+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Tirebolu Haber",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlJwVm5jSmk0d0dXbTZzeWllckhiLWZ3MGQ1bnozSjdsd2ctLXhweHBwTjg2S0IwU2tnSm5QVFVWNXZPdGN3a180Y3JNMTFEVWdwMHNjRy1MMWRZV2xjNWQ5Rk5pNG1zRFZzOWVKd2ZfNWpzcHU3dkpWZzB6TjdMcVdyVEoxS0h1M0RkempZckktSEE?oc=5",
-     "tarih": "2026-12-01T10:01:04+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/12/01/ver1796140493/3931582/jpg/1200x628",
-   "yorum": "Vodafone, Vodafone Pay uygulaması kapsamında Red ve FreeZone müşterileri için iki yeni sanal kart tanıttı. Kartlar, uygulamaya kaydedildikleri anda otomatik olarak oluşturulup, Red kart kullanıcılarına 500 TL, FreeZone kart kullanıcılarına ise 600 TL’ye varan nakit iade fırsatı sunuyor. Akaryakıt, kozmetik, e‑ticaret, yemek ve kahve gibi kategorilerde belirli harcama tutarları üzerinden ek geri ödemeler sağlanıyor. Vodafone Türkiye İcra Kurulu Başkan Yardımcısı Meltem Bakiler Şahin, hizmetin iletişim ve finansal çözümleri tek çatı altında birleştirmeyi hedeflediğini belirtti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
