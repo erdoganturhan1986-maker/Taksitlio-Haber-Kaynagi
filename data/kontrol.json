@@ -1,5 +1,5 @@
 {
- "son_kontrol": "2026-12-20T22:38:03.239503+00:00",
+ "son_kontrol": "2026-12-21T16:00:00.033281+00:00",
  "kaynaklar": {
   "bddk": {
    "ad": "BDDK krediler",
@@ -32,7 +32,7 @@
   "guven": {
    "ad": "Tüketici güveni",
    "siklik": "aylık",
-   "son_veri": "2026-11-01",
+   "son_veri": "2026-12-01",
    "durum": "guncel",
    "adim": "success"
   }
