@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-21T12:16:53.228142+00:00",
+ "guncelleme": "2026-12-21T21:16:30.529185+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "23a7f40ffa9a",
+   "baslik": "Arçelik’in uzun vadeli ulusal kredi notu aşağı yönlü revize edildi",
+   "marka": "Arçelik",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-21T15:33:59+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Paratic Haber",
+     "url": "https://paratic.com/arcelikin-uzun-vadeli-ulusal-kredi-notu-asagi-yonlu-revize-edildi/",
+     "tarih": "2026-12-21T15:33:59+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.paratic.com/dosya/2026/12/arcelikin-uzun-vadeli-ulusal-kredi-notu-asagi-yonlu-revize-edildi.jpg",
+   "yorum": "Arçelik'in uzun vadeli ulusal kurum kredi notu AA (tr) seviyesinden A+ (tr) seviyesine düşürülmüş. Not görünümü Durağan olarak korunmuş. Kısa vadeli ulusal kurum kredi notu J1 (tr) aynı kalmış. Değişiklik, şirketin Kamuyu Aydınlatma Platformu (KAP) üzerinden yaptığı açıklamada 21 Aralık 2026 tarihinde duyurulmuş.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "835fc9e03e31",
    "baslik": "QNB'den telefona yapıştırılan kredi kartı",
@@ -98,6 +120,12 @@
      "ad": "Afyon Star Haber",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSnpGQmN1dTFqel9MRUpON2RYYVplWGVVaGxRWEFSQjdKRjgtSEFXSThNamlsUGpteGwtOVk5U29NaWFwS1pZMWVYdXBwSlZFRnlBUmtMSjQ4UG5ZN21vd182YXk3emlJSERCNkVyakctSy1HQVNKcjZyUk13WWpFY21EVk5XX2JwWVFVZmpyNWtjdUo2bFg4czVUZC1LV3pNeEpSVXBiSjhGcjND?oc=5",
      "tarih": "2026-12-21T07:10:06+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Borsa Gundem",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbnM3U29oTEhzeVJpbTYwQ1V2ZHVpTHMyN0tSa3FfTmZTMG85cjNObU9Vdm41UWYtSzZEZnowSkNVR29lZVJEdl9WcDFneENTaF9KZC1aMERrV0dGSWlyZ2o2NUtPRnV5TlpTVEFlaXpOQ1djS0doUnh0Ukk3T0tsMw?oc=5",
+     "tarih": "2026-12-21T06:59:00+00:00",
      "guvenilir": false
     }
    ],
@@ -3552,292 +3580,6 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "1cd49df7383a",
-   "baslik": "Arçelik, Arçelik Hitachi'deki yüzde 60'lık payını devretti",
-   "marka": "Arçelik",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-01T16:56:39+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/arcelik-arcelik-hitachi-deki-yuzde-60-lik-payini-devretti-3931607",
-     "tarih": "2026-12-01T17:58:12+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "İstanbul Ticaret Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekw3MW1GLURTRWxtRGdyZTVWeTJFamN1dDFKUXFQbEVSQ21VU3YtWFU3Q2pRMmQzOHFnU3UtN05scWFyMFM4WUNsaURxZW1kZ3l2aXA2TkJmaFFFTnJhMjh0S3BLSlR2MnE3LXhyODVhWmJ5bi1VaXBTV3FfbDc3ZlItRk9rREd6OVV0U2JUbGE5a1ByczB5RXNDUE9zaGdtYXBET2g4Z2F1M3Y4UWtIQ1AtRS01Zw?oc=5",
-     "tarih": "2026-12-01T16:56:39+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDZJQklWUmVXSUNzMm5vU3JIWnJaM1E4cXRtYU1pM19qaUZUd0ZUS0dsR1ZVTjhpelVkdDV6cUhmYTAxU1lUSURERkY3by1laE83dlVZUTlQbkltZDRRcHhHS1hINVQ0Sy1MZzkyRjFZdUItdG5hSm9FWndQVVF5MElCa1BSbjNOYlMwRnA1VFFSLXo4ZEswU2dPb0V5UFp3R0NEVWh2R0dudGl3eWc?oc=5",
-     "tarih": "2026-12-01T18:21:48+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Para Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQczVXNU4za3Z2cDgyRnZOZy1FbF8tOWpxLXNhS1QzQUUyV1picU5Yc2ZTSHFIY1RJdWVqTFIteEJVWGh6NzJrN3YzekdCa1BweVc1NHV3UUNSYV9Zb205OTg4OUN0Wk9YaUFpZW1IVnh4QnZuOGJCWEdBa3pyNlE4MTRZYmhwWEJCSHQyY09tVU5KbDhRVno4UFphSmprN3NvdEtwM1U4SXVhWm55NVFuSHBPaFpjemprOHo1VkNVZVdHSEFUWlNGdFRLdHVfUQ?oc=5",
-     "tarih": "2026-12-02T20:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/12/01/ver1796147834/3931607/jpg/1200x628",
-   "yorum": "Arçelik, 21 Nisan'da duyurulan sözleşmeye göre Arçelik Hitachi'deki %60'lık hissesini Kadenova Corporation'a devretti. Toplam satış bedeli 292.958.198 dolar olarak gerçekleşti; bu tutarın 234.459.815 doları hâlihazırda tahsil edildi. Kalan 2.498.383 doların 4 iş günü içinde alınması planlanıyor. Ayrıca 56 milyon dolar tutarındaki ertelenmiş ödeme, 2027‑2029 yılları arasında taksitler halinde alınacak. Ortak girişim sözleşmesi de bu devirle sona erdi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "03f7f1157abb",
-   "baslik": "Türk beyaz eşya devinden 293 milyon dolarlık satış: Japon ortaklığı sona erdi",
-   "marka": "Sektör: beyaz eşya",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-12-01T16:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/turk-beyaz-esya-devinden-293-milyon-dolarlik-satis-japon-ortakligi-sona-erdi-haberi-934666",
-     "tarih": "2026-12-01T16:00:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": null,
-   "yorum": "Türk beyaz eşya devinin 293 milyon dolarlık satış gerçekleştirdiği ve Japon ortaklığının sona erdiği bildirildi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "5c6ea64dfe5b",
-   "baslik": "Arçelik'ten 293 milyon dolarlık satış: Japon ortaklıkta dönem kapandı",
-   "marka": "Arçelik",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-12-01T15:51:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "CNBC-e",
-     "url": "https://www.cnbce.com/borsa/arcelikten-293-milyon-dolarlik-satis-japon-ortaklikta-donem-kapandi-h43055",
-     "tarih": "2026-12-01T15:51:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Ekonomim",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRVNZblplY19va256WFZZdDh1ajVhMjZmVjhuUmRxcHNjWHIxWmthZXJRUlYyYTdTYTZXWk9UOHpHX1Mzc0tJV3p3UzRXcWhiN3EtMWJXUkpCbklGeUdQTFlGWDFBWkF2eDFfZlk5c0pxWF82RnRKWTJiMHczYU42V3ktbUZzRDJXQmN1VklMTExCblNPR1hmVnRPUGlCNmlXTjgxWVBUY1BrYTdiRUx6aGRTNlk5aWh4cW9TTkY2eHQ?oc=5",
-     "tarih": "2026-12-01T16:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN1ZrNko1T3UzYlc5SWRENW9TYUlhdDR3Q0dCcUpNQ1BjbUVJbnF3MzNkQ1IxTnJjSFBYQUNvTXQxRFhSQl9leGh6NW5xNmhiYnpTZkI3NVgyVXFmeFd6ODhXOTBjNThsSUZ2YjE3cU9FNG5WNFNXdjltZllzMlZfUUhDekRHdW5VZVA1OEFpSQ?oc=5",
-     "tarih": "2026-12-01T17:58:12+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDZJQklWUmVXSUNzMm5vU3JIWnJaM1E4cXRtYU1pM19qaUZUd0ZUS0dsR1ZVTjhpelVkdDV6cUhmYTAxU1lUSURERkY3by1laE83dlVZUTlQbkltZDRRcHhHS1hINVQ0Sy1MZzkyRjFZdUItdG5hSm9FWndQVVF5MElCa1BSbjNOYlMwRnA1VFFSLXo4ZEswU2dPb0V5UFp3R0NEVWh2R0dudGl3eWc?oc=5",
-     "tarih": "2026-12-01T18:21:48+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Investing.com Türkiye",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWxKdUtEMzJ1Ym5pZnRjdG9QZFYzdGs1SUgxYnJUTllUWGpPbTc2ejktaTZqeFBvNXp0dVpPcUZ0d0ctSWJlanpNZGNGLXVXVFBrSGdZLS1renZsWFlnT01IWjRwWU9fdGZNejY4Nml3Q0xTR0Zua2lRWWNvaGZQSHQ0aFF2LU9XU05WQVp4eUlfOHJ0M0tpT2RVMDI4QTU3NnAyQUViRU53UWJXVlBXZ1djcktaUQ?oc=5",
-     "tarih": "2026-12-02T07:31:01+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Para Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQczVXNU4za3Z2cDgyRnZOZy1FbF8tOWpxLXNhS1QzQUUyV1picU5Yc2ZTSHFIY1RJdWVqTFIteEJVWGh6NzJrN3YzekdCa1BweVc1NHV3UUNSYV9Zb205OTg4OUN0Wk9YaUFpZW1IVnh4QnZuOGJCWEdBa3pyNlE4MTRZYmhwWEJCSHQyY09tVU5KbDhRVno4UFphSmprN3NvdEtwM1U4SXVhWm55NVFuSHBPaFpjemprOHo1VkNVZVdHSEFUWlNGdFRLdHVfUQ?oc=5",
-     "tarih": "2026-12-02T20:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Ekonomi Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUU3cVA5alBuakpFT0FfV0h6YTA2d2FnVUdIUVF1WDFsY0NtZXo5SnRNX2xoS0ZLSWlQVVczQnNmcWc3ZTNpVFQxemlwNkIzcGtrY3BEbFA5ZlQzQkd5TXhZY3lBaFNJYnd0VU5aWTl5RDdGVXlDSzlWc3dLc3ZSRGw5RmN2RXNVcEJDTHBCZUd1MExY?oc=5",
-     "tarih": "2026-12-02T07:10:52+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Paranın Yönü",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWNlMVg1WTR2Z2hPZFNvY3hMa0NYTnRaRlZrb0sxLU1qOWhFenpVeVlBZlVWZUVlZzJodlhxOW1RQlZ2UzJTdGtyTEJJaFRRQmZPUDZVTU5TMnFzWk9RTDJCZjdic3ZUWTRWT3FvRXJJRE1pMWRjUDMzRDNrdHJ4ZDZ0ODY2anl4ajFjTWVNWHJwSWRabUJQRlRSek0wTEU?oc=5",
-     "tarih": "2026-12-02T07:08:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Sanayi Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVFdzUnJ0S2h3M2VSTk5NTjQxNzhxaVZMQ294dWVSUzIwSGNJOFdhRVNjY3lIZVlsTnBHX2xtUlpTMU5Nd0hsWFpiT2VaLXJyWUU2QlFqdW44MHRTTmxYcWpNdm55X0lTdE9lODlGTUFtWTk0YUFneDgzTk1fS3RqV1JoTFZQUmNkTUJtVUxVd2xxalU?oc=5",
-     "tarih": "2026-12-02T11:28:13+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "İstanbul Ticaret Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekw3MW1GLURTRWxtRGdyZTVWeTJFamN1dDFKUXFQbEVSQ21VU3YtWFU3Q2pRMmQzOHFnU3UtN05scWFyMFM4WUNsaURxZW1kZ3l2aXA2TkJmaFFFTnJhMjh0S3BLSlR2MnE3LXhyODVhWmJ5bi1VaXBTV3FfbDc3ZlItRk9rREd6OVV0U2JUbGE5a1ByczB5RXNDUE9zaGdtYXBET2g4Z2F1M3Y4UWtIQ1AtRS01Zw?oc=5",
-     "tarih": "2026-12-01T16:56:39+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Paratic Haber",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWlN1UzhBZjNiUWpmblJxdTNGM2xrd29kS1ZQZVd4Z2dmbVRrWDJzaVRwaVlVWkthVU9HWVU5WTFyR0lVdVViQ3F1S0llMXVZQ0t5bHRvOGozUm9CTGViQ3J2LUpIUnNfVDNWa3YyWHdfaGNhMGk2N3VpYUQ0TDFXb0hnTDFrbzBRUWUxY3JxSC1za2d6VXNvb2ZuSk5TVE5H?oc=5",
-     "tarih": "2026-12-01T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Borsatek",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZQkJLVWJOcC12V1EwUFhCYTB2WjlNMS1nbFYxWVZTVnFGQ3Zqc3BrdWRKY2tnbk1fNDNiejV4ZkxCZlBTMVNyVFlxdGpwR1NVZTdMZ3ppV1dBX2YzSFV5a05oc28xY3FQVWhZR1VmckRKVWpOMHJ0NjhEbUNMQQ?oc=5",
-     "tarih": "2026-12-01T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "GZT",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORmQtWDZxcTI1SUFKWnBnbHVkMTcwYURjdUdlaDJrRnlfYVNSYzhpTXNBd01YQUhUUWpTMkJiazVadWQ3VmJDN1hlRlVIS1M0SE9UR19GQ2l3aDdsZmFrYTdSUnRDdVdaQ1ZCOVg2aEg3MEJSSDQyaE1iSkhEcVlRYldiYl9LRGY3cmFqSXNmeEVtWFJKcjNOMkxRU0pPUVM4bC1PT0VZRkZ1a3VleDJZ?oc=5",
-     "tarih": "2026-12-01T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Borsa Gundem",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3ZVMHMzTGZaTEY2UmFQVTNPNWs0anhjVTY3ZW5rSG5KYzM3ZnN4VXdIaUV2Q0FabEgwSkc0OWFXdlc1UU9INU5JODRCbklWYVNQLXJudXRWYjFaNDZVRWVJYjV0QlBvaDZULXlMNHdtZGVZcUlFdlE4WFVET1FPODNZdy1HOVlobkdvQUhDUDBzOTJaMGw5ak5SUlRVMG1MMWpVSFRn?oc=5",
-     "tarih": "2026-12-01T16:34:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Afyon Star Haber",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnhhd0FNZVNKa2lsVi1OSEI3ZlRNZWVDUXo3d1JUWnVkN0JPYTJZbC1oejV6T21adDlWR2FHdzVUMXJ2dVhsMXYyMEFzaWtwOWdVQ2MtSWo3M1hSMzQ3Q3E2eUI1TVNDUGhVUUt2UGlsV1NUVmZBZlNIbmJ1TE1JdmpIREhad0Nmd1hXQnJlQWZMWGdjUzhVZGpWcmk?oc=5",
-     "tarih": "2026-12-01T15:35:07+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/06/10/arcelik-stok-istock-1-kn09.jpg",
-   "yorum": "Arçelik A.Ş., bağlı ortaklığı Arçelik Hitachi Home Appliances B.V.’deki yüzde 60 hissesini satmayı tamamladığını KAP’a bildirdi. Satış, Hitachi Global Life Solutions’ın Nojima Corporation aracılığıyla dolaylı kontrolündeki Kadenova Corporation’a gerçekleşti. Toplam satış bedeli 292.958.198 dolar olup, 234.459.815 doları 1 Aralık 2026’da tahsil edildi, kalan 2.498.383 dolar dört iş günü içinde alınması bekleniyor. Satış bedelinin 56 milyon dolarlık kısmı taksitli olarak ödenecek; Haziran 2027’de 12 milyon, Haziran 2028 ve 2029’da her biri 18,7 milyon dolar ve üçüncü yıl dönümünde 6,6 milyon dolar alınacak. İşlemle Arçelik, ortak girişimdeki hisselerini tamamen kaybetti ve Arçelik‑Hitachi ortaklık sözleşmesi sona erdi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "9c622d41e749",
-   "baslik": "Arçelik’ten (ARCLK) 293 milyon dolarlık satış: Hitachi ortaklığı tamamen sona erdi",
-   "marka": "Arçelik",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-12-01T15:15:15+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Paratic Haber",
-     "url": "https://paratic.com/arcelikten-arclk-293-milyon-dolarlik-satis-hitachi-ortakligi-tamamen-sona-erdi/",
-     "tarih": "2026-12-01T15:45:13+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "CNBC-e",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnZLelhUeHJPX25UU0p5QnNzSEs5d3pKekIzaFRDQmlkZy0tVjVnYTNYN1NCOEE5TmthQWg4VW11d2VrX1ctNE5NcGR6NlU3X1FkVlM3WnFTUWlEMFJOSnlTQ2ZFWTNzZE1mOTI4MDB0Um9MUC1FMG10ZmZCVDdQaXBHdWlsdzdrQ20wUnpBckFPQmJsQU5vRV9iSlRQMThRZTRkYQ?oc=5",
-     "tarih": "2026-12-01T15:51:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Ekonomim",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRVNZblplY19va256WFZZdDh1ajVhMjZmVjhuUmRxcHNjWHIxWmthZXJRUlYyYTdTYTZXWk9UOHpHX1Mzc0tJV3p3UzRXcWhiN3EtMWJXUkpCbklGeUdQTFlGWDFBWkF2eDFfZlk5c0pxWF82RnRKWTJiMHczYU42V3ktbUZzRDJXQmN1VklMTExCblNPR1hmVnRPUGlCNmlXTjgxWVBUY1BrYTdiRUx6aGRTNlk5aWh4cW9TTkY2eHQ?oc=5",
-     "tarih": "2026-12-01T16:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN1ZrNko1T3UzYlc5SWRENW9TYUlhdDR3Q0dCcUpNQ1BjbUVJbnF3MzNkQ1IxTnJjSFBYQUNvTXQxRFhSQl9leGh6NW5xNmhiYnpTZkI3NVgyVXFmeFd6ODhXOTBjNThsSUZ2YjE3cU9FNG5WNFNXdjltZllzMlZfUUhDekRHdW5VZVA1OEFpSQ?oc=5",
-     "tarih": "2026-12-01T17:58:12+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Borsatek",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZQkJLVWJOcC12V1EwUFhCYTB2WjlNMS1nbFYxWVZTVnFGQ3Zqc3BrdWRKY2tnbk1fNDNiejV4ZkxCZlBTMVNyVFlxdGpwR1NVZTdMZ3ppV1dBX2YzSFV5a05oc28xY3FQVWhZR1VmckRKVWpOMHJ0NjhEbUNMQQ?oc=5",
-     "tarih": "2026-12-01T15:15:15+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Rota Borsa",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPeElUbTY2UURpcEJkSHFfZDRQa2JrTnB4QnhfTVNZTmhFbnRZVHdjNXc0aHFndmlTSV85X2x6R1Y1bUpwYlZMOTViMFQ0Qjl1SVAzODMxaEI3RTlvMlU2SjQ0VjJDUDlO?oc=5",
-     "tarih": "2026-12-01T15:18:38+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Afyon Star Haber",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnhhd0FNZVNKa2lsVi1OSEI3ZlRNZWVDUXo3d1JUWnVkN0JPYTJZbC1oejV6T21adDlWR2FHdzVUMXJ2dVhsMXYyMEFzaWtwOWdVQ2MtSWo3M1hSMzQ3Q3E2eUI1TVNDUGhVUUt2UGlsV1NUVmZBZlNIbmJ1TE1JdmpIREhad0Nmd1hXQnJlQWZMWGdjUzhVZGpWcmk?oc=5",
-     "tarih": "2026-12-01T15:35:07+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Borsa Gundem",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3ZVMHMzTGZaTEY2UmFQVTNPNWs0anhjVTY3ZW5rSG5KYzM3ZnN4VXdIaUV2Q0FabEgwSkc0OWFXdlc1UU9INU5JODRCbklWYVNQLXJudXRWYjFaNDZVRWVJYjV0QlBvaDZULXlMNHdtZGVZcUlFdlE4WFVET1FPODNZdy1HOVlobkdvQUhDUDBzOTJaMGw5ak5SUlRVMG1MMWpVSFRn?oc=5",
-     "tarih": "2026-12-01T16:34:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haberler",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHNBZC1IYmJkRjFhekt0T1dyTG4xbUpDVlQwMl9MMEJrWGlUQ1Q4QUpMd21QZ1Fma2YzcWFzWm9HV0N5UmdXTFJKQ1V1c1VES1lueUVKdThUcThyM2dqOG4yS250QmhJaWFtel9ZeGh6ZDZNT3gyRXRCVTlhWWJHMF9lRlBObnJ1ZWc2QnphbnZld2R1SjJkN2VVcnFWdw?oc=5",
-     "tarih": "2026-12-01T16:46:31+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "İstanbul Ticaret Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekw3MW1GLURTRWxtRGdyZTVWeTJFamN1dDFKUXFQbEVSQ21VU3YtWFU3Q2pRMmQzOHFnU3UtN05scWFyMFM4WUNsaURxZW1kZ3l2aXA2TkJmaFFFTnJhMjh0S3BLSlR2MnE3LXhyODVhWmJ5bi1VaXBTV3FfbDc3ZlItRk9rREd6OVV0U2JUbGE5a1ByczB5RXNDUE9zaGdtYXBET2g4Z2F1M3Y4UWtIQ1AtRS01Zw?oc=5",
-     "tarih": "2026-12-01T16:56:39+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Borsamatik",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNclJ2Mi1IbFZ6U0VUU0RYZ0Rpcmt3V0MyR2xoZ2d4Y0dsTF9hajRxMkRxY2lkc0RGelB5Q19oZFdGdDh6aEs3c0lXbGNWSzg2M3lWQkdsZUE2Z09SaS1iS3FnZkRDZk5ocTc3NENwT1B4RFoxNHpmaUVMLUhQOTR3emM2TjJuSFdic3hRaUF3R0kxUndqOTk1UlhFNU8yVWtYQTFVbUZSN1g?oc=5",
-     "tarih": "2026-12-01T18:18:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDZJQklWUmVXSUNzMm5vU3JIWnJaM1E4cXRtYU1pM19qaUZUd0ZUS0dsR1ZVTjhpelVkdDV6cUhmYTAxU1lUSURERkY3by1laE83dlVZUTlQbkltZDRRcHhHS1hINVQ0Sy1MZzkyRjFZdUItdG5hSm9FWndQVVF5MElCa1BSbjNOYlMwRnA1VFFSLXo4ZEswU2dPb0V5UFp3R0NEVWh2R0dudGl3eWc?oc=5",
-     "tarih": "2026-12-01T18:21:48+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "GZT",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORmQtWDZxcTI1SUFKWnBnbHVkMTcwYURjdUdlaDJrRnlfYVNSYzhpTXNBd01YQUhUUWpTMkJiazVadWQ3VmJDN1hlRlVIS1M0SE9UR19GQ2l3aDdsZmFrYTdSUnRDdVdaQ1ZCOVg2aEg3MEJSSDQyaE1iSkhEcVlRYldiYl9LRGY3cmFqSXNmeEVtWFJKcjNOMkxRU0pPUVM4bC1PT0VZRkZ1a3VleDJZ?oc=5",
-     "tarih": "2026-12-01T18:56:11+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Paranın Yönü",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWNlMVg1WTR2Z2hPZFNvY3hMa0NYTnRaRlZrb0sxLU1qOWhFenpVeVlBZlVWZUVlZzJodlhxOW1RQlZ2UzJTdGtyTEJJaFRRQmZPUDZVTU5TMnFzWk9RTDJCZjdic3ZUWTRWT3FvRXJJRE1pMWRjUDMzRDNrdHJ4ZDZ0ODY2anl4ajFjTWVNWHJwSWRabUJQRlRSek0wTEU?oc=5",
-     "tarih": "2026-12-02T07:08:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Ekonomi Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUU3cVA5alBuakpFT0FfV0h6YTA2d2FnVUdIUVF1WDFsY0NtZXo5SnRNX2xoS0ZLSWlQVVczQnNmcWc3ZTNpVFQxemlwNkIzcGtrY3BEbFA5ZlQzQkd5TXhZY3lBaFNJYnd0VU5aWTl5RDdGVXlDSzlWc3dLc3ZSRGw5RmN2RXNVcEJDTHBCZUd1MExY?oc=5",
-     "tarih": "2026-12-02T07:10:52+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Investing.com Türkiye",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWxKdUtEMzJ1Ym5pZnRjdG9QZFYzdGs1SUgxYnJUTllUWGpPbTc2ejktaTZqeFBvNXp0dVpPcUZ0d0ctSWJlanpNZGNGLXVXVFBrSGdZLS1renZsWFlnT01IWjRwWU9fdGZNejY4Nml3Q0xTR0Zua2lRWWNvaGZQSHQ0aFF2LU9XU05WQVp4eUlfOHJ0M0tpT2RVMDI4QTU3NnAyQUViRU53UWJXVlBXZ1djcktaUQ?oc=5",
-     "tarih": "2026-12-02T07:31:01+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Para Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWE84R1dNVS1BTFB2YjU3a2xUZUpZVU1OSHNRMmZfN21BWFp0OEJ4XzE3ejlTS1FkOVFmR1hicnlrMGZiWFZzVW1XMUo5YVo5R1dXZG15aDhhbDhIb1NabFNQZFp5VU1ucEZrSW9jOW9aNDV2UlBOaUFZSW5IdFo0dHRrdjMyWDhpOG1Ici1wNmY3Q2ZXd3N5YzBMdGhBcWlkUkNuT1VueURYU1RndkRKMG5JU1JtbkwycWR5dDVhbnVaQWQyakh4WDJCaFJZVXp2MTVyTQ?oc=5",
-     "tarih": "2026-12-02T14:00:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://img.paratic.com/dosya/2026/12/arcelikten-arclk-293-milyon-dolarlik-satis-hitachi-ortakligi-tamamen-sona-erdi.jpg",
-   "yorum": "Arçelik, Arçelik Hitachi Home Appliances B.V.'deki %60'lık hissesini tamamen satmış ve toplam 292,96 milyon dolar tutarındaki satış bedelini açıklamıştı. Şirket, KAP üzerinden yaptığı açıklamada, bu işlemle ortak girişimdeki payının sıfırlandığını ve satıştan elde edilen gelirin ertelenmiş ödemeler dahil olduğunu bildirdi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
