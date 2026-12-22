@@ -1,7 +1,35 @@
 {
- "guncelleme": "2026-12-21T21:16:30.529185+00:00",
+ "guncelleme": "2026-12-22T12:01:16.909824+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "695696c3ad3d",
+   "baslik": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-22T11:14:57+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti/4167214",
+     "tarih": "2026-12-22T11:14:57+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/kartli-harcamalarda-3-trilyon-lira-asildi-her-100-liranin-85i-kredi-kartindan-haberi-851847",
+     "tarih": "2026-12-22T11:36:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_347d4047df174b6740f24ee0b5592b8f.jpg",
+   "yorum": "Bankalararası Kart Merkezi (BKM) verilerine göre, Kasım ayında kartlı ödemelerin toplam tutarı bir önceki yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya ulaştı. İnternetten yapılan kartlı ödemeler yüzde 39 artışla 990,6 milyar liraya, temassız ödemeler ise yüzde 37 artışla 993,9 milyar liraya yükseldi. Türkiye'deki toplam kart sayısı 476,7 milyona çıktı. Bu artış, tüketicilerin kredi kartı kullanımının güçlü bir şekilde devam ettiğini gösteriyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "23a7f40ffa9a",
    "baslik": "Arçelik’in uzun vadeli ulusal kredi notu aşağı yönlü revize edildi",
@@ -3558,28 +3586,6 @@
    "neden": "",
    "gundem": false,
    "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "fb90b63e0777",
-   "baslik": "Garanti BBVA, Türkiye'nin büyüme tahminini düşürdü! Faiz beklentisini açıkladı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-01T23:43:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/garanti-bbva-turkiyenin-buyume-tahminini-dusurdu-faiz-beklentisini-acikladi-haberi-934742",
-     "tarih": "2026-12-01T23:43:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/02/garanti-bbva-turkiyenin-buyume-tahminini-dusurdu-faiz-beklentisini-acikladi-6has_cover.jpg",
-   "yorum": "Garanti BBVA Araştırma, ekonomik aktivitenin beklentilerin altında seyretmesi nedeniyle Türkiye'nin 2026 büyüme tahminini aşağı yönlü revize etti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
