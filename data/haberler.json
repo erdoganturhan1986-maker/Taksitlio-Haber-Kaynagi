@@ -1,7 +1,51 @@
 {
- "guncelleme": "2026-12-22T12:01:16.909824+00:00",
+ "guncelleme": "2026-12-22T19:36:34.620362+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "80487118f5cb",
+   "baslik": "Kuveyt Türk borç yapılandırma süreçlerini devreye aldı",
+   "marka": "Kuveyt Türk",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-22T12:46:28+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/finans/kuveyt-turk-borc-yapilandirma-sureclerini-devreye-aldi/706358",
+     "tarih": "2026-12-22T12:46:28+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/22/thumbs_b_c_79ede103096cd1f1a414d0e35903a022.jpg",
+   "yorum": "Kuveyt Türk, BDDK’nın 11619 sayılı kararı doğrultusunda borç yapılandırma sürecini başlattı. Karar tarihinden itibaren üç ay içinde başvuran müşteriler, borçlarını 48 aya kadar uzatabilecek. Banka, enflasyon hedefi çerçevesinde aylık %1,75 kar oranıyla müşterilerin finansal yükünü hafifletmeyi amaçlıyor. Başvurular mobil ve internet şubeleri ya da şube ve iletişim merkezi aracılığıyla yapılabiliyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "085298124470",
+   "baslik": "Aydem ve Gediz Perakende’nin Yenilikçi Fikirler Kampı tamamlandı",
+   "marka": "Sektör: perakende",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-22T12:27:14+00:00",
+   "kaynaklar": [
+    {
+     "ad": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/ekonomi/aydem-ve-gediz-perakendenin-yenilikci-fikirler-kampi-tamamlandi-3005244",
+     "tarih": "2026-12-22T12:27:14+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dha.com.tr/i/dha/75/0x0/6b2a6c91a60cf18d2ed4ae08.jpg",
+   "yorum": "Aydem ve Gediz Perakende, Ege Üniversitesi ve Ege Teknopark iş birliğiyle düzenlenen Yenilikçi Fikirler Kampı’nın dördüncü edisyonunu tamamladı. Etkinlik İzmir’de gerçekleşti ve final aşamasıyla sona erdi. Kamp, perakende sektöründe yenilikçi fikirlerin geliştirilmesini hedefliyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "695696c3ad3d",
    "baslik": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
@@ -43,6 +87,30 @@
      "url": "https://paratic.com/arcelikin-uzun-vadeli-ulusal-kredi-notu-asagi-yonlu-revize-edildi/",
      "tarih": "2026-12-21T15:33:59+00:00",
      "guvenilir": true
+    },
+    {
+     "ad": "Rota Borsa",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMW1KRkRyNURHVS1DOVM2NFJaZE12M1NiNlpJcmFUc0xrcUtYUlVhcnE1TVBHR2VKb2tJeVRGeDhFMUFORThsWGpzMHBacWZublZ1dmFqU1lHUTFtaHdPLWpjSlFGa0g1eUdvWjFaVzEtQXpVREJHallMdzZMRFE?oc=5",
+     "tarih": "2026-12-21T15:20:12+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUU1yMVdsdmJCd0VqeHRXd3NGM2RmUndjRngwQ2dDbVZhWmdycWNZa1BmMTc2V3FSNXVOYTBOMUo1WWVXNkNNdVFTZGNoYVktWGE2LUpvYUdXQWMtWEh4dkNMWDBBdkVnWWhzcHExU0ltZVBQYUFSWnd4WjFQUWFZa00xV2NuaFlZSkpTTGtsa3BpX2M?oc=5",
+     "tarih": "2026-12-21T15:24:12+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "İşçi Haber",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTF9fMEt3OUtDdHl3UEgxQURXTnpHQXZfUXRXUTh5ck4xVTd0aVlRalpBekRJbkhrRFpKUk1Hcjl5aTg1NXVheUtaQ2l3MHpGUHpFRmNOV1hlSjc2bWVCM0YzTGppckl1MzczaWtNZEI2VktseEdSNUpmenRHN0lUbnYtLVRBcjZWNnBMZmFqS3pKVENF?oc=5",
+     "tarih": "2026-12-21T15:26:25+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Investing.com Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSGhod1Jza210MXctU2hYRGJmcFFQbmdiajJuSWVkay1vZnF6di12bjlkQ3NOYTZFYXlkOTlpdERMZUs1QjhXNllhZ2lsak1aYTRjcGp4SGpsWF9HYXMxOF90RmJUdnRjZXhGYjdRRGJQN3piTEJpWFZaaWNQd2xEcjZ6N28tUEJtcUtfMlNyNnpadHBTRFhtM1czMEduWlVnYmRBM09EYjN3YzU0RFAzQw?oc=5",
+     "tarih": "2026-12-22T10:07:14+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://img.paratic.com/dosya/2026/12/arcelikin-uzun-vadeli-ulusal-kredi-notu-asagi-yonlu-revize-edildi.jpg",
@@ -2795,6 +2863,12 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjR2Vi0tYjZIT19jYTRENlhtcGdyemMxQUthLUY4dF9RRmo5UGFqOWpkMXM4QnJwOVE2cTllUHpickJ6UWVrSGhyT0pMaVF3dUpEWk43LVRhd2UtUFU3OGZnMWZ0OWtRNkR2XzJSZnhYaFR6UFBCUW5ua01wVFR5bjRuaVh1a1dpaTRPWGNFVVhCTE1HeG83WXBEZlUyRDFvM2c?oc=5",
      "tarih": "2026-12-07T07:40:11+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "iha.com.tr",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVBPYjJnWlpldDNteWRidTVRUWZEanl3cWFvUk5FbTVwYTJXaFBhODUyU1M3SklWV2VCM21WOVhsSlUzRzJsMUhRRE9kUVN0emZVdVNDd3R1MFM3LThrS1YzMVY5a2dRSmFyYTZHYzRKWTE2ZlFvV3hsdndRejRDenR0WmlOQ2tMZGxjdVZRRVpGYTI5MFhxOWd2dkZEQ3o3OGRxZjBOcVZtQQ?oc=5",
+     "tarih": "2026-12-07T08:00:00+00:00",
+     "guvenilir": true
     }
    ],
    "gorsel": "https://cdn.iha.com.tr/Contents/images/2026/12/07/20261207aw848481-0.jpg",
@@ -3052,540 +3126,6 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "cab6261aa36b",
-   "baslik": "Bosch ve Siemens üreticisine satış fiyatı soruşturması",
-   "marka": "BSH",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-12-02T12:40:23+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Sözcü Gazetesi",
-     "url": "https://www.sozcu.com.tr/bosch-ve-siemens-ureticisine-satis-fiyati-sorusturmasi-p386182",
-     "tarih": "2026-12-02T12:40:23+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGdQY25uaFMwTzdqUFQySFU0MUR4WlV1cjBZbTFFcVc4YUM0Z2E0RWlqdnJvTXVfM3lEOFRJLV85TDFUQVc0aHRXXzFrVjJCa3ZmRjVlVFo0ZW5rbVdZMG5Pd1h2LVo4RTRnZmgtbXdMTEZRVTBrV1NkNEIwdG5ZUDNweE45OHFOU0Q4anNJQ0NpQQ?oc=5",
-     "tarih": "2026-12-02T12:44:14+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Memurlar.Net",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWVUN0s4anl2UFVqVkF0YXFCeUpmRGh3dVFGSmxhZTQ4RlRITzZSOG51R3RkQ2tJb01WUHhZYU5RVHdUaGhnaUlzSmtXYzZ1cUFHOXBsN2NYVk9yTVpLT0xyb2VHQk9KQnIwVGhYVElQZEJWQk9ZNlY2Ung5cW5JdG5fSVBrczE3YVVoZFFtR2dpUk9XZnlHRVFFRXd2NWZ5YjdEeUtB0gGuAUFVX3lxTFBzeEhEeEVpT0MxNk5FdERPOGhHQUQtMjJKUmgwWWs5QzBKTHdROGh0TWNJOE03SnFaNDN0bC1EU1dtRUhzSml1QTdXdmVyT0lNWDExbW5GbjlkVmw1WFRnWjVPcjBFODlvNkROdmhHZTJzYk1wdmlYa1Zpa25MYW9jS3hOajlXWmpzWU5BdjFNUXhiQ3ZvaldnLUhobjNKSW1rXzk4RTR1cHJNa1lUUQ?oc=5",
-     "tarih": "2026-12-02T13:12:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Diken",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XT3JjdURSTTJwSVFtamJIaTJPMHRPTm1yLXpxV05vQ0FpTmtOM2lQNFRkaUxGWGRBdTBtWmVuaEliajY1RFg5ZVg5OEZVUGNUNFhsVV81UFhHdXVsQ2x4R01aS2N4TG9EMWhseGZXY0c3cEFlNXc?oc=5",
-     "tarih": "2026-12-02T13:26:22+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Üreten Ankara",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3FXZFdza0d6Sm1kQUdHNW5USVRySElGNXhxdW1GZVpjMjRoUERQcGJ0bVVGRUxGWmMybFBteDFNZVI2LUpaQ0NRQmpQRi1sTWNrQVhybThtaFJ6cFlSNU9qNVB0MkZkNmpQY1h0U0FYM0Z1bW1QM3dPX1ZxMjFiYWhYaGgxcjZ4Y0VwREZ3MFN0VktQ?oc=5",
-     "tarih": "2026-12-02T16:13:56+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "ShiftDelete.Net",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OY0VNQUtfLS1oS1h2TVJaTjVOWFZTR05PcDRXa3JOVERmTmJtd2VNOTlmY1d0Um4tWGZIc0Z6RFhzdGJoRXBENl9TbE9kY1hPRlplOHhpVDc0b2tYZFFIeXNTOVFYeDU4TTdzNzR5TFE2VTRmdWlfaA?oc=5",
-     "tarih": "2026-12-02T16:44:54+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "BankaVitrini",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXdld0ZWZFZkbHJmU0d6Zmg5ejhTM2lSczFEeUI2VWdySTdXMTc4R0FVVERzbHJ4TjBIWkVHN0RuX0pXdkV6cXFRQ0x0QXNvY29tTDFtNG9YU0ltbFhiYlJjWDJOV2JucTkxYWpQMEhhS2t3aV83VWhzRVRwRmhrcnNn?oc=5",
-     "tarih": "2026-12-02T20:33:34+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Ekonomim",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTRlU2o0cmIweFZIUzJaUkFQbGZtV2FOV1k0OXgxMVpjZTFtRklHR0lLZHB1d3F2bEVQc0pKRnpIcnRaN2p4NHRaeWtJSV9UdEhlVXMybWlGajc4dU04TEljamtvR0Y0X3VHbFNhRV90M2lPNmtaNF8tSy1HT2szQzJtUkxfclkzaWRpaHFxU1Jtakk5LW9jOGhrQkV2Ui1vVWxZ?oc=5",
-     "tarih": "2026-12-02T13:04:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Türkgün",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVQ5cDRvRVFYNEczSXV5YzRpV1QtOFp4QXMxZ3U2T2hDeUxGTTVoQnNCUFBsaFhJRklTQUVPOFRUcjBza2pCLUsyTnlzN0ZRcUpLTDRkd2VZWG5PRk9xQ0tUQ2JIZGcta0hDY0dLZWg5N3NWNjdyam05QzFWWk8wcDIxbU5uQ1BYd1B2M2xzZ21NckN2QTg4ODJIT2owSWgzYjF4eEljZ0xXV1FXbGctYVhTZTBuQQ?oc=5",
-     "tarih": "2026-12-02T13:10:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yeni Bakış Gazetesi İzmir",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUlDeTVGdFQ1NE5nOXZ5emJSa0VTZUwzMjZXMnhkT2lWbk1nUXJKTmlzd196Rm1PVGNhckFwR29WUUl0S1VYdHY1bE9tN0JEVFJkdV8ta2llNFNuamlhVkd4VXFHR29BQ3gwSlcyWVNTY3lySlU1T1kzXzlPMTNOWjBwa0xIVW9rX05v?oc=5",
-     "tarih": "2026-12-02T14:24:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "İnternet Haber",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUJxSGpaTElIRlFtbnVjNFRfbkxORVVMQWZNUjFFWF9INzY0ZkFjdmRFeTJFQS0xd09JenpsX2xNZXdCdW5aeWJyY25kOHN5YnhUWlhQZE91SGpUdVdJbXAyc2pnM1ZyN3dpY0NKTmtOSUxoMW9hR19nVlcxeEw3ZzhCeEs0ekdNbEtHR1h3VnpwQlA2aUxVd3dNdmJiMWt2WEFLMkxjeFJMZkVVRFlibUJyQ1lNTmZl?oc=5",
-     "tarih": "2026-12-02T15:25:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Milli Gazete",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnNKei0ybnAzUUdOVzhDVDdqUksxSWw3RF9reHhXX3hWWHM0RmhvNFgyS1I1TS15N1UwbkdhUURnWV9KNVpKbkZsZDBWaXlnMlQwem83MTJQYUdxR3lfS1ZCNzBTTlRXQzM4RnJXZXVTTENOQVk1Nmt3TVdhN2NEbVhiekkzc0hFeEg1aUV5TVdYenBPWTY4RGh4WFVES0hPdGt0SGl5bzE5dWNWTDRwZTJJRzlaWTA?oc=5",
-     "tarih": "2026-12-02T15:50:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "DonanımHaber",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2FBSk1kSm1lNDY4VG5CWV9DSERfV2xkT3Ywa1lxVFdyWDdwekhkSTFKQlZLdmxVWHFIc1VpVlNXQmtDWGdrNk1qTVF6MngydF9xWFN2bmZPN2dNcWY4Vms1ckE4VUFsYVNGM3lWU1k4X3pnenFuR2xfS1gxcWNCM3VwMzZLQVJTWi1Cd0xWRXp3QQ?oc=5",
-     "tarih": "2026-12-02T16:15:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "İş'te Gündem",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjRrVWtmYm5PNjdtcG5QRDZqNVI4OXlUU3IzeTNCU0NSTV9jWlB5em1uNnR4OFJfM2pON1lwYTZ4d19CT0pCT3dhSkx5T2pPdnVuNEdPNjh0WmF6TjNSMVJQN3RNNF9FbUlEZUV1bVJQVUMyVDVmcVJrLWxnZ2RrUnlGdmdNaGNBRUlsYTBPVG11ZmFOd0JSYTU1dw?oc=5",
-     "tarih": "2026-12-03T05:53:44+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Nirvana Haber",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvYXFicEJ2Zi1EeW4ybW5xRVJ3dEVmQzRpM2lFZE4zeW8zM2hVQWljSW1HUmZ1dkVESjRFSldnWGtYdy1yMXF1Um9iNDVWTTdtWnNaVjEwLU9XVVRjeHc0M3lFYjg0TmVkT2RscWZIb1UxT0J6UWhDTHV1TW9sUQ?oc=5",
-     "tarih": "2026-12-02T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Tek Referans",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGw4T3k5RnJ2M0FvbmlrVm9odURrMWJHWVVObFh1RkRWeGIzNmt3WldHTWRfNTkycHhRanBNVndicTNhMTh0UzJIYnhtVldjclBYdUVpUjIyMUdzdFJuaVpyaEx6TFBwdjRTMjNNVk1LcEs4Q1pQY2txa3ZkeHc2N3ZMZm9vV1E0cU1DcHZOYlNndVB1MlVPR0RiSVJrWUdqMkRoX25qeDY2eFZUTzdIbldR?oc=5",
-     "tarih": "2026-12-02T13:11:27+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/589jpg-2rqFnlO-TU2QGPa2l4nSyA.jpg?w=1270&h=675&mode=crop&scale=both",
-   "yorum": "Rekabet Kurumu, BSH ve Çetinler hakkında ürün sağladıkları mağazaların satış fiyatlarına müdahale ettikleri iddiasıyla soruşturma başlattı. İnceleme, mağazaların kendi fiyatlarını belirleme ve indirim sunma imkanlarının kısıtlanıp kısıtlanmadığını araştıracak. BSH, Bosch, Siemens, Profilo ve Gaggenau markalarıyla Türkiye genelinde yaklaşık 3.500 bayiye ulaşırken, Çetinler ise Electrolux ve Relux markalarının distribütörlüğünü yapıyor. Soruşturma sonucunda ihlal tespit edilirse fiyat rekabetinin güçlenmesi ve tüketicilerin daha uygun fiyatlarla beyaz eşya alabilmesi hedefleniyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "8abaf2f50efb",
-   "baslik": "Rekabet'ten BSH'ye soruşturma",
-   "marka": "BSH",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-12-02T12:28:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "CNBC-e",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnhzMjdhUnp3Q0JXSlhhMWw4akxSY1hjZDBJV2Q2R2RFZDV2SHhBb3dVSDVhZDJSN3EyLS1uR2xRb0pla2ZkamsyaGVEaUV2TE16bG5WNEppSWgtSkRpNnpVSlNuSWZQcFAxTDU2cklLdVlVb0R0cUxwZEs0NEw2Y2ltQkJBd1IwUFV0V0NTc2pHUnd3Sy1NUjJQLWdabWZVWERBVTZ4X1A0Z0dCWHNLS2NpTHBSZWkxU2NEQkFKV29QekNJRUE?oc=5",
-     "tarih": "2026-12-02T12:34:11+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/rekabet-ten-bshye-sorusturma-3796333",
-     "tarih": "2026-12-02T12:56:13+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Paratic Haber",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeVctMDVsYUZsVXE0MjBISEZDYy1mel9rbDRYMDhXbWNoVkN2UDBraFpPM3ZlaVZ0WTVaUmJXdWc3SGRzZFZNSHlGd2ZwbFJ4bTcwWjNFcmhReWZLcWIybEZkZ1pITmR4T3BkdkJsUlp3SENOOE94UHBlTGxTZ0FxNw?oc=5",
-     "tarih": "2026-12-02T14:44:26+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "tv100 Haber",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTkJ0SDZoblNPcnNwU3ppRThlaUFLa21sUm84Tlc4Qm9IbnBPd0d2enVtQzVfWk9tcG1QbGpNTkVkdlN2SnZxakpvcVFMWnExMDhrTzExb3FoQURVNi1RTFZIOG8xaW1jU25VUVFYbC00b25NYXdkbVVnNWNEeWxLVkV4SVlKcHp5N2UyWjU5Y3NLMHE3TVVQbHFPMmZwLTdnWGYxaTVXM0UzV3dxM0o3RWdLVWZvZ2FkNTBHVDJnd2gtNTlFTk1GNEJSbVIwcU9j?oc=5",
-     "tarih": "2026-12-02T12:28:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rTGk0OVNPUDZxSXVTSnZERjF4VXNPTnNQenFSZHA1aWpFMkpDZml4VjFlUlkyajc2aTBVa0o1Wm96ZDJFZVR6UHExQUprWXQ3dTJoclZuUjFGNTA2Uy1uTlhyV0dlRnZNbTBlVkIxWEZuZmlMdDdmcw?oc=5",
-     "tarih": "2026-12-02T12:44:14+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Cd19udmdtaG9heW53SW5Leno2NkFUTlNhZmtzb1dCYkRHTmp5LXVXWjZIUUhxdFZKMnUzcFZjY2cyTVZOT0ZnY3pDczJkQTJpVUN4cUJTd3JBSDVTMHBVLTVFdWgwQVpyeDRXQjF2bVc0QQ?oc=5",
-     "tarih": "2026-12-02T12:58:52+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haberler",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVy0xbmpjTFNDcXpvYm9LRUxGSEI5dUp3V1cxZDk1TFFGdGMzN0tVZkJQRFB3aURYbzdSVW5meHJGdGtXUV9XQllFVnVOblN0bDU5NTlGbFVYdGF0VkVETEs4WjkwNWRRVm9fQmVCbGdBZnp2Qm1fdE1FZFBYcE9JSWtvbTNPY0J0TmtOMDRBVmFvcWVZN00zWDF6SVE?oc=5",
-     "tarih": "2026-12-02T13:03:37+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Tek Referans",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGw4T3k5RnJ2M0FvbmlrVm9odURrMWJHWVVObFh1RkRWeGIzNmt3WldHTWRfNTkycHhRanBNVndicTNhMTh0UzJIYnhtVldjclBYdUVpUjIyMUdzdFJuaVpyaEx6TFBwdjRTMjNNVk1LcEs4Q1pQY2txa3ZkeHc2N3ZMZm9vV1E0cU1DcHZOYlNndVB1MlVPR0RiSVJrWUdqMkRoX25qeDY2eFZUTzdIbldR?oc=5",
-     "tarih": "2026-12-02T13:11:27+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMndSRFdySFpJdm9tYjZ3dUhJOXBWckhMb3g1dktTMllNQ09fdHFwYXBwMmR4YWZPVHRSMFh4S2YwVHpIeUJ0MDFpQ3NtbmtUX2RuUjdZaXM4b0tPeHBEVGw1RHV1c3NCVGowczY4YkgtZ1ViQkpHb20xbENxVmpjTjBJTTRIZV9iM0hLLUw3OVF0NFJBSTBDTF9jUnVtZw?oc=5",
-     "tarih": "2026-12-02T13:15:36+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Sanayi Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRWhCdVZBRmhKUDNFRDVMLXg2RWoyMFZjY2F1bjBfRVZQNXcxZ25TTy1fcFBTMm8zd3k4UmRrckY2M3dNVUtlbmZfZGJFM0dISlNwYTJLSHdpdDdHYlZ3UEtjVG5XM1lhT0JzRDhwLWZQbmpsbU9TbzljZVJNeUVlamluQ0JVeGkwSVFybHg1TzBxYmRrcWRQS0kwWFh4N0Q3cFAxTXVpamJvc0RN?oc=5",
-     "tarih": "2026-12-02T13:19:22+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Çukurova Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjFqMG1uTUE2ZDZIcjZpenBNams3bkItT2Fjc0ZZZ1VKQ3d4Y09jRDdmOFFuOFY5ZnNlTUNPY3c5dTBFTFBOQk85MUJWeXJ3clBvaGhBR2hzd3FoTzJjdjdUWDRhbXpnbGhZa0xOMk9Dd0lFeC1YMlFqa0pFQU1NckRQY2V2LVRBc0tMVjAyWE9UZw?oc=5",
-     "tarih": "2026-12-02T13:23:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yıldırım Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWXJYVGFyVUxkTG0wLUdSR1hHTVRxOHc5SUhFTTN5emxqV0NXeXRIVmhHTkZzTlVDWXRJYWlyVExWWVF5UEdLY3NWZEF1ck8xSlhmRV9obVpGLVNCVjBNYWFBZjROUHJfQXZzRENzT1R6WkgzandQSm5NYWFJVWtBSEZiZi1jcjcyOHlaNkVwN3I?oc=5",
-     "tarih": "2026-12-02T13:32:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Taka Gazete",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMngzMlNBU09CdGd4SWpoWTBLMGtnY05OZDdlbmtQUEc5VFRxdHBfNWhTdmx2bVNScENYTk9paWVkbE1KUjVPYUU2a1RHaEtEa21wMm1DeS1zWWtXLUlPelBkQklfLTViam1QWjl6V1NvaDZMd0xMYmU1S21DSUZzSi1CbmxRVWJtNll2d3hoZ1VfRHY1aW1uNQ?oc=5",
-     "tarih": "2026-12-02T14:12:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yeni Bakış Gazetesi İzmir",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUlDeTVGdFQ1NE5nOXZ5emJSa0VTZUwzMjZXMnhkT2lWbk1nUXJKTmlzd196Rm1PVGNhckFwR29WUUl0S1VYdHY1bE9tN0JEVFJkdV8ta2llNFNuamlhVkd4VXFHR29BQ3gwSlcyWVNTY3lySlU1T1kzXzlPMTNOWjBwa0xIVW9rX05v?oc=5",
-     "tarih": "2026-12-02T14:24:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Gerçek Haberci",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNnJmR3ZGUEpwb1Rtbi1TeVB6WS0xNldWWDFDaDVUdGNhSm1jVGJSMHdacl9lWl9XUmZ4VlV3YV9uMkRwYXZIRGhVVzVxS3FQV1lZY2lVN1lWZ2otbk1neC1sbklMOWtzaHRIMFJZRkdmdTNJWFZSeG9WeURmNndXa3RhUVVlNjhGVXNxLW1QMUYwWW4wVkhEZzVGTm5xNHFPbW8wVDEtbkdVc0HSAasBQVVfeXFMTTZyZkd2RlBKcG9UbW4tU3lQelktMTZXVlgxQ2g1VHRjYUptY1RiUjB3WnJfZVpfV1JmeFZVd2FfbjJEcGF2SERoVVc1cUtxUFdZWWNpVTdZVmdqLW5NZ3gtbG5JTDlrc2h0SDBSWUZHZnUzSVhWUnhvVnlEZjZ3V2t0YVFVZTY4RlVzcS1tUDFGMFluMFZIRGc1Rk5ucTRxT21vMFQxLW5HVXNB?oc=5",
-     "tarih": "2026-12-02T15:18:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Milli Gazete",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnNKei0ybnAzUUdOVzhDVDdqUksxSWw3RF9reHhXX3hWWHM0RmhvNFgyS1I1TS15N1UwbkdhUURnWV9KNVpKbkZsZDBWaXlnMlQwem83MTJQYUdxR3lfS1ZCNzBTTlRXQzM4RnJXZXVTTENOQVk1Nmt3TVdhN2NEbVhiekkzc0hFeEg1aUV5TVdYenBPWTY4RGh4WFVES0hPdGt0SGl5bzE5dWNWTDRwZTJJRzlaWTA?oc=5",
-     "tarih": "2026-12-02T15:50:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "DonanımHaber",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2FBSk1kSm1lNDY4VG5CWV9DSERfV2xkT3Ywa1lxVFdyWDdwekhkSTFKQlZLdmxVWHFIc1VpVlNXQmtDWGdrNk1qTVF6MngydF9xWFN2bmZPN2dNcWY4Vms1ckE4VUFsYVNGM3lWU1k4X3pnenFuR2xfS1gxcWNCM3VwMzZLQVJTWi1Cd0xWRXp3QQ?oc=5",
-     "tarih": "2026-12-02T16:15:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "12punto",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOTEzdi1iQ0I0QUNRc1lBZVdneEJGLVFGa01JWm1wWEdEY01XdVR0YXRYRXROR21BNHNyZ1BrUWx2MDE5bWg2VGFTRDJ3LXNZc3RlNEJBTnFkOVJqV01OWGNoSzZhTFlTSjQzR3hSTUhnamJhT09xaTBmSTFKaC1wU3dFU05ZSzZSNncyd3ZuUk5KeTNzdlFjdnRManhwNnFYTnJfTEF2YmUyVnBNMXg4X0xFSFlaMm8wMzVaa2ZQU05TRkU?oc=5",
-     "tarih": "2026-12-02T16:23:05+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber.com",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONV93NGxJVFlRQVJmd0szZnliOEJxckJQQTFGdGRpTko4WUhmSlEtVEVxY2h0c21ISGZhemhGOGRuenN2WVlHMnNsTzRSTUgwR0MxZ2F1SlY1ZHFFaGs3QVpPUG4zajc4OHBVQlBMQ1JITjZJVE1xcVlFV0RYbVd6emt3UFF6NThBN0xMcXRGZWttR2Fo?oc=5",
-     "tarih": "2026-12-02T16:30:32+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "ShiftDelete.Net",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OY0VNQUtfLS1oS1h2TVJaTjVOWFZTR05PcDRXa3JOVERmTmJtd2VNOTlmY1d0Um4tWGZIc0Z6RFhzdGJoRXBENl9TbE9kY1hPRlplOHhpVDc0b2tYZFFIeXNTOVFYeDU4TTdzNzR5TFE2VTRmdWlfaA?oc=5",
-     "tarih": "2026-12-02T16:44:54+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "BankaVitrini",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXdld0ZWZFZkbHJmU0d6Zmg5ejhTM2lSczFEeUI2VWdySTdXMTc4R0FVVERzbHJ4TjBIWkVHN0RuX0pXdkV6cXFRQ0x0QXNvY29tTDFtNG9YU0ltbFhiYlJjWDJOV2JucTkxYWpQMEhhS2t3aV83VWhzRVRwRmhrcnNn?oc=5",
-     "tarih": "2026-12-02T20:33:08+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/02/ver1796216209/3796333/jpg/1280x720",
-   "yorum": "Rekabet Kurulu, BSH Ev Aletleri Sanayi ve Ticaret AŞ’nin yeniden satıcıların satış fiyatlarına müdahale ettiği iddiasıyla soruşturma başlattı. Kurul, 2 Aralık’ta yayımladığı duyuruda, elde edilen belge ve tespitlerin soruşturma için yeterli olduğunu belirtti. Türkiye genelinde yaklaşık 3.500 bayisi bulunan BSH, Bosch, Siemens, Profilo ve Gaggenau markalarıyla faaliyet gösteriyor. Soruşturma, Rekabetin Korunması Hakkında Kanun’un 4. maddesinin ihlal edilip edilmediğini inceleyecek ve ihlal tespit edilirse fiyat kısıtlamalarının kaldırılmasıyla tüketicilerin daha uygun fiyatlarla beyaz eşya alması hedefleniyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "087846003322",
-   "baslik": "Bosch ve Siemens'in üreticisi hakkında soruşturma: Beyaz eşya fiyatları incelenecek",
-   "marka": "BSH",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-12-02T12:28:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "CNBC-e",
-     "url": "https://www.cnbce.com/sirket-haberleri/bosch-ve-siemensin-ureticisi-hakkinda-sorusturma-beyaz-esya-fiyatlari-incelenecek-h43133",
-     "tarih": "2026-12-02T12:34:11+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Sözcü Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjZMdlE4LUxaMjJScVlWS21lcU56R0o1bHhDWWtZMVpvQmtPbUZXUTZKZTJzdjJuOWFud2hmczhpOWloVDBnd0Zyb3NVRGFuZkhSb1VDRTJuWUZZcmUtS1hTbzJWYXBsU3F1Mkxsa21KbVNuazJ3OGtUV1QxOUg3ZnhEVmZiSE1LUDBYNm41V2t2MnRaS0E?oc=5",
-     "tarih": "2026-12-02T12:40:23+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Paratic Haber",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeVctMDVsYUZsVXE0MjBISEZDYy1mel9rbDRYMDhXbWNoVkN2UDBraFpPM3ZlaVZ0WTVaUmJXdWc3SGRzZFZNSHlGd2ZwbFJ4bTcwWjNFcmhReWZLcWIybEZkZ1pITmR4T3BkdkJsUlp3SENOOE94UHBlTGxTZ0FxNw?oc=5",
-     "tarih": "2026-12-02T14:44:26+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "tv100 Haber",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTkJ0SDZoblNPcnNwU3ppRThlaUFLa21sUm84Tlc4Qm9IbnBPd0d2enVtQzVfWk9tcG1QbGpNTkVkdlN2SnZxakpvcVFMWnExMDhrTzExb3FoQURVNi1RTFZIOG8xaW1jU25VUVFYbC00b25NYXdkbVVnNWNEeWxLVkV4SVlKcHp5N2UyWjU5Y3NLMHE3TVVQbHFPMmZwLTdnWGYxaTVXM0UzV3dxM0o3RWdLVWZvZ2FkNTBHVDJnd2gtNTlFTk1GNEJSbVIwcU9j?oc=5",
-     "tarih": "2026-12-02T12:28:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Medyatava",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWVBReWhfVHlIMTYtTTBzUzhKLUV1SDZDdkZzVXZwTi1manFxSnAtdzA0eW9uQW9PSHpaYm11QVZURlFaN3d5a3BoT3Rvbm5od05FeGtfM0JrN0xPOWVGUTdlWGthdzBRSnNFbVNCMmRfNjA0VkR6djRGVE9TdDFjUVNhSXpheVZnX3NBWU1zQWJZaV9YM3dPcHVnQUh6a1BuaWJtVHoyMkFSY2ZtQk5Zbjh4QmI1N2VMNG5zbjVYSjZnUS1WN1VHcDdhVE1YZkpIdFhrSlpoNzZrc2V6YVk0T01vS1g2cnRCQmxFdEk1bkt3aWV6?oc=5",
-     "tarih": "2026-12-02T12:30:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rTGk0OVNPUDZxSXVTSnZERjF4VXNPTnNQenFSZHA1aWpFMkpDZml4VjFlUlkyajc2aTBVa0o1Wm96ZDJFZVR6UHExQUprWXQ3dTJoclZuUjFGNTA2Uy1uTlhyV0dlRnZNbTBlVkIxWEZuZmlMdDdmcw?oc=5",
-     "tarih": "2026-12-02T12:44:14+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Cd19udmdtaG9heW53SW5Leno2NkFUTlNhZmtzb1dCYkRHTmp5LXVXWjZIUUhxdFZKMnUzcFZjY2cyTVZOT0ZnY3pDczJkQTJpVUN4cUJTd3JBSDVTMHBVLTVFdWgwQVpyeDRXQjF2bVc0QQ?oc=5",
-     "tarih": "2026-12-02T12:58:52+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haberler",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVy0xbmpjTFNDcXpvYm9LRUxGSEI5dUp3V1cxZDk1TFFGdGMzN0tVZkJQRFB3aURYbzdSVW5meHJGdGtXUV9XQllFVnVOblN0bDU5NTlGbFVYdGF0VkVETEs4WjkwNWRRVm9fQmVCbGdBZnp2Qm1fdE1FZFBYcE9JSWtvbTNPY0J0TmtOMDRBVmFvcWVZN00zWDF6SVE?oc=5",
-     "tarih": "2026-12-02T13:03:37+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "İş'te Mersin",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUJWT2JXY2NIZDJxTFltQW5nd1ZOT2RfSmFSRldDYjVyU1F3SUpteTlUMG56WWtQNVg1STE0QnlkM2FMVHh6VlpNeTZWd19pdjM2czhMNUJ6RExEakNwSkphemhtV3RkTzNCR2ltNlhpT2RueThKUF82SVdRc1VWVldKaTRRYzczM1EwT1Q5OEVId0NHUHF5SmdrU0PSAaIBQVVfeXFMTTRBMnlxNWdqWFZkYnhuNkdLckJ5U2FHQVNXSVd0R3FiS2VlU29iYmRMY21uelhMeTc5SWo2QWk4azY5TGtyLWQzOE9EbVNoZVU5VHpBeEsxcC1RMy1WVjgzY0hRaHE2czRZWjNSREtFN0pTRTl1VVd5SGtac2JteDhpejFfT1J5bkJ5TFpOYUpDVHFYMlZ6TGtGaVFsdUE1OVhR?oc=5",
-     "tarih": "2026-12-02T13:09:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Tek Referans",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGw4T3k5RnJ2M0FvbmlrVm9odURrMWJHWVVObFh1RkRWeGIzNmt3WldHTWRfNTkycHhRanBNVndicTNhMTh0UzJIYnhtVldjclBYdUVpUjIyMUdzdFJuaVpyaEx6TFBwdjRTMjNNVk1LcEs4Q1pQY2txa3ZkeHc2N3ZMZm9vV1E0cU1DcHZOYlNndVB1MlVPR0RiSVJrWUdqMkRoX25qeDY2eFZUTzdIbldR?oc=5",
-     "tarih": "2026-12-02T13:11:27+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMndSRFdySFpJdm9tYjZ3dUhJOXBWckhMb3g1dktTMllNQ09fdHFwYXBwMmR4YWZPVHRSMFh4S2YwVHpIeUJ0MDFpQ3NtbmtUX2RuUjdZaXM4b0tPeHBEVGw1RHV1c3NCVGowczY4YkgtZ1ViQkpHb20xbENxVmpjTjBJTTRIZV9iM0hLLUw3OVF0NFJBSTBDTF9jUnVtZw?oc=5",
-     "tarih": "2026-12-02T13:15:36+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Sanayi Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRWhCdVZBRmhKUDNFRDVMLXg2RWoyMFZjY2F1bjBfRVZQNXcxZ25TTy1fcFBTMm8zd3k4UmRrckY2M3dNVUtlbmZfZGJFM0dISlNwYTJLSHdpdDdHYlZ3UEtjVG5XM1lhT0JzRDhwLWZQbmpsbU9TbzljZVJNeUVlamluQ0JVeGkwSVFybHg1TzBxYmRrcWRQS0kwWFh4N0Q3cFAxTXVpamJvc0RN?oc=5",
-     "tarih": "2026-12-02T13:19:22+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Çukurova Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjFqMG1uTUE2ZDZIcjZpenBNams3bkItT2Fjc0ZZZ1VKQ3d4Y09jRDdmOFFuOFY5ZnNlTUNPY3c5dTBFTFBOQk85MUJWeXJ3clBvaGhBR2hzd3FoTzJjdjdUWDRhbXpnbGhZa0xOMk9Dd0lFeC1YMlFqa0pFQU1NckRQY2V2LVRBc0tMVjAyWE9UZw?oc=5",
-     "tarih": "2026-12-02T13:23:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yıldırım Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWXJYVGFyVUxkTG0wLUdSR1hHTVRxOHc5SUhFTTN5emxqV0NXeXRIVmhHTkZzTlVDWXRJYWlyVExWWVF5UEdLY3NWZEF1ck8xSlhmRV9obVpGLVNCVjBNYWFBZjROUHJfQXZzRENzT1R6WkgzandQSm5NYWFJVWtBSEZiZi1jcjcyOHlaNkVwN3I?oc=5",
-     "tarih": "2026-12-02T13:32:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Bursada Bugün",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSjlnZmZVMHhLeDJRV2ZBb2I3OVk2YUxXZWFpZGtYc3k0Z0wzRkxLQ0N3RmpjYXFHSmo3UXl1WnNWeDRsaS1qV01zSFRST2tFdlZsTXJSWGxweVhybTZQVUNNanlfVjJLNmc2aFpfV3Q5eU9MNHo4Z0ZqYXJOV2tkbVE5MUNmUnpNSS1JeWhHNzN0STQ5QkNtYTQtblNPMzJxTFdISU9TQXlEZmZxV1BEZDlpdGI0azlOQU9CSDJwcnFPZ2vSAcYBQVVfeXFMUFVoeS1MQ3B2eXRaaDU1UnFGUmcyWDRsOTJlaHppQ2UxMkg3Z011VE1TM1JCSDZYcS1ETGMwN3ROa0dWX1R3N1ducDFnYTN6OXc1U215UFhQZDVjVm5PSFFHSVVBYUNHX1p2Zzc2cFFZVFkwUDZBYjNtaDA3TTdrcFRnR0NRN0ZmNm9sbnQ1NUVSelNOX2JBeUIta2tNLWxmTHkycWZObC1vUTJ1UUk4ZEtxelk1MVNZTlZ5NGdVVFRiQnNnXzJR?oc=5",
-     "tarih": "2026-12-02T13:47:21+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "EKOTÜRK",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ3JJei1DWkdJN3FGOFRlSzZSWUEtTTR4LUNpV1R6VEYxNEJoWE0tM2ZRX0hWQjlYUmtac29LSTlvVUxrLXBudVZkcWZXOFM1Y0JxcEhicEk3RmZOdG02S2FEMVhuX0dQT3QyTmQ3YXF4R3VQNE5VZUYxeVJjSl9jRzZvdw?oc=5",
-     "tarih": "2026-12-02T13:55:39+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Nirvana Haber",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvYXFicEJ2Zi1EeW4ybW5xRVJ3dEVmQzRpM2lFZE4zeW8zM2hVQWljSW1HUmZ1dkVESjRFSldnWGtYdy1yMXF1Um9iNDVWTTdtWnNaVjEwLU9XVVRjeHc0M3lFYjg0TmVkT2RscWZIb1UxT0J6UWhDTHV1TW9sUQ?oc=5",
-     "tarih": "2026-12-02T14:04:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Kamudanhaber",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjZjbHhxdTNWQU95ZnFucEtld1hBX09WejMwWDQyWk8tTTVCV2s4cWQyYW9zd2h3V3VRTndZT1JiRUxGVUt3YVlzMXhMRS1HSEptN1EzaDdQR19EWGdLR0xlYkNKRzJTbWR1TUZ5RWFOdHctbGM0RWhGSWdWZ3I4MlhwT01BdC1Ecmp5TndUSTRrbWdTWUZSWi1Dbw?oc=5",
-     "tarih": "2026-12-02T14:05:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Taka Gazete",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMngzMlNBU09CdGd4SWpoWTBLMGtnY05OZDdlbmtQUEc5VFRxdHBfNWhTdmx2bVNScENYTk9paWVkbE1KUjVPYUU2a1RHaEtEa21wMm1DeS1zWWtXLUlPelBkQklfLTViam1QWjl6V1NvaDZMd0xMYmU1S21DSUZzSi1CbmxRVWJtNll2d3hoZ1VfRHY1aW1uNQ?oc=5",
-     "tarih": "2026-12-02T14:12:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yeni Bakış Gazetesi İzmir",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUlDeTVGdFQ1NE5nOXZ5emJSa0VTZUwzMjZXMnhkT2lWbk1nUXJKTmlzd196Rm1PVGNhckFwR29WUUl0S1VYdHY1bE9tN0JEVFJkdV8ta2llNFNuamlhVkd4VXFHR29BQ3gwSlcyWVNTY3lySlU1T1kzXzlPMTNOWjBwa0xIVW9rX05v?oc=5",
-     "tarih": "2026-12-02T14:24:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Gerçek Haberci",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNnJmR3ZGUEpwb1Rtbi1TeVB6WS0xNldWWDFDaDVUdGNhSm1jVGJSMHdacl9lWl9XUmZ4VlV3YV9uMkRwYXZIRGhVVzVxS3FQV1lZY2lVN1lWZ2otbk1neC1sbklMOWtzaHRIMFJZRkdmdTNJWFZSeG9WeURmNndXa3RhUVVlNjhGVXNxLW1QMUYwWW4wVkhEZzVGTm5xNHFPbW8wVDEtbkdVc0HSAasBQVVfeXFMTTZyZkd2RlBKcG9UbW4tU3lQelktMTZXVlgxQ2g1VHRjYUptY1RiUjB3WnJfZVpfV1JmeFZVd2FfbjJEcGF2SERoVVc1cUtxUFdZWWNpVTdZVmdqLW5NZ3gtbG5JTDlrc2h0SDBSWUZHZnUzSVhWUnhvVnlEZjZ3V2t0YVFVZTY4RlVzcS1tUDFGMFluMFZIRGc1Rk5ucTRxT21vMFQxLW5HVXNB?oc=5",
-     "tarih": "2026-12-02T15:18:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "İnternet Haber",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUJxSGpaTElIRlFtbnVjNFRfbkxORVVMQWZNUjFFWF9INzY0ZkFjdmRFeTJFQS0xd09JenpsX2xNZXdCdW5aeWJyY25kOHN5YnhUWlhQZE91SGpUdVdJbXAyc2pnM1ZyN3dpY0NKTmtOSUxoMW9hR19nVlcxeEw3ZzhCeEs0ekdNbEtHR1h3VnpwQlA2aUxVd3dNdmJiMWt2WEFLMkxjeFJMZkVVRFlibUJyQ1lNTmZl?oc=5",
-     "tarih": "2026-12-02T15:25:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yeni Birlik",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV29XUlo5bVplZHRfeWoxTHNEOFJGVUhIZFVHWEVRcjIxUnRoTnJjMVlZcEZ2MUhUakJtSERnMmswUWNrZWp2TVd2WTZTcE9FYkxNVEJyQW92WHpTVC1fQ25DdkhLYWhHdXE0V3FKdlJaV2J5Y2hMNEVzVjVzMzV6czJubFpJRFBIcUFWSktoSERqYjc0RDdwMDVSVHV3MG40Zm4yNmdoQlhaQ00?oc=5",
-     "tarih": "2026-12-02T15:49:28+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Milli Gazete",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnNKei0ybnAzUUdOVzhDVDdqUksxSWw3RF9reHhXX3hWWHM0RmhvNFgyS1I1TS15N1UwbkdhUURnWV9KNVpKbkZsZDBWaXlnMlQwem83MTJQYUdxR3lfS1ZCNzBTTlRXQzM4RnJXZXVTTENOQVk1Nmt3TVdhN2NEbVhiekkzc0hFeEg1aUV5TVdYenBPWTY4RGh4WFVES0hPdGt0SGl5bzE5dWNWTDRwZTJJRzlaWTA?oc=5",
-     "tarih": "2026-12-02T15:50:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "DonanımHaber",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2FBSk1kSm1lNDY4VG5CWV9DSERfV2xkT3Ywa1lxVFdyWDdwekhkSTFKQlZLdmxVWHFIc1VpVlNXQmtDWGdrNk1qTVF6MngydF9xWFN2bmZPN2dNcWY4Vms1ckE4VUFsYVNGM3lWU1k4X3pnenFuR2xfS1gxcWNCM3VwMzZLQVJTWi1Cd0xWRXp3QQ?oc=5",
-     "tarih": "2026-12-02T16:15:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "12punto",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOTEzdi1iQ0I0QUNRc1lBZVdneEJGLVFGa01JWm1wWEdEY01XdVR0YXRYRXROR21BNHNyZ1BrUWx2MDE5bWg2VGFTRDJ3LXNZc3RlNEJBTnFkOVJqV01OWGNoSzZhTFlTSjQzR3hSTUhnamJhT09xaTBmSTFKaC1wU3dFU05ZSzZSNncyd3ZuUk5KeTNzdlFjdnRManhwNnFYTnJfTEF2YmUyVnBNMXg4X0xFSFlaMm8wMzVaa2ZQU05TRkU?oc=5",
-     "tarih": "2026-12-02T16:23:05+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "ShiftDelete.Net",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OY0VNQUtfLS1oS1h2TVJaTjVOWFZTR05PcDRXa3JOVERmTmJtd2VNOTlmY1d0Um4tWGZIc0Z6RFhzdGJoRXBENl9TbE9kY1hPRlplOHhpVDc0b2tYZFFIeXNTOVFYeDU4TTdzNzR5TFE2VTRmdWlfaA?oc=5",
-     "tarih": "2026-12-02T16:44:54+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "BankaVitrini",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXdld0ZWZFZkbHJmU0d6Zmg5ejhTM2lSczFEeUI2VWdySTdXMTc4R0FVVERzbHJ4TjBIWkVHN0RuX0pXdkV6cXFRQ0x0QXNvY29tTDFtNG9YU0ltbFhiYlJjWDJOV2JucTkxYWpQMEhhS2t3aV83VWhzRVRwRmhrcnNn?oc=5",
-     "tarih": "2026-12-02T20:33:34+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Halk Seçiyor",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdnpXU282dDkwTF9wNzdfbndsaURQa0Z6NUZUZ2VfRmhRZGFVZVFHX0VhZlRqX2NVaUhKZmlQckZpaEg4aWJ5Z0JYeXZDaG1NVUR6VEJRT01NcFdiY1owN015ZjlzNWVYUGwtVUVZQ2pCekdYazFEM3ZiNUE5LUQzZXVnVllaVWlqNDZCbDFCbnFidmU1Ql83UFNlTUtEcVpaU3pSUlhTMTlwUHJPbU1qLU9UWG5KMnNLYm50NkdHaGg5NktZM2k4UFJnNnB3N211cmc?oc=5",
-     "tarih": "2026-12-03T01:55:59+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Teknoblog",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pT01tRFA4bjhsX1A0blBhRmpheDkwcWVsdmwyT1VFeVlxb3d0Y1FpVjVwMlJwdXlNSFA3OWhnek93cGVYZnRHaTN3TXJpM3Q5SjB6dzVfejJlQl9zSnNYSmNzaWFlUF9pVzY0N1lqdTA?oc=5",
-     "tarih": "2026-12-03T05:02:23+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "istanbulhaber.com.tr",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVFLVnlwQkhLNC1BUmNXb29hY1B3QXUxNDJYLW9qSXFOdlNPN19IREdxQXhfekxCNHZFX0xHa05rZG81TXNuZUVCRmFqbThLdzRtTFpMa1JBaUJCVTdjbVhWUmFJV0FwdDFCYVBzT1BJQ3dLMmVlZWZYNTFpbWxUa0RJNzR5OVRaVDNIUzRmUXl6WEpiWnJtd3hMUk8?oc=5",
-     "tarih": "2026-12-03T05:37:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Bisektör",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WTFpydDBkblZOdmFWOFU2eU1tTmlGT2h0SHZOYVhSb0xCRVk2RnFXd1Z5anhuQlpvVXlCMkZjWlRQRnlCdlRzM2M3ZTYwNFh2ZGhjSDloRklXai0yeWlmc1RvMmdIUGp1?oc=5",
-     "tarih": "2026-12-03T07:56:59+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Adapazarı Akşam Haberleri Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUWRiMmFTQXBybURqX0NsVHh4Njh5Z3FOSHpLeUtYZDB3U0o1SkI3ZVRubWdaTVQySGRQSmxIVEZxTmdkWEtEVzN4TktNSWIwQnZZSFpGeTZTN3BuNHBoUENmRkVSSmVCa3JKNjJ0dHRmQjZvNzltLVdLalZrdmZ6NFBwOGV2djNNcGQzdVNZV0lLVGFySDBMaXJXWlc3U1JDWnA2N0YyMHREdmdVMWdqekRKd2ltN1J2eWZrdkVB0gHDAUFVX3lxTE5xdlNjdEVFZHNQRHNKMnpwUTVveVpzZDUwcFFjWGt2ZV9yY2VmaXY3Qm5QVFJfN0J1TzR1YmNPQURqRXVvbTJYY1ItYnI5bXFvODBPTlF6dm8wUXUwWS0yb3c3X1JIMmFZeGE3Sm4yZThycGhsTHZreWhXenlNTU5icnVtNTc0elI1bUtBVVJnWFd5clVHbEg4bnpzQWQzMHJab3B2WUZCa2cyVWtoSUd2OEZNYk45bjAzMVBMRFI4cFNSTQ?oc=5",
-     "tarih": "2026-12-03T12:40:48+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Adayorum",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcXdhWVBtb3NHTHNfNkVyMkZpRzRWeG1TUUNyRVdvck1CVHdGTVdRa21uUmo1RlZZYTZjRmxlU3NyU2I4TXBjZjdHUkZqUHdvdkNjcy04SXJDRG85WEQxLUZ2Vnpud3RTd20wNXR6Z3lQTk1FU0RyYnkwbmhSRU5FWERjQ1pxTVRReDZvOWxGT1gxcHlENGNMRDVHSWIzaDZWbHFOZHNSWjRHaUNxSmFFU2loNU9vSloxbUF1NDhrSUrSAcABQVVfeXFMUHF3YVlQbW9zR0xzXzZFcjJGaUc0VnhtU1FDckVXb3JNQlR3Rk1XUWttblJqNUZWWWE2Y0ZsZVNzclNiOE1wY2Y3R1JGalB3b3ZDY3MtOElyQ0RvOVhEMS1GdlZ6bnd0U3dtMDV0emd5UE5NRVNEcmJ5MG5oUkVORVhEY0NacU1UUXg2bzlsRk9YMXB5RDRjTEQ1R0liM2g2VmxxTmRzUlo0R2lDcUphRVNpaDVPb0paMW1BdTQ4a0lK?oc=5",
-     "tarih": "2026-12-03T12:40:54+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "gdh dijital",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVV6aVBZNFJfSGI2X29UVUIwMlZFN19CQXhuMWlGbWNscGtpbkVfUENDMzJxaV9DWkVTNXBuUjZ4VTZvQndmRmhNWXluT1RyN3pvOVVDa3YzcG5kOGlLeFV3ODdVZHZ6ZnRNWnBBYTk4a0xaaURoMWpKT2FNc01xX2I2V0ZwLURVcVU0empWWEJ2Qk9iLXZITVNnaGZaTWVRdjdUOVNjdEdfS2htRzcxMWJDaVlpRm8?oc=5",
-     "tarih": "2026-12-02T13:48:05+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Diken",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XT3JjdURSTTJwSVFtamJIaTJPMHRPTm1yLXpxV05vQ0FpTmtOM2lQNFRkaUxGWGRBdTBtWmVuaEliajY1RFg5ZVg5OEZVUGNUNFhsVV81UFhHdXVsQ2x4R01aS2N4TG9EMWhseGZXY0c3cEFlNXc?oc=5",
-     "tarih": "2026-12-02T13:26:22+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yeniçağ Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMmg3X0p1ZEdobmZzZVVNNHJpdUlPOFZDd3BxeEM4RVRmcFF1M1NPcmlQOE4ySE44ZGI5NTVtMkpack9CelJFbC1DcDBscmhCZnBlYzJyQVdadC11X1BPUkFoQUdUSjJ6WFBaV20tVFpHM0U4Mi12UzROVkxCUUVaLTRaOVZhSkp5OXdzRU1jM0FmNExPbmR0SmhRNWlvVi1WVEJTN1pMUWwySUF3VV9TbDlZbzR4MzlQTGdMZFpqeVExeUtaNFFmM0JZU0M?oc=5",
-     "tarih": "2026-12-02T14:43:08+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Üreten Ankara",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3FXZFdza0d6Sm1kQUdHNW5USVRySElGNXhxdW1GZVpjMjRoUERQcGJ0bVVGRUxGWmMybFBteDFNZVI2LUpaQ0NRQmpQRi1sTWNrQVhybThtaFJ6cFlSNU9qNVB0MkZkNmpQY1h0U0FYM0Z1bW1QM3dPX1ZxMjFiYWhYaGgxcjZ4Y0VwREZ3MFN0VktQ?oc=5",
-     "tarih": "2026-12-02T16:13:56+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber.com",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONV93NGxJVFlRQVJmd0szZnliOEJxckJQQTFGdGRpTko4WUhmSlEtVEVxY2h0c21ISGZhemhGOGRuenN2WVlHMnNsTzRSTUgwR0MxZ2F1SlY1ZHFFaGs3QVpPUG4zajc4OHBVQlBMQ1JITjZJVE1xcVlFV0RYbVd6emt3UFF6NThBN0xMcXRGZWttR2Fo?oc=5",
-     "tarih": "2026-12-02T16:30:32+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "İş'te Gündem",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjRrVWtmYm5PNjdtcG5QRDZqNVI4OXlUU3IzeTNCU0NSTV9jWlB5em1uNnR4OFJfM2pON1lwYTZ4d19CT0pCT3dhSkx5T2pPdnVuNEdPNjh0WmF6TjNSMVJQN3RNNF9FbUlEZUV1bVJQVUMyVDVmcVJrLWxnZ2RrUnlGdmdNaGNBRUlsYTBPVG11ZmFOd0JSYTU1dw?oc=5",
-     "tarih": "2026-12-03T05:53:44+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Teknolojioku",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnBIQ2JxcXVaZ3hfN3gzWEFUSmVwY3I2QmlwM184dkRVRjdFUTgwNXlzUzRGNTZtV0Q4ZGpiUko0b1ltSXFtVFVveUNpQ19CTXJQVFo4Mi1LTjRubG5vejJGREIzNGZoZUd6dGtieGxrTTNfWVliVEZsdHUyYUFGOXlsLVJjN09UODNPY2M5eXRWRW45MzBDSjd1WTlrQ0xJTFMxbnBPQ19abm9SbWRfTHl3?oc=5",
-     "tarih": "2026-12-03T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Memurlar.Net",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWVUN0s4anl2UFVqVkF0YXFCeUpmRGh3dVFGSmxhZTQ4RlRITzZSOG51R3RkQ2tJb01WUHhZYU5RVHdUaGhnaUlzSmtXYzZ1cUFHOXBsN2NYVk9yTVpLT0xyb2VHQk9KQnIwVGhYVElQZEJWQk9ZNlY2Ung5cW5JdG5fSVBrczE3YVVoZFFtR2dpUk9XZnlHRVFFRXd2NWZ5YjdEeUtB0gGuAUFVX3lxTFBzeEhEeEVpT0MxNk5FdERPOGhHQUQtMjJKUmgwWWs5QzBKTHdROGh0TWNJOE03SnFaNDN0bC1EU1dtRUhzSml1QTdXdmVyT0lNWDExbW5GbjlkVmw1WFRnWjVPcjBFODlvNkROdmhHZTJzYk1wdmlYa1Zpa25MYW9jS3hOajlXWmpzWU5BdjFNUXhiQ3ZvaldnLUhobjNKSW1rXzk4RTR1cHJNa1lUUQ?oc=5",
-     "tarih": "2026-12-02T13:12:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Sabah",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVZFd0YyejdNTXppS0dUT0NSUW5Jd2VfUUZqSl9xaFJMcGg2bkVFYm1fRXFYM2VvdjlNbmtCMEhNWEhEY0lqYTA2ZGpZeERSRS1qbUxFazBvbmQ0UFRyeGl6SVFJU1YzY0VwVzdNV3BFOFlSV2lSLVlqaTgxcjVmUEdjck56bTlLNXpzUGdfR000SE10QVRCS3lmSkxDSy05ZmfSAacBQVVfeXFMT3hNWml0NzVXN0Vfb3dxWnk1MFZ2RkJjWjdwSlpWb09obXl1bDFlU29EUzNlVGZyU2xkOFhpTzY3U0pqT1loRWZCNk5MWnVjS0N2SFc1WFJVMk5WYVFYRWY3bDNQd2VmVUFNMFV6OVhGcG5YU3Z3RjR3YXdJWWY0cm9OR1pvb0wwSUJUbEJPQm5rZ2U4SlMxVGRxVy1sRHRiTEdVRG1PZHc?oc=5",
-     "tarih": "2026-12-05T04:02:59+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "KARAR",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDJmSTdxcUZhdzFlLVFJYzNjeFVEeU5lbkIzdmxUUUFnNVVrYWxQUWxWQmZsZjgxdHQta21sVmZZQ0l3NWxhc2FJNFBJQkFHWVl0NE9TY3FjMEtKQWxWZGtlZjRnVzJCbEc4WC1rRjRWZGlWSzlEXzJiMU1LdXhMZXdZdC0tWklTVUtSSkx3WjNtb09qRlhvdU50X25uVGJNN24zb1UxZWtzQTA?oc=5",
-     "tarih": "2026-12-02T13:38:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/03/04/rekabet-kurulu-merzigo-holding-ve-yek-teknolojiye-yonelik-sorusturmayi-sonlandirdi-mues.jpg",
-   "yorum": "Rekabet Kurumu, BSH ve Çetinler hakkında beyaz eşya ve elektrikli ev aletleri fiyatlarına müdahale iddiasıyla soruşturma başlattı. Soruşturma, iki şirketin ürün sağladığı mağazaların satış fiyatlarını kısıtlayıp tüketicilere indirim sunmasını engelleyip engellemediğini inceleyecek. BSH’nin Bosch, Siemens, Profilo ve Gaggenau markaları, Çetinler’in ise Electrolux ve Relux markalarıyla faaliyet gösterdiği belirtildi. Sonuçta fiyat rekabetinin güçlenmesi ve tüketicilerin daha uygun fiyatlarla alışveriş yapabilmesi hedefleniyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
