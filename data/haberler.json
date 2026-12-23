@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-23T19:16:20.793691+00:00",
+ "guncelleme": "2026-12-23T23:50:27.807635+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "d95c8a47102b",
+   "baslik": "POS cihazı satın almaya son",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-23T21:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/sirketler/pos-cihazina-kira-odemeye-son-haberi-935564",
+     "tarih": "2026-12-23T21:00:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/05/pos-cihazina-kira-odemeye-son-ltxi_cover.jpg",
+   "yorum": "Paycell, işletmelere fiziki, sanal ve linkli ödeme çözümleri kapsamında sıfır komisyon ve taksit avantajı sağlayan yeni bir hizmet sunduğunu duyurdu.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "23d8bc0a190a",
    "baslik": "Koç Holding ve Arçelik’te üst düzey görev değişiklikleri",
@@ -32,6 +54,30 @@
      "ad": "T24",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdWRpeDN3UThiN045Q1ZvbGpRdFZ2bXAyMUNCUU81U1ZuMl9aYnNJdUFycWZDUDRxNDMxZThQUVlDa1E0NVpJTEtEYWNXZEFEejVUZlB0endkVVNZcXpyZGE2YkJLSzFTTGhPNWQ0WXFNOF9aSkNtVVZCTEltVGUxSl95cmZWSHBvcmUzV0lxX1NHSEhsRVd2Z0l5eWlaRG9Qa01aeU16RmZBYnJyZHZ0M0dhbXlFbWhHeHMwelJfM3NqRWtDYllNcy13?oc=5",
      "tarih": "2026-12-23T17:14:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "CNBC-e",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSExpUTlCMzdUWHBvdUpMc0VaN0xnaGdEOWpTNHhlX3loenhydk1CbTVMTmhwT0p2WHdKdDcxMTlkd0RabTN2Rmh3dGNDVUN6WWUyYUZyWS0zbkFVVkN6WW9MUGJ3VldfTDFacEI4ckNFWGhPOTNLOFF5aGRhVmJRUEx2b1RjbHJhVm5ORGtESkU0c1VNLVNKdjYyRUVydFlMODU4eEEtRzBwdw?oc=5",
+     "tarih": "2026-12-23T20:15:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYXUxMjhLaUpiUUprLVRobmdseFZFZTBLZXpzVzNxVGRzUEc1UmdKTkZjWmQ3QnJYNmZxaEZHckh3VVEyNS0yekRyTWxIRFluanVOQmZaSHdMVXVMckliUWJfQ014N01lM28xMHpXUGhDTjRxNXFIcjJZV3pGQWJUNkhzY1hMWFBPa2VhaDZxb1UxUHVyWVFtVEg5Y1poZGduT3Jnb3pPMElMd1dVVzVZbndJdHg2ZHlaU0E?oc=5",
+     "tarih": "2026-12-23T22:43:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Kocaeli Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObXVkQktFQjhPSFhXb2ZQQ2t0VU9xQXhkcFV6R29tZXFFZVRiWHM3QTVaQzE4ZldUekhkdl9VT0UxTWNTQ3NpaEpfWm5kdDh5cW0yTU84RjVqdkRxTFdxdnp6LXgtV2w0VnRtZ1Vqazd1cVpkOU5MQ1EtUU9KNnMtWmo5VklzTEJZZDhpakR1YkVnZkZzYk9xcVg3YjM4SGpPdmhlTkFMNVY3VERHWnd3VzBjSDVjeXBweEF2ZEpldjZteG9hUDhoNzV6OC1DaHRsSFI5YWh5X0ZUcnlaMVl3MdIB5gFBVV95cUxNb0V1V2JFdDlnbUhOblhpQlFBZVplY1RvMC03OUFydXctdDctR1lPeUNEQ1VCTHY2bHBKTHNpbnRuR3ZnNkQ3MFlxQlBic1VFLTdDQUZERk1RNlViSnFrd0h3Y09xU0h1X00tRUtmQTBGaGZHRmVqTUNiZ2dGQ19aY1BZSGFvZTlUS1p1cElXaGFYNWUyR0VDLUI0NzkyVmJld2F3R1h5aXJ5VHNqWVBSb1RjWUY2NVZ4U3N4MnJMeEY5UmxLXzdHeGU1ZXEwQTYtVTF6dXFjVU5LcEMwaUtvTVpnS3VZUQ?oc=5",
+     "tarih": "2026-12-23T20:43:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Afyon Türkeli Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDhkTmZHcDQ0TkhJWkdGanRjUkJ1dkRhdzNjNVhhZjgyY2dFZWt6MVNRZkhqbXc2Z1VnSnVleC1xZk5DTk1NWllVdGVSdWZBLTZqRzU1QzRvWURCclZrd2hHdVFRQldkWUxWeWdWek9qU1c0ZFZodUFlcHhlQ0JPTVNZcG82My0wZExFVWxEMTVzcXpiYXlxUV8xSFBQTEx6MVlKNlExVUJGN2xkV0VHUUx5YkJ6NEFEeFB1R25JV0QzYVhjT1pJaUdqYUoxZlk1V3R0M3AyRQ?oc=5",
+     "tarih": "2026-12-23T23:07:04+00:00",
      "guvenilir": false
     }
    ],
@@ -3452,34 +3498,6 @@
    "neden": "",
    "gundem": true,
    "onem": 5,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "b9063626470f",
-   "baslik": "SPK, Alarko Carrier’da yüzde 42,03’lük payın devrine onay verdi",
-   "marka": "Alarko Carrier",
-   "kategori": "iklim",
-   "oncelik": 3,
-   "tarih": "2026-12-03T21:41:19+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Paratic Haber",
-     "url": "https://paratic.com/spk-alarko-carrierda-yuzde-42-03luk-payin-devrine-onay-verdi/",
-     "tarih": "2026-12-04T06:01:45+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Foreks.com",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVjg1aDFTUFd2ajRVaHpSNDlZNHFCVkM4TnJYZ1NZMjF5NEhqd3FtTTQ2ZE5rSU9ub214RFNHbk9fVnBxTEpBUWc4Tm5ERmJiZzNoNDBuRE05Z1Y2a0ZJQ2VHR0xaTDdXR185aW9Pb2pFQWt1ZXk0MTFyanl3UHFFNjhHdnRZTFBheVZ5SVFTUWFDMVNfc1FYZk1MS2FJY1VTR1RVRkZ0aXNrTlBuN1BkRjVYdnFSTDBxblJWQnNtM0hEUVNBYm1TSm44RkRONnl4X3Q1OXJUamVsZGxNaWd6a3RkM3lTcl9feGtWVHdZTVAydw?oc=5",
-     "tarih": "2026-12-03T21:41:19+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://img.paratic.com/dosya/2026/12/spk-alarko-carrierda-yuzde-42-03luk-payin-devrine-onay-verdi.jpg",
-   "yorum": "Sermaye Piyasası Kurulu (SPK), Carrier HVACR Investments B.V.’nin Alarko Carrier sermayesinin yüzde 42,03’üne karşılık gelen 4.539.130,25 TL nominal değerli paylarının borsa dışı satışı veya devri için Pay Satış Bilgi Formu’nu onayladı. Onay 04 Aralık 2026 tarihinde duyuruldu.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
