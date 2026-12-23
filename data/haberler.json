@@ -1,7 +1,69 @@
 {
- "guncelleme": "2026-12-23T11:46:54.461170+00:00",
+ "guncelleme": "2026-12-23T19:16:20.793691+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "23d8bc0a190a",
+   "baslik": "Koç Holding ve Arçelik’te üst düzey görev değişiklikleri",
+   "marka": "Arçelik",
+   "kategori": "beyaz",
+   "oncelik": 2,
+   "tarih": "2026-12-23T15:31:46+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Gazete Oksijen",
+     "url": "https://gazeteoksijen.com/ekonomi/koc-holding-ve-arcelikte-ust-duzey-gorev-degisiklikleri-300541",
+     "tarih": "2026-12-23T17:06:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Patronlar Dünyası",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcFRuaGtHZUc5eHluREV4TG04TzBORjd5U3kzSzlZQ1VGcXJobUNEX0k0Vm9pZU40RnN0RDI4NEpHZnExcVhwc3Y4VjhVWFVCRXNCQmR2MGdYcWJjSVRYd1RlZDliUUNvbEx0UE9EcGQ0ck9WUHVLT0hwUUJJRXVUTmM1LUd5Zm5VdmZFbXAtV0ZJNjNjeXc4bDdxMVZTQThOcDVlSldjT0JnMlhPLVhXamFZSlNCb0p5SWhMY0xLNndTblZQa3ZJ?oc=5",
+     "tarih": "2026-12-23T15:31:46+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "EKOTÜRK",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGR2NzhfcFoxQ1c0VGZCWXVLN2RKLTQtTDVvaVV0d1NjdEUtSHZJMDE0enpFZmZVMmZiWHM4VzhBWlhNcG9sX2YteE5RZXkzNkVld1JuNDlLN2N2M1l6SUNMLXNGWjcxb2pSWXF4NDBvb1hwUnV2YTgtSXk5aU0zT21MNEpwRUl5azYxYVlKb3NMOWI2amlhUVJfazJMck1RTjZvNUc0RQ?oc=5",
+     "tarih": "2026-12-23T16:50:29+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "T24",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdWRpeDN3UThiN045Q1ZvbGpRdFZ2bXAyMUNCUU81U1ZuMl9aYnNJdUFycWZDUDRxNDMxZThQUVlDa1E0NVpJTEtEYWNXZEFEejVUZlB0endkVVNZcXpyZGE2YkJLSzFTTGhPNWQ0WXFNOF9aSkNtVVZCTEltVGUxSl95cmZWSHBvcmUzV0lxX1NHSEhsRVd2Z0l5eWlaRG9Qa01aeU16RmZBYnJyZHZ0M0dhbXlFbWhHeHMwelJfM3NqRWtDYllNcy13?oc=5",
+     "tarih": "2026-12-23T17:14:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": null,
+   "yorum": "Koç Holding ve Arçelik’te üst düzey görev değişiklikleri gerçekleşti.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "7fb49a0379e6",
+   "baslik": "AMB/Simkus: AMB faizleri artırmak zorunda kalacak",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-23T12:00:59+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/ambsimkus-amb-faizleri-artirmak-zorunda-kalacak-3798615",
+     "tarih": "2026-12-23T12:00:59+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/23/ver1798027325/3798615/jpg/1280x720",
+   "yorum": "AMB/Simkus, AMB faizlerinin artırılması gerektiğini belirtti. Simkus, kararların zamanlamasının veri ve toplantı değerlendirmesine göre belirleneceğini söyledi. Enflasyonun iki katı seviyelerden yüzde 2’ye çekilmesi için ek faiz artışlarının yolda olabileceğine işaret etti. Ekonomik performansın iyi olması ve enerji maliyetlerindeki baskı, faiz politikası üzerinde etkili olacak faktörler olarak vurgulandı.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "37ac1333ab0c",
    "baslik": "QNB Türkiye'den 2027 için faiz tahmini",
@@ -198,6 +260,108 @@
      "ad": "Haber Sunum",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUd6VFlXbDg4VUhSRHBNd2Z2NHIzX1dVTkJuTmd5MzJZUFFoMWpQa0t6YjFNZkJjNUFHMlZvRlhQZ1p5UHNBa1k5dndSLTJxZkdkN2FhTWVIZEk2UkdPVFhlMlBOZkk2a0NKTEFUU0lPWENZckJVYmtpd3VGVWlfWjZNUzhYS051NEpUWUF0bktEcGdKdmhvdnZRWWpUYk5DSEROdEg5RQ?oc=5",
      "tarih": "2026-12-23T11:26:21+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJS2IxVmFYeF9rZU1Qd29qekZUSS1kX0YxeHNwNWI1cHRUUlFvcHdycy1VTW12b0RHZjE5YzlLeW5mYVdVd09ON2g4cGU5Qk1BbnlYekxVMGFGRUVjdV9FeGhFemNmUkVXSEQ2dDJzY3ltMHprUXFuYQ?oc=5",
+     "tarih": "2026-12-23T09:46:08+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Borsa Gundem",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45dkpBSmRsNWo1cnZrV0VMVWZFbU13eEpQOTN1VFVVMFg2R0pneXhlYThXRHJRNzVncDdERUtWX21GVjdGSTJtbTBWY0hlNUQzYnEwZUtTRnlOTGxmSkJiQjdrc2VOWHhsdTBOSDY0NDZJUWFjNUVZdEJUQkc?oc=5",
+     "tarih": "2026-12-23T10:27:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberizlenim",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSnRjWHdJMURZY2xZd1IzQnNEZGg2OUxyQ0pDLVlSeUpYSVVnTkNKeGZadTkxd2NtQnRvLTl1R3h2SlFPMWZURll3LUhZRVQtZDlDZk56Sm9CUkxtUlg5dTBMSkxqbUF5bGc3WENEMkt5dzhqLUZiZHE0WXV5QmwwVmZNMVdBMDdGUDN5algyc0NYWVVIakcxVjV2YUhNMXhZcEthaUs4b2E?oc=5",
+     "tarih": "2026-12-23T10:40:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Doviz.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUi1QUlAwaXpJd3ZRU2c5ZHlLZVlydWdvQi1SMWRBQ2haQUZlZEVrSTdHYllNQjVDNW9wUnRSeURldjVZaUM2VnJOdTFzTWZGSmZEOWdoODI3S2MzY01aZFlDejlJSDlySmE0aDlRckVnVnNpbjBMMlhGdk5JOERXRWhiaUxPbVBYSXA2czN1a2FmV1E4SVR3?oc=5",
+     "tarih": "2026-12-23T10:41:02+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Hisse.net",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaVNJY2tPclN4RmdhaDFlNi1sSDJuT05oTVFmWVppOVZaSi0tRzJsRFhVZldReUNHdElhTHdYeHlpR1NxRUF1RTlxV2JpRF9sYUNnR3JPSXpNZjJyRjB2X2NsRU0weVZ6eldteW85MjFndnFmZ3Jwc1ZLTFcyWVlPSllKLW9neG5mVTJwRU1jSzJoa1NYb0RKNFVUcWJoRXNNb1JRTTRQbk1KcGvSAbABQVVfeXFMT3dZejVnWlYwZFNOV01Zek9UdHNEckhtUFpKaVVLUjAwellPaUhuWUxSbC1IellFWEg1SklQaDlDc0tMYjFmQUUtb09KWm05LUJYc3Z3QXFJZVpsM1NRbzNJNVFKYmhWTjl1dXZSVHlBbE1ZWDBBb3lzcHA1Wm9MZ1J2NDEySDkyWkx2ZThjYktQMGlmbHhwNkwzTGlLZE1HMThVOXJCbjRyVGM3WEJzUko?oc=5",
+     "tarih": "2026-12-23T11:12:48+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "MediaCat",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93T1hldzBodFpjSEJWcXBBaW85bWxtdFNOcDRWYW8xT0d5V3I3ZW9iRF9mcVB1S2RQcXZKRVhaZTRwMzhiUnl2Qlh5MlpzS3I0eWtjcXZ2NEthX1BNSG5tdTJKQVphX1BYVHpXV05lZ2NkdThZYVpMNmNYVVPSAYQBQVVfeXFMT3lDVEN2bmFaWjV6MFNlbnJfandvaEswczRjbnQwdFNwNExoMnU3NmZIRjhIR3ZMNTZxS3Q5VUdLQTdaQmxTZzFvWmRuRTBMNF9SLWNEYTFsdVJGQmxWc2VwMUpmbFVyM1RQRjZ0b0Q3WmxaNmtRbE15TGRWQTNfRWdObjBp?oc=5",
+     "tarih": "2026-12-23T11:26:37+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Notbir",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3JLUElNVW5ueUMzZzRvcDZPdkxOZlJQX0JRMlNQb09aXzJmQjhnNDNhdENJQ1d6YWpETHVkeVdwRWVsRHBMcVhVaXhTSUxyeVpnWlVuNzhyZjd1SlZqeTg1ejNPak5ySDhCLWhDcEk3YVNJT1BPc1pmTjZRc0t6cGw3b3VVczN3enN0T3JXNVVQLTJxanhNNEhzU3FfelNRYWVDMl9IUQ?oc=5",
+     "tarih": "2026-12-23T11:47:05+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "www.babaocagi.com.tr",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTlJXzRhMzhvUmtjaC0yUWptU2FHdTZ0RmRQazM5VzVscXVDXzZZSXBkOUtneWxvSnVPZjRxRE1tVXVNXzZxNl9RLWdGYUtlZ0NyYWt6RHdtOTdTbjZpenE4TmNvaWU2eVRUZGhRRmpIMWQxLVA2bG4wNmZVRklNRzVuM0NzR1IwR01PNXZfVkpXeVU1Ri12RjNNTWhQN1lxcUxQUQ?oc=5",
+     "tarih": "2026-12-23T12:01:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Türkiye'de İş Dünyası",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGxKMkRWMW1CaFBPTTNPOG95MDE0V2s3aGNzUENlcGhHbE9hUDdHN250eEJMOVpQanpDc1d6S2l1UkRQWlJRSm9DdE82T194YlN4a253WHgxcThZNW5aYzc1eUpvT3htSUZjeUs0OWpVdDhWbVotcG9DSDlCSTRXVUF1V1UzRjBpLThPcWQxSVg3YnZJZGZGTVVvQlJnZFZPZkcw?oc=5",
+     "tarih": "2026-12-23T12:20:12+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Türkinform",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWpUbkVVRWdyaXVJWHVfOVRMSFpSS09jQ2swN0JCdFp3SnRHdmF5VkduQmotOGVmRmhlVHcwSW53OTZRRk9GR2xiaVU0ZHhDTldrTm16UmJLVVFvREQ2X0NXREpXc3RKcEdUN3ZqZ1FwcHExTFdCUnJ6ZmlGc1NmUmVVc1Z6X3gzZGluclV3?oc=5",
+     "tarih": "2026-12-23T12:23:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "GZT",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdHlLd3AwLVVqRmYzby1aa051OUdMT2M2cGxtbm00NU03bU1HbkJPYmVyeEg2NG9DT2tmcFYteFJXR0ExbkFLbXdoc0JmNjc1Z1ZuWi1palVrSE5RWV95NDhRLUJUSkJqVWNDUUZTbzFCLURubE81ZXBmeDRRTlUtNU1ueTNuME9YcUNDcWI1QUZqNFJWbFdJSTN4NUdVLU9zaTA2LUdlQnF1eFdMX1J5N2t0MTZyYnlJdXZxdHFn?oc=5",
+     "tarih": "2026-12-23T12:32:05+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Forbes Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGJ6WW80ZlJQMVhtNjA5X1dsb05aMk5XNGM2cE0ySDhhbVRZQUVseXdJOHV0MktIQXdvRG1iUWFicmJGLWZYbmIybFZYSWl4OWJ6a2cyQ182TmtsODBGUWwzSktTWDN3Uk1kZWN1UFBLanBUUkVMMGdWUUNZTDVFNURNOG5rRG8?oc=5",
+     "tarih": "2026-12-23T12:53:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ekonomi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2Y1aGFDZ1dMVjliYXEtOUhIMGZwQWZfdk9fU3ZDLXlyVndHN2lPUVMzYS01NFd3RXM2N3hNeDZETS1OM3BzNmY0YzluX3VLSUt4VFJDLWNPUUNfaUo4QVplX1Q3NWp4MjF3M1B2VjBrTThQSjVHSGt1M1o4c0E2YnR4WUk2akplN1dsa255SjZrUlQyMmJxQ3ZwQQ?oc=5",
+     "tarih": "2026-12-23T13:47:45+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "ABC Haber",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd01tdzdrWDlSSU1kU01YVDVfOHFzX2doRVByc0JTMjRMVWJYNXBiUWItaDQtcUQwX0h0dVV5WUxpMGUzN2tqY2JUTjRNNmRGdDdoaE9LZlBnWVpxRTZHZkZsV1IwSjZqbEJ2ZFFtMGJiX3Q2THU3ZmtCQlpCRlhIamRpSE15QUlnNnc?oc=5",
+     "tarih": "2026-12-23T13:51:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberci TV",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTBPLUtCTTFhRkxqLUlNYmlUYjUyOVZxMWxJZVRYRW10SzFxZzdyQm9ZWWJGM08zSkE3SndYVXpzM25PSXphSlNVTUU5cmNyWGdrM1FkelM1VUZ5RU9IcjVFZjAtc0VuTE1KVmp0a1dfa3F6bnNOSkIyc0UzMmtVMTg0OUZHejFlcUhrZjdn?oc=5",
+     "tarih": "2026-12-23T16:32:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "N24",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2dKSW52bEhYNFZBT2sxUUMwTDV1RDVnUHJJUjAxUVo4MkZ5bXVTdVRzeEJSd21RdjdUdkllcmg1NVIxNjBUZE9xU3JRRVpVMFZrckFfc1BlUXlCWkRaaDIzdEp4ODBlcVNkNFk3UGNqMUlKVGtxb3lMT0hDeFdZMEx2TEUwUDQ4b1NjN29qSWJ5QQ?oc=5",
+     "tarih": "2026-12-23T18:42:27+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Milli Gazete",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2wzYmhEWDhmTXJXZnlONWdYZ1FtbHVTMFgxcnVqOHlrSUFzWDk0cDI5N2otVVdMVDFnWjFwYk9GMEhjLUF2Tm0yODVSOFJ6a0lUU3dNcTl6anlIdXlkS2pmVG1GcnduaVU5SFpNT0EzODZLZmdjT2ZsR0xNV0x3em1LSUlPTXA0SDhkb3ZKaDdFbHBsaFpyeFJORWJrLXloRGE4M2JTbTlXYTVVUGtkczEwTTRxYS1fcmtfUFllQ1lXcU5lS2c?oc=5",
+     "tarih": "2026-12-23T18:49:00+00:00",
      "guvenilir": false
     }
    ],
