@@ -1,7 +1,241 @@
 {
- "guncelleme": "2026-12-22T23:56:36.655122+00:00",
+ "guncelleme": "2026-12-23T11:46:54.461170+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "37ac1333ab0c",
+   "baslik": "QNB Türkiye'den 2027 için faiz tahmini",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-23T11:15:29+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/qnb-turkiye-den-2027-icin-faiz-tahmini-3798612",
+     "tarih": "2026-12-23T11:15:29+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/23/ver1798024571/3798612/jpg/1280x720",
+   "yorum": "QNB Türkiye Genel Müdürü Ömür Tan, 2027 yılı için faizlerin yüksek kalmasının büyümeyi ve yatırımları olumsuz etkileyebileceğini belirtti. Orta Doğu’daki savaşın Türkiye enflasyonuna yaklaşık 7 puan etkisi olacağını tahmin etti. Finansman maliyetlerinin düşmesi halinde sermaye akımlarının canlanabileceğini, ancak mevcut koşullarda kademeli faiz indirimlerinin ertelendiğini vurguladı. Bankacılık sektöründe bireysel kredilerde gecikmiş alacak oranının arttığını ve dikkatli olunması gerektiğini ifade etti.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "8a3c3a1b48ec",
+   "baslik": "Koç Holding, Koçtaş'taki payını yüzde 100'e çıkarıyor",
+   "marka": "Koçtaş",
+   "kategori": "mobilya",
+   "oncelik": 2,
+   "tarih": "2026-12-23T09:26:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWhRWFAwZmppd0lwWnAxY2JNUmlpRjl4R25iOVNYc1pGYzVpdlhJcHdqZmc0RTV5WUpqZGtNWllmYTJFWWtnYU9uMFMzSUZfOFd0R2VIWjltLVZTejNQWTgtVy1nU09KcEk5Vm05b00wbXZIZThJWE9YdmJXYjNrZ1VXNjJoaTVKeWlWRVRKWC04WnJfUllneXlyWVRLY2w0VV9UdC1paUF5RFc3RUdR?oc=5",
+     "tarih": "2026-12-23T09:26:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/koc-holding-koctastaki-payini-yuzde-100e-cikariyor-3798606",
+     "tarih": "2026-12-23T09:34:33+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/koc-holding-koctas-taki-payini-yuzde-100-e-cikariyor-3937222",
+     "tarih": "2026-12-23T09:36:42+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "CNBC-e",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeThkdkRGTzVFM0JySlRFb3p1bVd1OUxRRkx6Y3BLOGVFMVFVd0VvVk5rUk5VTEhaWmZnMGh4V05tdVVRUzRjNUw3STVzak5kZThpa1BWNFQwSEkwX1hycDBESzJfM29VaWo2R25oZG1YdUhYTjRpY2dHcmtNc3BGaWlQbm93T2c0dF95a1ZtaG9kVVhpU1p5SjJvc1RINWRYWjhMT1hPR01RSXlCU0V3T2JKNA?oc=5",
+     "tarih": "2026-12-23T09:47:25+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcFE2clFUbDc5cnV6S2tsR3BQQ2E4LUMtY08tQktFZU9nVE9UbENsdngwVHM5LTNBOFNSb05Ndi1mWFB5NGI1bUctS2xnc0Q5cTJLUmVXeUZYbHdZZkhpS2NhczJKanZGSUZ5Y1hINE1uVUFMZHNZOFhIRTExMWl0QzdMNWJYNzNPOFVCMkEtV01DUEpqY1ZLWUpiUnhwUUcyQmo0UmxwRFZpc29oelE?oc=5",
+     "tarih": "2026-12-23T10:17:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Sözcü Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObElld01HelBKeE43TGUxXzUwcGNkU0k1RVVfSmxOUndUVFZ2WDkwSE9POFA4ZVFPSWZOdkMtNGR0dXVaWml4WTRpUjMzRnZfVnhtQXhhMEhjY1pxQktHVVlsVlA0b2pzaFZnbGVvNHp6S2JoSFk2dGxMMFNpaWlBaHNScnI5SXVWWjV5eGNnYThBcDRfS2NBYUpOcTZjN3FNMnFBZGt3NzdaazhLQi00?oc=5",
+     "tarih": "2026-12-23T10:48:12+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Paratic Haber",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWUcxZ2NfNHZCVFMzV0lKTUVfRzB6cGozRDJOS1JoekhZYUdfSXlpVGJDRXJjVm1GWHYwOVkteDFqQ3ZBOUd2eHZnQ080aENYYlQ0SjN6dzNIM2x5aS16cC1WYmllWVVrNmpnZ0xrWnNibXdac2NNdjJWTmFfVHRQU2tXUUhPQU9UNzNaU3pCN3JKN0dWWURtZA?oc=5",
+     "tarih": "2026-12-23T11:20:44+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Haber Global",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnZVNkpSQnlCT1FRdUhMcW9vaE9xOGFhTEJDUVlZYkRtY0M1Z1Mwa1hHZVEyTXo0VlJGbkRUVnRXY3l5Z29VakxMNTFOLVJsc2M0czQ1RW5KNmFsMXUxa1pxSW5sRGZ5eHI4ZHNFOHdFUng3RWw4MjMwQktyT05tYW1mRERxUQ?oc=5",
+     "tarih": "2026-12-23T09:32:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPekJUOVpnUkI0dGZMczZnVnZKTklaN0lCb2ZDNTRhb3gtcTlqQUstMlotenhJUllodFdQZlZYQzZ1MmpuWmUweVZMU0FjVms0dEV6ODZuX1F3V0VTN2FvS0tCUGF3b1hfTHg3cWNwRTMzUGp4QWI3NE8wcUdQLTBVSFhONWZxX3Y4akJJeDZYSQ?oc=5",
+     "tarih": "2026-12-23T09:36:12+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Radyo Durak 92.0",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0x4Q0NrYTJOdXYtSjVWS0ZZUjd1YmlIVFBQdU1zVklGMnUzM2xSSG9tU2Vab0lnV0dBNGRwcTdDNzVqMVl6OHpYdjA4SDJOQVQwbUx6YjlOc0VlU3FYeVdodnQ2R3hOYTlqeVRJdjhnWmpoY2dEMk83SzIwaW1lcEhOQmZ2cDZPVng1Yw?oc=5",
+     "tarih": "2026-12-23T09:36:42+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Borsamatik",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDdhZmd5M2VFOVRkcWMyOGFEZGh2amV1Z05jMUNtUHFDQmVrRzBJQ2FIUm1QOW5FYWJSYnNRREtnbzdnRGZ5U0prSDJkam5DR3U5WUpuMlo2dnliSWMwSllfLWF2Nlg1S1VySnJiUFAtMkJoZC05TE9uYnh3c0VvbmF0ZVVLZUplMmd3?oc=5",
+     "tarih": "2026-12-23T09:42:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HSk9EY0lPZzktMDBTZzA4eFJVcGVnUk1uaHhzY0hEZ0piaTJCTTdIOUs1WjJLdVJKRnRUUk05VVBjWGN6OTh4czIzRWhBbG0wejU0MXhYelFBQ3E3cTZSdFI2bzAzMXhTd2x5U0FYYzdxU3FjWkkxcFVOb1A?oc=5",
+     "tarih": "2026-12-23T09:45:30+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Birlik",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWhDZTctbjh4Xy0wVHlRd1lGYk13dWY4NUk2QXZrZmFrQk5LRWdTZ09YNkpZSVpyb3FoX0c1Q1p6NWdsTGRySUs0UDZwa3lFbkJONEVhdnk2M0h2NUV3NHVwVXNDVDhhNTQ1WUVTTUl4M2FVYnAxeFFtZzB3eHJLTzhfOWphSHdPUFZEei1FX2ktMW9QSTV3WHZ4VQ?oc=5",
+     "tarih": "2026-12-23T09:49:15+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0RCNlQ0NGxBNVpPQmRKZVBqOFlVZ1FvODY5amYtT3hGVjBOMi1PTmNLd0Q5Tmhpa2hQR0ZuaHhfZVZVVmxXQy00SnNpbDBtSUJfWEk0RzMtMTM0UDE3TFYtWXQzNFJmV1RNY2Uzd3VRckJNQXV5QXF6c1FfN2NqMXBtRjF3UDdlSmlYZGFXbk1HeUU?oc=5",
+     "tarih": "2026-12-23T09:55:13+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "12punto",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVRvNkFsU2ZIU1ktQ3RsTHBYX2NYTU9XMEJmaVhLdkw2U0FzeDN6SGdXMl9FNGJuNjg1N2N3cjFDM0Z2SG9wa1R4cmFVaEFZYWVtMVo4SnlMODZuU2xVX25JVE5vTUlJMUdkT3picTk3WVJxYm0wSUhqVzNfUWdldDM1bmZ0Q2JwT1czZmd2TGdCbGhUSkh6R1VZdDhubHcwNkVLZUVEb2pWRTZYWGc?oc=5",
+     "tarih": "2026-12-23T09:56:49+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber Ege",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWtWZV9PMHpNLTZ5QmlNczNuMkJ0VHFWZHNmQ1lfT01Ka1Y5a1FIVHhGbjE4dC0ybl9ackhfbFlWcmc0RHhwY2ZWZDMxb3lOUzlrdzZMcVN6Ykl4bENTbEw0VnBkdHN5aVFBU1VBTUhXTXhId1g3TjluckdNa0V6MklBMGRRWmNENG85UUo2b1A?oc=5",
+     "tarih": "2026-12-23T10:12:15+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Sanayi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0I4WllWbUR4MHRDRmg2aTRDSFk4SnJXRXNnVzl1SjkxRHBpVllPWVVabzhMaUc1TWFOdXJQYUppRy03eXk5TmJBRk5tNC1oT2lyVWo4S3VqMjZpV0hHSWZoS3hIV0NYcExvS0ZILU5FUmlkUjd2YjZHWUlYSF9MY0ZpWkw2c296OVdNVTVmYVR6WnRuWnBrSFlnLWVKM2g2XzU5N2JxdzA3WkZhaFdvOQ?oc=5",
+     "tarih": "2026-12-23T10:26:28+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "www.borsagundem.com.tr",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45dkpBSmRsNWo1cnZrV0VMVWZFbU13eEpQOTN1VFVVMFg2R0pneXhlYThXRHJRNzVncDdERUtWX21GVjdGSTJtbTBWY0hlNUQzYnEwZUtTRnlOTGxmSkJiQjdrc2VOWHhsdTBOSDY0NDZJUWFjNUVZdEJUQkc?oc=5",
+     "tarih": "2026-12-23T10:27:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Pusula Haber",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSDdjTW0yOFM5LWkzY3QyemwzOWh4LVhJWTJDcUFiOFV1QWYySjlZUEJkczJrLU1pQVFIcnN4UzY5UlNCTVAzYUY2MFBobGZ2ZDFzYWZOd1NGYlZEb1FPYklyQWJXbzlCR0ZXZV85ZFdRWE5SQkN3TEJ3clBJNlQzVHdvY0d3OGVPbHVpVXZJVnN0ZktiUjhIUU8zUGM2R0JaVnYzQVV6anRCRFpKc3UtSHV2a1dzOC1QeTV1bg?oc=5",
+     "tarih": "2026-12-23T10:35:43+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "www.haberizlenim.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSnRjWHdJMURZY2xZd1IzQnNEZGg2OUxyQ0pDLVlSeUpYSVVnTkNKeGZadTkxd2NtQnRvLTl1R3h2SlFPMWZURll3LUhZRVQtZDlDZk56Sm9CUkxtUlg5dTBMSkxqbUF5bGc3WENEMkt5dzhqLUZiZHE0WXV5QmwwVmZNMVdBMDdGUDN5algyc0NYWVVIakcxVjV2YUhNMXhZcEthaUs4b2E?oc=5",
+     "tarih": "2026-12-23T10:40:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Son Mühür Haber",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1YtU2NNZktuclREWndSSXR0X0dkdGo1QnFJVjJZakdpWlkwalB2ZHNCZzZmalM3WnhwNDMyd2Rkai1teHRFZ0trTWZpX3NGOFpMVFI5Wjl0VTkyX1hLSXNGUlZGWk1lYjhYbnAydFRtN2JwR0FuZ3BKdVU2WS1rb3Y1MmZSWVNiS1g4VHBydEdJR2gwYzBSMjJPcDA?oc=5",
+     "tarih": "2026-12-23T10:44:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "724ege.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGMwRTV3TUp0dWhMa3lfTWFKbWctSW9RMXBLbERWeXBQTDlCLXZsWXUwZE95bC1MZzZ0VFE0WGhYclVFNHVlMzA2Vzh1R3BuTkhZeC1fU3hTQ29mdy1jN3ZOZ0VkanM0RXVSR0VYRDZiMmVfeC16V1pETzRvZWNxcnhGMldLUGFLYTVXVFc5OGcxd2N6YlJldUpZYTJwUGxIaHlfUw?oc=5",
+     "tarih": "2026-12-23T10:44:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "n24.com.tr",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2dKSW52bEhYNFZBT2sxUUMwTDV1RDVnUHJJUjAxUVo4MkZ5bXVTdVRzeEJSd21RdjdUdkllcmg1NVIxNjBUZE9xU3JRRVpVMFZrckFfc1BlUXlCWkRaaDIzdEp4ODBlcVNkNFk3UGNqMUlKVGtxb3lMT0hDeFdZMEx2TEUwUDQ4b1NjN29qSWJ5QQ?oc=5",
+     "tarih": "2026-12-23T10:55:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ege Alternatif",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaVJsQ0RqdVRmRHpBQWN1MDh2VzNaTzlHbWZKYXlydWhiaWtNcDdJWFFkeG92ZWdUYzZ0S29KVE1VbHRCVmE2SXA4MDJWZ0lGMHlkUXFyazFEaXRSVEdZeHdlcWxlQnppX0ZWdG12Yk5CaEY5Z1lkWkVMeHBnRTdNZXhSU0NtLUhK?oc=5",
+     "tarih": "2026-12-23T10:59:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Paranın Yönü",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeWVIMC0wbkhOUl9rWjdYOThpd1p4Z0RjZnFPbHpib1ZocXJNSm5kQ1laeGJia3YxdjR4VC1xckdwczRTZ3BId1cydTdSYUxQNDlJYTZubFNzV0dONVpESUdpcnozZllRUWMtNHEybW00a3N4OHJ5bXBFZXhhNURZaFdoNl9GWFFQUklTVDRZbUx2NHRkTWtPZmVpYnZvYjQ4cHhoTU81WWtiajFub1ZpWg?oc=5",
+     "tarih": "2026-12-23T11:01:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ortadoğu Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGZwc1ItamNTMk1aUHhhaFZPVXZaa1U0dHhNaVJoanRXaG55TXF2cURZUnZERUcxdmhUQkJOdnRpRVVPd1FvcVY2R2VSendJdEh1cVJtTTdCb0ZIelV4dGtuZ0h0M002ZlFsTUhOMGZHV1IwZG5ZWEw0NktxSHVCUE5kLTFLQkJ4WWQyaldQRHg0TG45NVIzQ2hzNnh1VUdwdjg4X0N1c1c5dzg4VDZUS2V3bHhzbGcyWm45YU4zdjRmSGJPYm8xbXdiN3ljUXVaZ2dN?oc=5",
+     "tarih": "2026-12-23T11:05:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Medya Gazete",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUlkMU1uUEpMcjVyb0dyRXc3eDNGclppV1JGOGVlQ1VadV9tT2w5NWNOVUFPQWt0bXRSOUNxR3JZYkVEZUd3LUo4ZGg3VnNjOHRabEdDS2ZOM1l4VkJxbzktSVVmQThXRlpqZ3J2Y1ZHNTcxTHgtMlU4X0lLbnhrLWhXMGg2UjZHU0EwZlVBRkU2eEU?oc=5",
+     "tarih": "2026-12-23T11:15:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber Sunum",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUd6VFlXbDg4VUhSRHBNd2Z2NHIzX1dVTkJuTmd5MzJZUFFoMWpQa0t6YjFNZkJjNUFHMlZvRlhQZ1p5UHNBa1k5dndSLTJxZkdkN2FhTWVIZEk2UkdPVFhlMlBOZkk2a0NKTEFUU0lPWENZckJVYmtpd3VGVWlfWjZNUzhYS051NEpUWUF0bktEcGdKdmhvdnZRWWpUYk5DSEROdEg5RQ?oc=5",
+     "tarih": "2026-12-23T11:26:21+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/23/ver1798018533/3798606/jpg/1280x720",
+   "yorum": "Koç Holding, Kingfisher plc’ye ait %50 hissesi devralarak Koçtaş’ın tamamını kontrol edeceğini duyurdu. Bu adımla Koçtaş, Türkiye’nin lider ev geliştirme perakendecisi konumunu koruyacak ve Kingfisher’ın özel markalı ürünleri satmaya devam edecek. Koç Holding CEO’su Levent Çakıroğlu, ortaklığın 25 yıldan fazla süredir başarılı olduğunu ve yeni dönemde Koçtaş’ın lider konumunu güçlendireceklerini belirtti. Kingfisher CEO’su da bu hamlenin stratejik pazar odaklı bir adım olduğunu vurguladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "52c55fc3f9dd",
+   "baslik": "Sektörel güven hizmet ve inşaatta arttı, perakendede azaldı",
+   "marka": "Gündem",
+   "kategori": "ev",
+   "oncelik": 2,
+   "tarih": "2026-12-23T07:04:19+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/sektorel-guven-hizmet-ve-insaatta-artti-perakendede-azaldi-3798586",
+     "tarih": "2026-12-23T07:04:19+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/guven-endeksi-aralikta-insaat-ve-hizmet-sektorunde-artti-perakende-ticarette-azaldi/4168057",
+     "tarih": "2026-12-23T07:25:42+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/23/ver1798009915/3798586/jpg/1280x720",
+   "yorum": "Türkiye İstatistik Kurumu, Aralık ayı Hizmet, Perakende Ticaret ve İnşaat Güven Endekslerini açıkladı. Hizmet sektöründe %0,5 artışla 110,5, perakende ticarette %4,8 düşüşle 108,2 ve inşaatta %0,5 artışla 80,6 puan elde edildi. Perakende ticaret hacmi son üç ayda %7,9 azaldı ve gelecek dönemde de %7,1 düşüş beklentisi var. Hizmet talebi %3,1 yükselirken, gelecekteki talep beklentisi %2,2 azaldı. İnşaatta siparişler %1,9 azalsa da çalışan sayısı beklentisi %2,8 artıyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "80487118f5cb",
    "baslik": "Kuveyt Türk borç yapılandırma süreçlerini devreye aldı",
@@ -2787,6 +3021,12 @@
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3lsN1pRdWdzbzByRldaRDMtNWZDdVdZZnpXaFp4OFB5MVdWZUo5ZnlwUUJKSWhxamNrM0NCbHJfLTg5RjV0QzhrUW5LZHpXNlR0UldpTjZVRjFzc0FRdVhSbEp5WWZ1OXVYdkpCQnNqZVQ0VmFDNTZxWjVIWWNtNnR0STV0RmV5c2xNdThCeDVra0hlTXVr?oc=5",
      "tarih": "2026-12-07T08:00:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Uşak Haber Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHdQZ1ZJQXM0WjVIRjRldjJiSFdaN0h2WEZJdHhjZmM4UUZEOVprWGpOTUFmYkF4MWhKMU42NjFMOGo2WHZWVExnZWpNQzRtYzJUX09PdXdaRGN3cEtFMWwxSGlNQnEtOHUtOUc4c1JmenlLQ2tlVFlHLU50LU12bG5OOXB5ZnpkZms2LTlOYm1iRS1may1nbFFib2JVZw?oc=5",
+     "tarih": "2026-12-08T09:00:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://image.dha.com.tr/i/dha/75/0x0/6b16611afc48d8fd90f7f962.jpg",
@@ -3073,56 +3313,6 @@
    ],
    "gorsel": "https://img.paratic.com/dosya/2026/12/spk-alarko-carrierda-yuzde-42-03luk-payin-devrine-onay-verdi.jpg",
    "yorum": "Sermaye Piyasası Kurulu (SPK), Carrier HVACR Investments B.V.’nin Alarko Carrier sermayesinin yüzde 42,03’üne karşılık gelen 4.539.130,25 TL nominal değerli paylarının borsa dışı satışı veya devri için Pay Satış Bilgi Formu’nu onayladı. Onay 04 Aralık 2026 tarihinde duyuruldu.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "5781930e6fcb",
-   "baslik": "Lüks mücevher devi Kering, Çin'de saf altın mücevher pazarına giriyor",
-   "marka": "Sektör: kuyum",
-   "kategori": "kuyum",
-   "oncelik": 3,
-   "tarih": "2026-12-03T10:59:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "CNBC-e",
-     "url": "https://www.cnbce.com/sirket-haberleri/luks-mucevher-devi-kering-cinde-saf-altin-mucevher-pazarina-giriyor-h43220",
-     "tarih": "2026-12-03T10:59:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.cnbce.com/2/1280/720/storage/files/images/2026/10/23/kering-stock-reuters-kiip.jpg",
-   "yorum": "Kering, mücevher markası Qeelin aracılığıyla Çin pazarına 24 ayar saf altın koleksiyonu sunmayı planlıyor. Şirket, orta vadede ülkede 30 mağaza açarak pazar payı elde etmeyi hedefliyor. Bu adım, grupun mücevher iş kolunun gelirini ikiye katlama stratejisinin bir parçası olarak değerlendiriliyor. Kering, Çin'deki 24 ayar altın mücevher pazarının %80'ini oluşturan yapıyı göz önünde bulundurarak büyüme planlarını şekillendiriyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "b85c2552f1d7",
-   "baslik": "Rehn'den bu ay için faiz artışı sinyali",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-03T08:03:10+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/rehn-den-bu-ay-icin-faiz-artisi-sinyali-3796393",
-     "tarih": "2026-12-03T08:03:10+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/ekonomi/hindistandan-beklenenden-sert-faiz-artirimi-enflasyon-kritik-siniri-asti-haberi-849858",
-     "tarih": "2026-12-04T06:12:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/03/ver1796285074/3796393/jpg/1280x720",
-   "yorum": "Finlandiya Merkez Bankası Başkanı Rehn, Kasım ayında enflasyonun yüzde 3,7 seviyesinde kalması ve Orta Doğu’daki savaşın devam etmesi nedeniyle Aralık ayında faiz artırımının gerekebileceğini belirtti. Rehn, 2027 yılı için net bir faiz yol haritası vermenin belirsizlik ortamında faydalı olmayacağını vurguladı. AMB’nin 16‑17 Aralık toplantısında üçüncü kez faiz artırımına gidileceği bekleniyor.",
    "neden": "",
    "gundem": false,
    "onem": 3,
