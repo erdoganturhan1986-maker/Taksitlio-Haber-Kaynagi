@@ -1,7 +1,101 @@
 {
- "guncelleme": "2026-12-23T23:50:27.807635+00:00",
+ "guncelleme": "2026-12-24T11:54:26.119694+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "ce26e58bcc42",
+   "baslik": "Bankacılık sektöründe son tablo belli oldu: Mevduat arttı, kredi kartı borçları azaldı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-24T11:30:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/bankacilik-sektorunde-son-tablo-belli-oldu-mevduat-artti-kredi-karti-borclari-azaldi-haberi-852100",
+     "tarih": "2026-12-24T11:30:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/09/12/00-aidatsiz-kredi-karti-var-ama-mas-yhih_cover.jpg",
+   "yorum": "Bankacılık Düzenleme ve Denetleme Kurumu'nun haftalık verilerine göre, 18 Aralık itibarıyla bankacılık sektörünün toplam kredi hacmi 29,84 trilyon TL, toplam mevduatı ise 33,35 trilyon TL olarak kaydedildi. Aynı dönemde tüketici kredileri bir haftada 12,7 milyar TL azalırken bireysel kredi kartı borçları 70,4 milyar TL geriledi. Takipteki alacakların tutarı 1,068 trilyon TL'yi aştı. Bu veriler, tüketici kredi talebindeki düşüş ve kredi kartı borçlarındaki azalışı gösteriyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "fcbb92352b9d",
+   "baslik": "Bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-24T08:08:20+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/bazi-sadakat-ve-kredi-kartlarindaki-para-puanlari-icin-son-haftaya-giriliyor/4169507",
+     "tarih": "2026-12-24T08:08:20+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/bazi-sadakat-ve-kredi-kartlarindaki-para-puanlari-icin-son-haftaya-giriliyor-3937518",
+     "tarih": "2026-12-24T10:58:55+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_6bf1faa627ca61945595754b7cacaf38.jpg",
+   "yorum": "Bazı sadakat ve kredi kartı programlarında puanların kullanılabileceği son hafta başladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "8161cedfb8a9",
+   "baslik": "TÜRİB'de elektronik çerçeve sözleşme oluşturma şartları iki yıl uzatıldı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-24T06:19:22+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/turibde-elektronik-cerceve-sozlesme-olusturma-sartlari-iki-yil-uzatildi/4169332",
+     "tarih": "2026-12-24T06:19:22+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/24/thumbs_b_c_5f48acb74dc769de906b29999518bf60.jpg",
+   "yorum": "TÜRİB, elektronik çerçeve sözleşmesi oluşturma şartlarını iki yıl daha uzattı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "e578235ef90b",
+   "baslik": "Mobilya İhraç Etmekten, Mobilya Mağaza Markası İhraç Etmeye…",
+   "marka": "Sektör: mobilya",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-12-24T05:48:30+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Para Dergi",
+     "url": "https://www.paradergi.com.tr/girisimcilik/2026/12/24/mobilya-ihrac-etmekten-mobilya-magaza-markasi-ihrac-etmeye",
+     "tarih": "2026-12-24T05:48:30+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://ia.tmgrup.com.tr/c92c6f/1200/675/0/0/1920/1080?u=https://i.tmgrup.com.tr/prdrg/2026/12/24/ozhan-erem-manset-1798091293178.png",
+   "yorum": "Para Dergi'de yayımlanan haberde, dünya mobilya pazarının 440 milyar doların üzerine çıktığı ve Türkiye'nin 2025 yılı ahşap mobilya ihracatının yaklaşık 4,6 milyar dolar olduğu belirtiliyor. Raporda, üretim gücünün yanı sıra satış kanallarının mülkiyetinin de ekonomik değer yaratmada önemli olduğu vurgulanıyor. Türkiye'nin kendi mağaza markalarını uluslararası alanda tanıtması, IKEA ve JYSK gibi franchise modellerinden örnekler verilerek büyüme fırsatı olarak sunuluyor. CSIL'in 2026‑2027 raporu, franchising gelirlerinin ve marka genişlemesinin sektöre katkısını detaylandırıyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "d95c8a47102b",
    "baslik": "POS cihazı satın almaya son",
@@ -78,6 +172,36 @@
      "ad": "Afyon Türkeli Gazetesi",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDhkTmZHcDQ0TkhJWkdGanRjUkJ1dkRhdzNjNVhhZjgyY2dFZWt6MVNRZkhqbXc2Z1VnSnVleC1xZk5DTk1NWllVdGVSdWZBLTZqRzU1QzRvWURCclZrd2hHdVFRQldkWUxWeWdWek9qU1c0ZFZodUFlcHhlQ0JPTVNZcG82My0wZExFVWxEMTVzcXpiYXlxUV8xSFBQTEx6MVlKNlExVUJGN2xkV0VHUUx5YkJ6NEFEeFB1R25JV0QzYVhjT1pJaUdqYUoxZlk1V3R0M3AyRQ?oc=5",
      "tarih": "2026-12-23T23:07:04+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Akit Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzR0cTI2eXYxWEFUNG14ajM0YVVENzMweF9JdlNKdzhTd3dIR3dSQU5wN0d2N2RpamZLeDdzSDg5ZTUwUWN5S2FjNzlNWXpRdXVWdEhYaWhHSTFUWEl3U0p1WUYxMnBHRkNoYlh0QWtURXp6c3Y3NEZKX1pGcnByUEdyVTZnRWNlSE5aNmE4eEdYS2FaeU16T25ITlpJQTRRZkHSAaQBQVVfeXFMTmNEZGc0S2FGaEQtbmFMT3phUF90S1NBNnY3Yl9HSjBxUTJwOTJQZUJMNm1TbC1JNjJGV293TjFOSDFGcG5Xb0dZVjNHemxYOEJWRWt1SzVVeFBHczU3RnlDb0xJanE1YlpuTjdGdWh4N1gxY3pqbjNOQXpkckVnaDdiQ3B5aVd0NDU3eElLVkprbFJPYmh2VmNfWnhLTklTNlF1Z2E?oc=5",
+     "tarih": "2026-12-21T16:26:49+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Türkiye'de İş Dünyası",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdkRvSEY3UE9KTjZpMDBWOUJtUGJXVlhFSTFWQjUzNlhUYUNYc2Y2bDY4WDY2X0J1alJFcjFmaFRBRmgtV0RZOHlEUmRYV3NQT0owLWFjdUwyOXZyYmlRQ3gxb19pVlloY1NfQmpHd0l0eGlzd3dOZ3pOWHltWjU5RWVjeldXSmx3bGFoM0Y4OHRHQ1lDczJtMnByNDlwUzF2cmRZVS0xWjlrMEpaM0E?oc=5",
+     "tarih": "2026-12-24T01:44:52+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Türkinform",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQejhIQmRZY0Q3dVpLMGFxbUJ1WkdFLVRwZ09NU1A1TFVvOW8zcFFQQWk4M25qRDN4NW55Y1RnaE1qdEZuaF9HdU5ycl9NcjJDVW5VSi1ZU2MtNEdMQi12ZEx1ZGZSWjRad3dyQjhPVW9ZdlhOSlBpa0xiV2FxS2dhaWw1c2VfZElhMlpHNmhSbTNGZkNqaHpzcTRVY2hiQ1ZI?oc=5",
+     "tarih": "2026-12-24T03:38:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Hisse.net",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd0s5VEtTSkxNVGJyUkJab25UZDhwdWhWdEtLazluTVE4THk1Y3pZdGNUTFBmSk5xSERORldjR0J1UTlKUF9nNEgyUG9YWjBIZFNzQmFBNEtBV09ZZzNvNS1LZnVrSV9uQVlablRoT3BqQ0dYMGF0a0FZblFfM1o5WGtxWFZaRjdRZlhjR1QyYjYyMzRPZVVSVWhyZV9oZ9IBowFBVV95cUxQQloyVDFTMzA3T2Y4Nm1sbWc2blhzZVR4dW9LUS1fZFpTZHpSLS00Y0tvdFlYUEc0TEo1dl9FckFBaUE1RmF6V1ltazBmZWswTnU1MnN6R2x3MHN2dUw0SnptWVFiWFBsMUQwVkFSS29MdWkyZGRpLTlsQ0huLWVuYkNFdVVWZVpVMWpNdm1WNXM3Skl0Zl9mZWRod0JUN2o1TGdZ?oc=5",
+     "tarih": "2026-12-24T04:48:24+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "MarineDeal News",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmJQbm5IUGlabDNTQWJlUmN0TEdUQmtvU0JTSjd3akJmTEppd0t6WEZhR1RhX1l4RURIX3I1Wmo0UUlHVlF5a2Itd0I1VEZxUTBEaHU1QjkxQXgxWDBMYllxVzBfZDhiOGF3T1BvYzhfS3EteXdKWk1iUGpfcVJiaXpvdmc1UlppOXNwSkgwRQ?oc=5",
+     "tarih": "2026-12-24T05:59:44+00:00",
      "guvenilir": false
     }
    ],
@@ -413,6 +537,292 @@
    ],
    "gorsel": "https://geoim.bloomberght.com/l/2026/12/23/ver1798018533/3798606/jpg/1280x720",
    "yorum": "Koç Holding, Kingfisher plc’ye ait %50 hissesi devralarak Koçtaş’ın tamamını kontrol edeceğini duyurdu. Bu adımla Koçtaş, Türkiye’nin lider ev geliştirme perakendecisi konumunu koruyacak ve Kingfisher’ın özel markalı ürünleri satmaya devam edecek. Koç Holding CEO’su Levent Çakıroğlu, ortaklığın 25 yıldan fazla süredir başarılı olduğunu ve yeni dönemde Koçtaş’ın lider konumunu güçlendireceklerini belirtti. Kingfisher CEO’su da bu hamlenin stratejik pazar odaklı bir adım olduğunu vurguladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "1ddd8fa5bacb",
+   "baslik": "Koç Holding, Koçtaş’taki payını yüzde 100’e çıkarıyor",
+   "marka": "Koçtaş",
+   "kategori": "ev",
+   "oncelik": 2,
+   "tarih": "2026-12-23T09:26:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWhRWFAwZmppd0lwWnAxY2JNUmlpRjl4R25iOVNYc1pGYzVpdlhJcHdqZmc0RTV5WUpqZGtNWllmYTJFWWtnYU9uMFMzSUZfOFd0R2VIWjltLVZTejNQWTgtVy1nU09KcEk5Vm05b00wbXZIZThJWE9YdmJXYjNrZ1VXNjJoaTVKeWlWRVRKWC04WnJfUllneXlyWVRLY2w0VV9UdC1paUF5RFc3RUdR?oc=5",
+     "tarih": "2026-12-23T09:26:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/koc-holding-koctas-taki-payini-yuzde-100-e-cikariyor-3937222",
+     "tarih": "2026-12-23T09:36:42+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "CNBC-e",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeThkdkRGTzVFM0JySlRFb3p1bVd1OUxRRkx6Y3BLOGVFMVFVd0VvVk5rUk5VTEhaWmZnMGh4V05tdVVRUzRjNUw3STVzak5kZThpa1BWNFQwSEkwX1hycDBESzJfM29VaWo2R25oZG1YdUhYTjRpY2dHcmtNc3BGaWlQbm93T2c0dF95a1ZtaG9kVVhpU1p5SjJvc1RINWRYWjhMT1hPR01RSXlCU0V3T2JKNA?oc=5",
+     "tarih": "2026-12-23T09:47:25+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcFE2clFUbDc5cnV6S2tsR3BQQ2E4LUMtY08tQktFZU9nVE9UbENsdngwVHM5LTNBOFNSb05Ndi1mWFB5NGI1bUctS2xnc0Q5cTJLUmVXeUZYbHdZZkhpS2NhczJKanZGSUZ5Y1hINE1uVUFMZHNZOFhIRTExMWl0QzdMNWJYNzNPOFVCMkEtV01DUEpqY1ZLWUpiUnhwUUcyQmo0UmxwRFZpc29oelE?oc=5",
+     "tarih": "2026-12-23T10:17:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Sözcü Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObElld01HelBKeE43TGUxXzUwcGNkU0k1RVVfSmxOUndUVFZ2WDkwSE9POFA4ZVFPSWZOdkMtNGR0dXVaWml4WTRpUjMzRnZfVnhtQXhhMEhjY1pxQktHVVlsVlA0b2pzaFZnbGVvNHp6S2JoSFk2dGxMMFNpaWlBaHNScnI5SXVWWjV5eGNnYThBcDRfS2NBYUpOcTZjN3FNMnFBZGt3NzdaazhLQi00?oc=5",
+     "tarih": "2026-12-23T10:48:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Paratic Haber",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWUcxZ2NfNHZCVFMzV0lKTUVfRzB6cGozRDJOS1JoekhZYUdfSXlpVGJDRXJjVm1GWHYwOVkteDFqQ3ZBOUd2eHZnQ080aENYYlQ0SjN6dzNIM2x5aS16cC1WYmllWVVrNmpnZ0xrWnNibXdac2NNdjJWTmFfVHRQU2tXUUhPQU9UNzNaU3pCN3JKN0dWWURtZA?oc=5",
+     "tarih": "2026-12-23T11:20:44+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Haber Global",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnZVNkpSQnlCT1FRdUhMcW9vaE9xOGFhTEJDUVlZYkRtY0M1Z1Mwa1hHZVEyTXo0VlJGbkRUVnRXY3l5Z29VakxMNTFOLVJsc2M0czQ1RW5KNmFsMXUxa1pxSW5sRGZ5eHI4ZHNFOHdFUng3RWw4MjMwQktyT05tYW1mRERxUQ?oc=5",
+     "tarih": "2026-12-23T09:32:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPekJUOVpnUkI0dGZMczZnVnZKTklaN0lCb2ZDNTRhb3gtcTlqQUstMlotenhJUllodFdQZlZYQzZ1MmpuWmUweVZMU0FjVms0dEV6ODZuX1F3V0VTN2FvS0tCUGF3b1hfTHg3cWNwRTMzUGp4QWI3NE8wcUdQLTBVSFhONWZxX3Y4akJJeDZYSQ?oc=5",
+     "tarih": "2026-12-23T09:36:12+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Radyo Durak 92.0",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0x4Q0NrYTJOdXYtSjVWS0ZZUjd1YmlIVFBQdU1zVklGMnUzM2xSSG9tU2Vab0lnV0dBNGRwcTdDNzVqMVl6OHpYdjA4SDJOQVQwbUx6YjlOc0VlU3FYeVdodnQ2R3hOYTlqeVRJdjhnWmpoY2dEMk83SzIwaW1lcEhOQmZ2cDZPVng1Yw?oc=5",
+     "tarih": "2026-12-23T09:36:42+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Borsamatik",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDdhZmd5M2VFOVRkcWMyOGFEZGh2amV1Z05jMUNtUHFDQmVrRzBJQ2FIUm1QOW5FYWJSYnNRREtnbzdnRGZ5U0prSDJkam5DR3U5WUpuMlo2dnliSWMwSllfLWF2Nlg1S1VySnJiUFAtMkJoZC05TE9uYnh3c0VvbmF0ZVVLZUplMmd3?oc=5",
+     "tarih": "2026-12-23T09:42:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HSk9EY0lPZzktMDBTZzA4eFJVcGVnUk1uaHhzY0hEZ0piaTJCTTdIOUs1WjJLdVJKRnRUUk05VVBjWGN6OTh4czIzRWhBbG0wejU0MXhYelFBQ3E3cTZSdFI2bzAzMXhTd2x5U0FYYzdxU3FjWkkxcFVOb1A?oc=5",
+     "tarih": "2026-12-23T09:45:30+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJS2IxVmFYeF9rZU1Qd29qekZUSS1kX0YxeHNwNWI1cHRUUlFvcHdycy1VTW12b0RHZjE5YzlLeW5mYVdVd09ON2g4cGU5Qk1BbnlYekxVMGFGRUVjdV9FeGhFemNmUkVXSEQ2dDJzY3ltMHprUXFuYQ?oc=5",
+     "tarih": "2026-12-23T09:46:08+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Birlik",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWhDZTctbjh4Xy0wVHlRd1lGYk13dWY4NUk2QXZrZmFrQk5LRWdTZ09YNkpZSVpyb3FoX0c1Q1p6NWdsTGRySUs0UDZwa3lFbkJONEVhdnk2M0h2NUV3NHVwVXNDVDhhNTQ1WUVTTUl4M2FVYnAxeFFtZzB3eHJLTzhfOWphSHdPUFZEei1FX2ktMW9QSTV3WHZ4VQ?oc=5",
+     "tarih": "2026-12-23T09:49:15+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0RCNlQ0NGxBNVpPQmRKZVBqOFlVZ1FvODY5amYtT3hGVjBOMi1PTmNLd0Q5Tmhpa2hQR0ZuaHhfZVZVVmxXQy00SnNpbDBtSUJfWEk0RzMtMTM0UDE3TFYtWXQzNFJmV1RNY2Uzd3VRckJNQXV5QXF6c1FfN2NqMXBtRjF3UDdlSmlYZGFXbk1HeUU?oc=5",
+     "tarih": "2026-12-23T09:55:13+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "12punto",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVRvNkFsU2ZIU1ktQ3RsTHBYX2NYTU9XMEJmaVhLdkw2U0FzeDN6SGdXMl9FNGJuNjg1N2N3cjFDM0Z2SG9wa1R4cmFVaEFZYWVtMVo4SnlMODZuU2xVX25JVE5vTUlJMUdkT3picTk3WVJxYm0wSUhqVzNfUWdldDM1bmZ0Q2JwT1czZmd2TGdCbGhUSkh6R1VZdDhubHcwNkVLZUVEb2pWRTZYWGc?oc=5",
+     "tarih": "2026-12-23T09:56:49+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber Ege",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWtWZV9PMHpNLTZ5QmlNczNuMkJ0VHFWZHNmQ1lfT01Ka1Y5a1FIVHhGbjE4dC0ybl9ackhfbFlWcmc0RHhwY2ZWZDMxb3lOUzlrdzZMcVN6Ykl4bENTbEw0VnBkdHN5aVFBU1VBTUhXTXhId1g3TjluckdNa0V6MklBMGRRWmNENG85UUo2b1A?oc=5",
+     "tarih": "2026-12-23T10:12:15+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Sanayi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0I4WllWbUR4MHRDRmg2aTRDSFk4SnJXRXNnVzl1SjkxRHBpVllPWVVabzhMaUc1TWFOdXJQYUppRy03eXk5TmJBRk5tNC1oT2lyVWo4S3VqMjZpV0hHSWZoS3hIV0NYcExvS0ZILU5FUmlkUjd2YjZHWUlYSF9MY0ZpWkw2c296OVdNVTVmYVR6WnRuWnBrSFlnLWVKM2g2XzU5N2JxdzA3WkZhaFdvOQ?oc=5",
+     "tarih": "2026-12-23T10:26:28+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Borsa Gundem",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45dkpBSmRsNWo1cnZrV0VMVWZFbU13eEpQOTN1VFVVMFg2R0pneXhlYThXRHJRNzVncDdERUtWX21GVjdGSTJtbTBWY0hlNUQzYnEwZUtTRnlOTGxmSkJiQjdrc2VOWHhsdTBOSDY0NDZJUWFjNUVZdEJUQkc?oc=5",
+     "tarih": "2026-12-23T10:27:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Pusula Haber",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSDdjTW0yOFM5LWkzY3QyemwzOWh4LVhJWTJDcUFiOFV1QWYySjlZUEJkczJrLU1pQVFIcnN4UzY5UlNCTVAzYUY2MFBobGZ2ZDFzYWZOd1NGYlZEb1FPYklyQWJXbzlCR0ZXZV85ZFdRWE5SQkN3TEJ3clBJNlQzVHdvY0d3OGVPbHVpVXZJVnN0ZktiUjhIUU8zUGM2R0JaVnYzQVV6anRCRFpKc3UtSHV2a1dzOC1QeTV1bg?oc=5",
+     "tarih": "2026-12-23T10:35:43+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberizlenim",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSnRjWHdJMURZY2xZd1IzQnNEZGg2OUxyQ0pDLVlSeUpYSVVnTkNKeGZadTkxd2NtQnRvLTl1R3h2SlFPMWZURll3LUhZRVQtZDlDZk56Sm9CUkxtUlg5dTBMSkxqbUF5bGc3WENEMkt5dzhqLUZiZHE0WXV5QmwwVmZNMVdBMDdGUDN5algyc0NYWVVIakcxVjV2YUhNMXhZcEthaUs4b2E?oc=5",
+     "tarih": "2026-12-23T10:40:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Doviz.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUi1QUlAwaXpJd3ZRU2c5ZHlLZVlydWdvQi1SMWRBQ2haQUZlZEVrSTdHYllNQjVDNW9wUnRSeURldjVZaUM2VnJOdTFzTWZGSmZEOWdoODI3S2MzY01aZFlDejlJSDlySmE0aDlRckVnVnNpbjBMMlhGdk5JOERXRWhiaUxPbVBYSXA2czN1a2FmV1E4SVR3?oc=5",
+     "tarih": "2026-12-23T10:41:02+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Son Mühür Haber",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1YtU2NNZktuclREWndSSXR0X0dkdGo1QnFJVjJZakdpWlkwalB2ZHNCZzZmalM3WnhwNDMyd2Rkai1teHRFZ0trTWZpX3NGOFpMVFI5Wjl0VTkyX1hLSXNGUlZGWk1lYjhYbnAydFRtN2JwR0FuZ3BKdVU2WS1rb3Y1MmZSWVNiS1g4VHBydEdJR2gwYzBSMjJPcDA?oc=5",
+     "tarih": "2026-12-23T10:44:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "724ege.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGMwRTV3TUp0dWhMa3lfTWFKbWctSW9RMXBLbERWeXBQTDlCLXZsWXUwZE95bC1MZzZ0VFE0WGhYclVFNHVlMzA2Vzh1R3BuTkhZeC1fU3hTQ29mdy1jN3ZOZ0VkanM0RXVSR0VYRDZiMmVfeC16V1pETzRvZWNxcnhGMldLUGFLYTVXVFc5OGcxd2N6YlJldUpZYTJwUGxIaHlfUw?oc=5",
+     "tarih": "2026-12-23T10:44:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ege Alternatif",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaVJsQ0RqdVRmRHpBQWN1MDh2VzNaTzlHbWZKYXlydWhiaWtNcDdJWFFkeG92ZWdUYzZ0S29KVE1VbHRCVmE2SXA4MDJWZ0lGMHlkUXFyazFEaXRSVEdZeHdlcWxlQnppX0ZWdG12Yk5CaEY5Z1lkWkVMeHBnRTdNZXhSU0NtLUhK?oc=5",
+     "tarih": "2026-12-23T10:59:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Paranın Yönü",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeWVIMC0wbkhOUl9rWjdYOThpd1p4Z0RjZnFPbHpib1ZocXJNSm5kQ1laeGJia3YxdjR4VC1xckdwczRTZ3BId1cydTdSYUxQNDlJYTZubFNzV0dONVpESUdpcnozZllRUWMtNHEybW00a3N4OHJ5bXBFZXhhNURZaFdoNl9GWFFQUklTVDRZbUx2NHRkTWtPZmVpYnZvYjQ4cHhoTU81WWtiajFub1ZpWg?oc=5",
+     "tarih": "2026-12-23T11:01:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ortadoğu Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGZwc1ItamNTMk1aUHhhaFZPVXZaa1U0dHhNaVJoanRXaG55TXF2cURZUnZERUcxdmhUQkJOdnRpRVVPd1FvcVY2R2VSendJdEh1cVJtTTdCb0ZIelV4dGtuZ0h0M002ZlFsTUhOMGZHV1IwZG5ZWEw0NktxSHVCUE5kLTFLQkJ4WWQyaldQRHg0TG45NVIzQ2hzNnh1VUdwdjg4X0N1c1c5dzg4VDZUS2V3bHhzbGcyWm45YU4zdjRmSGJPYm8xbXdiN3ljUXVaZ2dN?oc=5",
+     "tarih": "2026-12-23T11:05:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Hisse.net",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaVNJY2tPclN4RmdhaDFlNi1sSDJuT05oTVFmWVppOVZaSi0tRzJsRFhVZldReUNHdElhTHdYeHlpR1NxRUF1RTlxV2JpRF9sYUNnR3JPSXpNZjJyRjB2X2NsRU0weVZ6eldteW85MjFndnFmZ3Jwc1ZLTFcyWVlPSllKLW9neG5mVTJwRU1jSzJoa1NYb0RKNFVUcWJoRXNNb1JRTTRQbk1KcGvSAbABQVVfeXFMT3dZejVnWlYwZFNOV01Zek9UdHNEckhtUFpKaVVLUjAwellPaUhuWUxSbC1IellFWEg1SklQaDlDc0tMYjFmQUUtb09KWm05LUJYc3Z3QXFJZVpsM1NRbzNJNVFKYmhWTjl1dXZSVHlBbE1ZWDBBb3lzcHA1Wm9MZ1J2NDEySDkyWkx2ZThjYktQMGlmbHhwNkwzTGlLZE1HMThVOXJCbjRyVGM3WEJzUko?oc=5",
+     "tarih": "2026-12-23T11:12:48+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Medya Gazete",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUlkMU1uUEpMcjVyb0dyRXc3eDNGclppV1JGOGVlQ1VadV9tT2w5NWNOVUFPQWt0bXRSOUNxR3JZYkVEZUd3LUo4ZGg3VnNjOHRabEdDS2ZOM1l4VkJxbzktSVVmQThXRlpqZ3J2Y1ZHNTcxTHgtMlU4X0lLbnhrLWhXMGg2UjZHU0EwZlVBRkU2eEU?oc=5",
+     "tarih": "2026-12-23T11:15:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber Sunum",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUd6VFlXbDg4VUhSRHBNd2Z2NHIzX1dVTkJuTmd5MzJZUFFoMWpQa0t6YjFNZkJjNUFHMlZvRlhQZ1p5UHNBa1k5dndSLTJxZkdkN2FhTWVIZEk2UkdPVFhlMlBOZkk2a0NKTEFUU0lPWENZckJVYmtpd3VGVWlfWjZNUzhYS051NEpUWUF0bktEcGdKdmhvdnZRWWpUYk5DSEROdEg5RQ?oc=5",
+     "tarih": "2026-12-23T11:26:21+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "MediaCat",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93T1hldzBodFpjSEJWcXBBaW85bWxtdFNOcDRWYW8xT0d5V3I3ZW9iRF9mcVB1S2RQcXZKRVhaZTRwMzhiUnl2Qlh5MlpzS3I0eWtjcXZ2NEthX1BNSG5tdTJKQVphX1BYVHpXV05lZ2NkdThZYVpMNmNYVVPSAYQBQVVfeXFMT3lDVEN2bmFaWjV6MFNlbnJfandvaEswczRjbnQwdFNwNExoMnU3NmZIRjhIR3ZMNTZxS3Q5VUdLQTdaQmxTZzFvWmRuRTBMNF9SLWNEYTFsdVJGQmxWc2VwMUpmbFVyM1RQRjZ0b0Q3WmxaNmtRbE15TGRWQTNfRWdObjBp?oc=5",
+     "tarih": "2026-12-23T11:26:37+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Notbir",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3JLUElNVW5ueUMzZzRvcDZPdkxOZlJQX0JRMlNQb09aXzJmQjhnNDNhdENJQ1d6YWpETHVkeVdwRWVsRHBMcVhVaXhTSUxyeVpnWlVuNzhyZjd1SlZqeTg1ejNPak5ySDhCLWhDcEk3YVNJT1BPc1pmTjZRc0t6cGw3b3VVczN3enN0T3JXNVVQLTJxanhNNEhzU3FfelNRYWVDMl9IUQ?oc=5",
+     "tarih": "2026-12-23T11:47:05+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "www.babaocagi.com.tr",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTlJXzRhMzhvUmtjaC0yUWptU2FHdTZ0RmRQazM5VzVscXVDXzZZSXBkOUtneWxvSnVPZjRxRE1tVXVNXzZxNl9RLWdGYUtlZ0NyYWt6RHdtOTdTbjZpenE4TmNvaWU2eVRUZGhRRmpIMWQxLVA2bG4wNmZVRklNRzVuM0NzR1IwR01PNXZfVkpXeVU1Ri12RjNNTWhQN1lxcUxQUQ?oc=5",
+     "tarih": "2026-12-23T12:01:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Türkiye'de İş Dünyası",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGxKMkRWMW1CaFBPTTNPOG95MDE0V2s3aGNzUENlcGhHbE9hUDdHN250eEJMOVpQanpDc1d6S2l1UkRQWlJRSm9DdE82T194YlN4a253WHgxcThZNW5aYzc1eUpvT3htSUZjeUs0OWpVdDhWbVotcG9DSDlCSTRXVUF1V1UzRjBpLThPcWQxSVg3YnZJZGZGTVVvQlJnZFZPZkcw?oc=5",
+     "tarih": "2026-12-23T12:20:12+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Türkinform",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWpUbkVVRWdyaXVJWHVfOVRMSFpSS09jQ2swN0JCdFp3SnRHdmF5VkduQmotOGVmRmhlVHcwSW53OTZRRk9GR2xiaVU0ZHhDTldrTm16UmJLVVFvREQ2X0NXREpXc3RKcEdUN3ZqZ1FwcHExTFdCUnJ6ZmlGc1NmUmVVc1Z6X3gzZGluclV3?oc=5",
+     "tarih": "2026-12-23T12:23:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "GZT",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdHlLd3AwLVVqRmYzby1aa051OUdMT2M2cGxtbm00NU03bU1HbkJPYmVyeEg2NG9DT2tmcFYteFJXR0ExbkFLbXdoc0JmNjc1Z1ZuWi1palVrSE5RWV95NDhRLUJUSkJqVWNDUUZTbzFCLURubE81ZXBmeDRRTlUtNU1ueTNuME9YcUNDcWI1QUZqNFJWbFdJSTN4NUdVLU9zaTA2LUdlQnF1eFdMX1J5N2t0MTZyYnlJdXZxdHFn?oc=5",
+     "tarih": "2026-12-23T12:32:05+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Forbes Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGJ6WW80ZlJQMVhtNjA5X1dsb05aMk5XNGM2cE0ySDhhbVRZQUVseXdJOHV0MktIQXdvRG1iUWFicmJGLWZYbmIybFZYSWl4OWJ6a2cyQ182TmtsODBGUWwzSktTWDN3Uk1kZWN1UFBLanBUUkVMMGdWUUNZTDVFNURNOG5rRG8?oc=5",
+     "tarih": "2026-12-23T12:53:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ekonomi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2Y1aGFDZ1dMVjliYXEtOUhIMGZwQWZfdk9fU3ZDLXlyVndHN2lPUVMzYS01NFd3RXM2N3hNeDZETS1OM3BzNmY0YzluX3VLSUt4VFJDLWNPUUNfaUo4QVplX1Q3NWp4MjF3M1B2VjBrTThQSjVHSGt1M1o4c0E2YnR4WUk2akplN1dsa255SjZrUlQyMmJxQ3ZwQQ?oc=5",
+     "tarih": "2026-12-23T13:47:45+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "ABC Haber",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd01tdzdrWDlSSU1kU01YVDVfOHFzX2doRVByc0JTMjRMVWJYNXBiUWItaDQtcUQwX0h0dVV5WUxpMGUzN2tqY2JUTjRNNmRGdDdoaE9LZlBnWVpxRTZHZkZsV1IwSjZqbEJ2ZFFtMGJiX3Q2THU3ZmtCQlpCRlhIamRpSE15QUlnNnc?oc=5",
+     "tarih": "2026-12-23T13:51:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberci TV",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTBPLUtCTTFhRkxqLUlNYmlUYjUyOVZxMWxJZVRYRW10SzFxZzdyQm9ZWWJGM08zSkE3SndYVXpzM25PSXphSlNVTUU5cmNyWGdrM1FkelM1VUZ5RU9IcjVFZjAtc0VuTE1KVmp0a1dfa3F6bnNOSkIyc0UzMmtVMTg0OUZHejFlcUhrZjdn?oc=5",
+     "tarih": "2026-12-23T16:32:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Milli Gazete",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2wzYmhEWDhmTXJXZnlONWdYZ1FtbHVTMFgxcnVqOHlrSUFzWDk0cDI5N2otVVdMVDFnWjFwYk9GMEhjLUF2Tm0yODVSOFJ6a0lUU3dNcTl6anlIdXlkS2pmVG1GcnduaVU5SFpNT0EzODZLZmdjT2ZsR0xNV0x3em1LSUlPTXA0SDhkb3ZKaDdFbHBsaFpyeFJORWJrLXloRGE4M2JTbTlXYTVVUGtkczEwTTRxYS1fcmtfUFllQ1lXcU5lS2c?oc=5",
+     "tarih": "2026-12-23T18:49:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "N24",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2dKSW52bEhYNFZBT2sxUUMwTDV1RDVnUHJJUjAxUVo4MkZ5bXVTdVRzeEJSd21RdjdUdkllcmg1NVIxNjBUZE9xU3JRRVpVMFZrckFfc1BlUXlCWkRaaDIzdEp4ODBlcVNkNFk3UGNqMUlKVGtxb3lMT0hDeFdZMEx2TEUwUDQ4b1NjN29qSWJ5QQ?oc=5",
+     "tarih": "2026-12-23T23:10:51+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeniçağ Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZTdfdFQyY0xIRXozbkZjeW9pUTktam1ILWhsRG1Va0tNWTBDaUhya3NSeFV1VGxCYXp6cmtTRkd1d2VfTDNFM3o2TUpIYy1oaGhqaF9nVW5rcFAwWVZDQTJEVEpIN0dQSndwYzdaSERyTUpIdUJ3LWR1WE1CZ2dlM2pxQ0xjeGNCUXFVT1V4MUo4Q1hBSFBqekJNbmxrTUZCSFJzX2dHclpQV2ZmSFR6WTFYWQ?oc=5",
+     "tarih": "2026-12-24T07:13:17+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Banka Dünyası",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSYmVlejhMTndGSnJYay1JaG5Gay1XMEs3UGp4OWpGQmFSZGhxQVZGZzZQNTdPUnVvOVVram11aGFVbWJIdllIY1NKaWlOd1JTT1dMSzZocFF2WmRpX1pwSEpVUHBmMUVRVG02cDhQRE4xeW9pX0E?oc=5",
+     "tarih": "2026-12-24T07:22:01+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ajansgiller",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iNFZCMkJGdTQzRWVZa3FhRFg3UU93RXJJVG95REdGd1lBV0RmT1ptczUxR3VVUHZEWUtsMUlGMm90OFVER09LTjNKdUZtSlpIaHY1YV91aUQxTm5aanR0Y0FHcGR4YVcyMnprd09hU28?oc=5",
+     "tarih": "2026-12-24T07:22:41+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Nefes Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGRqQy1pUmRTR2N4N21pWVNOTDI1alJWWENRVUl0bXlvMzVWOXQ3MG9McTBBNFR0UlEyaUdjckZwaDVrZ1VmT1ZLeWVvbjlFY2czbHVyRlFKSWNzOVRLTVBSNktmLXZPOWZZUUZxdU5rOW9NOUtHMkxTU3Y0a0xCSzFJSU5OYjZJYU9LMFBMWEt2U1A4?oc=5",
+     "tarih": "2026-12-24T11:35:40+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://im.haberturk.com/l/2026/12/23/ver1798018574/3937222/jpg/1920x1080",
+   "yorum": "Koç Holding, Kingfisher plc'ye ait yüzde 50 hisseyi devralarak Koçtaş'ın tüm hisselerini elde etti ve %100 mülkiyetine ulaştı. Koç Holding CEO'su Levent Çakıroğlu, bu adımın Koçtaş'ı Türkiye'nin lider ev geliştirme perakendecisi konumuna taşıyacağını belirtti. Kingfisher CEO'su Thierry Garnier ise ortaklığın 25 yıldan fazla süredir devam ettiğini ve yeni yapılandırmanın her iki taraf için stratejik fayda sağlayacağını vurguladı. Koçtaş, Kingfisher'ın özel markalı ürünlerini satmaya devam edecek ve çok kanallı perakende stratejisini güçlendirecek.",
    "neden": "",
    "gundem": false,
    "onem": 4,
@@ -1150,6 +1560,12 @@
      "ad": "SacitAslan.com",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDRHLXRKOWtCaEVvMFE3b25POE45NVV4QkRVTWVmLWdFTDVrZVJ3NEt5V04xOTFlYWZRMkpZVDRGYWJWdk5PbVM4R05UREN4SUcxVHZibjFsZGQxWnlRdFNhcldSX2kzVEl6R0Q5OTY3LTRzZmJFQVFPTndGU3NCRUx4X3BkNjNHdnBvUDZuYXh3ZVpkMXUxVDBveG1QdEV4cDFUbklB0gGrAUFVX3lxTE1IeWJmcDFyT0J0Wmt5dTlIOWNnZ1k0dUx0WmJGck1rU0dzekpfc2lvQV8zRDh3UldQLWZqUlVneGM2VVJveVZZUzEzZFFwdHhEdWZJWTZPbWxGR1ZpVmFpYXQ1X1VFTE4xckx1aVFlQl95S09LLWREZWpWZDBRZGszZlY0T3ZIZUZ1Tm5YM0h5dG1BeUcxdm4tSkZMWU85dkJYWmZsMWRObFFqMA?oc=5",
      "tarih": "2026-12-17T14:30:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Konya Şehir Haberleri",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUngxejJxbF9lUkJmckNjUlk1Z1htNDZmV24wZkFhTkxvQU9DVE9HUXlQbmlncjNJdi1nNllIOU5oYTlDVnpGczBRTzJET0QtTUZPVy0wSlo3aG5VN01wVERpZzNfdUF5bUJ5NzY1dFdWNTdIR0Jwd3FOeF9rbXI2SW5SaGhLNkJEeEVDbXN1WHVFbDJhNzlKcHFWQ0F0MEpEOUh2VzNYZnpScWvSAbABQVVfeXFMUF9YVzZYRGhzMGFvbzRsQWRUUHRyaFRDUGRkMWdpYUR0Y1JQRzUxOEdlNVhJdEFiTTZjd1NwYzZ6dTVvVlppZHZZMjNFR0E4UUZseEhaTV8yS1RnSDYwbzQtY0pCQ01BYlkzS3pFX1Bod3pKZzBRZmE3QXdzNTNJYnBNNG16X1pZT1J2Y095cUhtZkp4d2FPMkFLWll5aVhtSzBvaF9IVExZMlhqMVdTZkM?oc=5",
+     "tarih": "2026-12-17T08:00:35+00:00",
      "guvenilir": false
     }
    ],
@@ -3442,62 +3858,6 @@
    "neden": "",
    "gundem": true,
    "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "6380fbc93cef",
-   "baslik": "Bireysel kredi kartı büyümesinde sert fren",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-04T07:53:43+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/bireysel-kredi-karti-buyumesinde-sert-fren-3796553",
-     "tarih": "2026-12-04T07:53:43+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/04/ver1796373186/3796553/jpg/1280x720",
-   "yorum": "BDDK ve MacroHub verilerine göre bireysel kredi kartı bakiyelerindeki büyüme, Eylül sonrasında belirgin bir yavaşlama gösterdi. Ekimde %45,7 olan yıllık büyüme hızı, Kasımda %36,7’ye geriledi. Daha önce 2025'in Haziran‑Temmuz döneminde %77,1 ve 2026 Mart’ta %59,2 gibi yüksek seviyelere ulaşmıştı. Son haftada hafif bir artış gözlense de büyüme hâlâ Ekim seviyesinin altında seyrediyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "217bfa921640",
-   "baslik": "Morgan Stanley TCMB faiz indirim beklentisini öteledi",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-04T05:36:19+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/morgan-stanley-tcmb-faiz-indirim-beklentisini-oteledi-3796522",
-     "tarih": "2026-12-04T05:36:19+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/ekonomi/morgan-stanleyden-tcmb-icin-yeni-faiz-tahmini-indirim-beklentisi-mart-ayina-kaydi-haberi-849853",
-     "tarih": "2026-12-04T05:46:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/yucel-tonguc-erbas-degerlendirdi-faiz-indirimi-rafa-mi-kalkti-haberi-935307",
-     "tarih": "2026-12-04T05:51:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/04/ver1796362603/3796522/jpg/1280x720",
-   "yorum": "Morgan Stanley, Kasım ayı enflasyon verilerinin ardından, Türkiye Cumhuriyet Merkez Bankası’nın (TCMB) Aralık ve Ocak aylarında faiz indirimine gitmeyeceğini, indirimlerin Mart ayından itibaren 150 baz puanlık adımlarla başlamasını öngörüyor. Banka ekonomisti Georgi Deyanov, bu sürecin ardından 2027 yılına kadar faizlerin kademeli olarak düşerek %27,50’ye, 2028 sonunda ise %24 seviyesine ulaşacağını belirtti. Bu görüş, JPMorgan ve Deutsche Bank’ın aynı beklentileriyle uyumlu.",
-   "neden": "",
-   "gundem": true,
-   "onem": 5,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
