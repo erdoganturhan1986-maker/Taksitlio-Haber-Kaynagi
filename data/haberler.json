@@ -1,7 +1,47 @@
 {
- "guncelleme": "2026-12-24T19:12:43.274057+00:00",
+ "guncelleme": "2026-12-24T23:44:50.028543+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "f2df3ce3766d",
+   "baslik": "BDDK'den kredi kartı limitleri için yeni düzenleme",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-24T18:44:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/bddkden-kredi-karti-limitleri-icin-yeni-duzenleme-haberi-852151",
+     "tarih": "2026-12-24T18:44:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/bddk-kredi-karti-limitlerinin-gelirle-uyumlu-hale-getirilmesi-icin-bankalara-sure-verdi-3937649",
+     "tarih": "2026-12-24T18:44:19+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/bddk-kredi-kartlarinin-kullanilmayan-limitlerinin-azaltilmasina-iliskin-hukumleri-yururlukten-kaldirdi/4170374",
+     "tarih": "2026-12-24T18:55:19+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793",
+     "tarih": "2026-12-24T18:59:19+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/24/bddk-z3pg_cover.jpg",
+   "yorum": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), kredi kartı limitlerinin gelirle uyumlu hâle getirilmesi amacıyla yeni bir düzenleme getirdi. Bankalara, gelir tespit ve teyit sistemlerini 1 Temmuz 2027 tarihine kadar kurmaları için süre tanındı. 400 bin TL’ye kadar limitlerde yeni kart ve limit artışı talepleri, mevcut uygulamaya göre yeniden değerlendirilecek. Bu değişiklik, tüketicilerin kredi kartı kullanım koşullarını doğrudan etkileyerek perakende finansman ortamını şekillendirecek.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "bdc325d10201",
    "baslik": "BDDK'dan kredi kartı limitlerinde yeni düzenleme",
