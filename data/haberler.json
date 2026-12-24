@@ -1,7 +1,81 @@
 {
- "guncelleme": "2026-12-24T11:54:26.119694+00:00",
+ "guncelleme": "2026-12-24T19:12:43.274057+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "bdc325d10201",
+   "baslik": "BDDK'dan kredi kartı limitlerinde yeni düzenleme",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-24T18:21:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/bddkdan-kredi-karti-limitlerinde-yeni-duzenleme-haberi-939664",
+     "tarih": "2026-12-24T18:21:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/bddkden-kredi-karti-limitleri-icin-yeni-duzenleme-haberi-852151",
+     "tarih": "2026-12-24T18:44:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/bddk-kredi-karti-limitlerinin-gelirle-uyumlu-hale-getirilmesi-icin-bankalara-sure-verdi-3937649",
+     "tarih": "2026-12-24T18:44:19+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/bddk-kredi-kartlarinin-kullanilmayan-limitlerinin-azaltilmasina-iliskin-hukumleri-yururlukten-kaldirdi/4170374",
+     "tarih": "2026-12-24T18:55:19+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793",
+     "tarih": "2026-12-24T18:59:19+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/01/kredi-karti-faizlerinde-yeni-donem-basladi-iste-guncel-oranlar-5phe_cover.jpg",
+   "yorum": "Bankacılık Düzenleme ve Denetleme Kurulu (BDDK), kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükmü yürürlükten kaldırdı.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "765bfa8248dd",
+   "baslik": "Enpara Bank, takipteki 1,38 milyar liralık alacaklarını sattı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-24T14:39:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/sirketler/enpara-bank-takipteki-138-milyar-liralik-alacaklarini-satti-haberi-852117",
+     "tarih": "2026-12-24T14:39:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/qnb-bankin-29-milyar-liralik-alacagi-6-sirkete-gecti-haberi-939645",
+     "tarih": "2026-12-24T14:57:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/24/enpara-8bv5_cover.jpg",
+   "yorum": "Enpara Bank, takipteki krediler portföyünde bulunan 1 milyar 385 milyon 840 bin 130 lira tutarındaki kredi kartı ve bireysel kredi alacaklarını dört varlık yönetim şirketine sattı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "ce26e58bcc42",
    "baslik": "Bankacılık sektöründe son tablo belli oldu: Mevduat arttı, kredi kartı borçları azaldı",
@@ -826,6 +900,292 @@
    "neden": "",
    "gundem": false,
    "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "d19fe7286ecd",
+   "baslik": "Koçtaş'ta yeni dönem: Koç Holding hisselerin tamamına sahip olacak",
+   "marka": "Koçtaş",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-12-23T09:26:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya Gazetesi",
+     "url": "https://www.dunya.com/sirketler/koctasta-yeni-donem-koc-holding-hisselerin-tamamina-sahip-olacak-haberi-851964",
+     "tarih": "2026-12-23T09:26:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMTFzdnh1UHhnYnB3bGRtbHA3X1hQWTZ2MkhEYkJMa3lKTHBDdFQzNHBKanBRRHMxMk03Mm1UU0E4OVhYYWMwXzFaNEs2aGkweGs4Q0E5dXJXaXF0eEc1M1dvNXhMYnRqUkRfbFRjSFJ2ZVY1YTVXNnFSdWduMFpXUlNYVG8wMFpfZXdYZzhXN2JxcjM4SVJORE9n?oc=5",
+     "tarih": "2026-12-23T09:36:23+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "CNBC-e",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeThkdkRGTzVFM0JySlRFb3p1bVd1OUxRRkx6Y3BLOGVFMVFVd0VvVk5rUk5VTEhaWmZnMGh4V05tdVVRUzRjNUw3STVzak5kZThpa1BWNFQwSEkwX1hycDBESzJfM29VaWo2R25oZG1YdUhYTjRpY2dHcmtNc3BGaWlQbm93T2c0dF95a1ZtaG9kVVhpU1p5SjJvc1RINWRYWjhMT1hPR01RSXlCU0V3T2JKNA?oc=5",
+     "tarih": "2026-12-23T09:47:25+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcFE2clFUbDc5cnV6S2tsR3BQQ2E4LUMtY08tQktFZU9nVE9UbENsdngwVHM5LTNBOFNSb05Ndi1mWFB5NGI1bUctS2xnc0Q5cTJLUmVXeUZYbHdZZkhpS2NhczJKanZGSUZ5Y1hINE1uVUFMZHNZOFhIRTExMWl0QzdMNWJYNzNPOFVCMkEtV01DUEpqY1ZLWUpiUnhwUUcyQmo0UmxwRFZpc29oelE?oc=5",
+     "tarih": "2026-12-23T10:17:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Sözcü Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObElld01HelBKeE43TGUxXzUwcGNkU0k1RVVfSmxOUndUVFZ2WDkwSE9POFA4ZVFPSWZOdkMtNGR0dXVaWml4WTRpUjMzRnZfVnhtQXhhMEhjY1pxQktHVVlsVlA0b2pzaFZnbGVvNHp6S2JoSFk2dGxMMFNpaWlBaHNScnI5SXVWWjV5eGNnYThBcDRfS2NBYUpOcTZjN3FNMnFBZGt3NzdaazhLQi00?oc=5",
+     "tarih": "2026-12-23T10:48:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Paratic Haber",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWUcxZ2NfNHZCVFMzV0lKTUVfRzB6cGozRDJOS1JoekhZYUdfSXlpVGJDRXJjVm1GWHYwOVkteDFqQ3ZBOUd2eHZnQ080aENYYlQ0SjN6dzNIM2x5aS16cC1WYmllWVVrNmpnZ0xrWnNibXdac2NNdjJWTmFfVHRQU2tXUUhPQU9UNzNaU3pCN3JKN0dWWURtZA?oc=5",
+     "tarih": "2026-12-23T11:20:44+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Haber Global",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnZVNkpSQnlCT1FRdUhMcW9vaE9xOGFhTEJDUVlZYkRtY0M1Z1Mwa1hHZVEyTXo0VlJGbkRUVnRXY3l5Z29VakxMNTFOLVJsc2M0czQ1RW5KNmFsMXUxa1pxSW5sRGZ5eHI4ZHNFOHdFUng3RWw4MjMwQktyT05tYW1mRERxUQ?oc=5",
+     "tarih": "2026-12-23T09:32:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Radyo Durak 92.0",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0x4Q0NrYTJOdXYtSjVWS0ZZUjd1YmlIVFBQdU1zVklGMnUzM2xSSG9tU2Vab0lnV0dBNGRwcTdDNzVqMVl6OHpYdjA4SDJOQVQwbUx6YjlOc0VlU3FYeVdodnQ2R3hOYTlqeVRJdjhnWmpoY2dEMk83SzIwaW1lcEhOQmZ2cDZPVng1Yw?oc=5",
+     "tarih": "2026-12-23T09:36:42+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Borsamatik",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDdhZmd5M2VFOVRkcWMyOGFEZGh2amV1Z05jMUNtUHFDQmVrRzBJQ2FIUm1QOW5FYWJSYnNRREtnbzdnRGZ5U0prSDJkam5DR3U5WUpuMlo2dnliSWMwSllfLWF2Nlg1S1VySnJiUFAtMkJoZC05TE9uYnh3c0VvbmF0ZVVLZUplMmd3?oc=5",
+     "tarih": "2026-12-23T09:42:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HSk9EY0lPZzktMDBTZzA4eFJVcGVnUk1uaHhzY0hEZ0piaTJCTTdIOUs1WjJLdVJKRnRUUk05VVBjWGN6OTh4czIzRWhBbG0wejU0MXhYelFBQ3E3cTZSdFI2bzAzMXhTd2x5U0FYYzdxU3FjWkkxcFVOb1A?oc=5",
+     "tarih": "2026-12-23T09:45:30+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJS2IxVmFYeF9rZU1Qd29qekZUSS1kX0YxeHNwNWI1cHRUUlFvcHdycy1VTW12b0RHZjE5YzlLeW5mYVdVd09ON2g4cGU5Qk1BbnlYekxVMGFGRUVjdV9FeGhFemNmUkVXSEQ2dDJzY3ltMHprUXFuYQ?oc=5",
+     "tarih": "2026-12-23T09:46:08+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Birlik",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWhDZTctbjh4Xy0wVHlRd1lGYk13dWY4NUk2QXZrZmFrQk5LRWdTZ09YNkpZSVpyb3FoX0c1Q1p6NWdsTGRySUs0UDZwa3lFbkJONEVhdnk2M0h2NUV3NHVwVXNDVDhhNTQ1WUVTTUl4M2FVYnAxeFFtZzB3eHJLTzhfOWphSHdPUFZEei1FX2ktMW9QSTV3WHZ4VQ?oc=5",
+     "tarih": "2026-12-23T09:49:15+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0RCNlQ0NGxBNVpPQmRKZVBqOFlVZ1FvODY5amYtT3hGVjBOMi1PTmNLd0Q5Tmhpa2hQR0ZuaHhfZVZVVmxXQy00SnNpbDBtSUJfWEk0RzMtMTM0UDE3TFYtWXQzNFJmV1RNY2Uzd3VRckJNQXV5QXF6c1FfN2NqMXBtRjF3UDdlSmlYZGFXbk1HeUU?oc=5",
+     "tarih": "2026-12-23T09:55:13+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "12punto",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVRvNkFsU2ZIU1ktQ3RsTHBYX2NYTU9XMEJmaVhLdkw2U0FzeDN6SGdXMl9FNGJuNjg1N2N3cjFDM0Z2SG9wa1R4cmFVaEFZYWVtMVo4SnlMODZuU2xVX25JVE5vTUlJMUdkT3picTk3WVJxYm0wSUhqVzNfUWdldDM1bmZ0Q2JwT1czZmd2TGdCbGhUSkh6R1VZdDhubHcwNkVLZUVEb2pWRTZYWGc?oc=5",
+     "tarih": "2026-12-23T09:56:49+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber Ege",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWtWZV9PMHpNLTZ5QmlNczNuMkJ0VHFWZHNmQ1lfT01Ka1Y5a1FIVHhGbjE4dC0ybl9ackhfbFlWcmc0RHhwY2ZWZDMxb3lOUzlrdzZMcVN6Ykl4bENTbEw0VnBkdHN5aVFBU1VBTUhXTXhId1g3TjluckdNa0V6MklBMGRRWmNENG85UUo2b1A?oc=5",
+     "tarih": "2026-12-23T10:12:15+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Sanayi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0I4WllWbUR4MHRDRmg2aTRDSFk4SnJXRXNnVzl1SjkxRHBpVllPWVVabzhMaUc1TWFOdXJQYUppRy03eXk5TmJBRk5tNC1oT2lyVWo4S3VqMjZpV0hHSWZoS3hIV0NYcExvS0ZILU5FUmlkUjd2YjZHWUlYSF9MY0ZpWkw2c296OVdNVTVmYVR6WnRuWnBrSFlnLWVKM2g2XzU5N2JxdzA3WkZhaFdvOQ?oc=5",
+     "tarih": "2026-12-23T10:26:28+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Borsa Gundem",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45dkpBSmRsNWo1cnZrV0VMVWZFbU13eEpQOTN1VFVVMFg2R0pneXhlYThXRHJRNzVncDdERUtWX21GVjdGSTJtbTBWY0hlNUQzYnEwZUtTRnlOTGxmSkJiQjdrc2VOWHhsdTBOSDY0NDZJUWFjNUVZdEJUQkc?oc=5",
+     "tarih": "2026-12-23T10:27:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Pusula Haber",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSDdjTW0yOFM5LWkzY3QyemwzOWh4LVhJWTJDcUFiOFV1QWYySjlZUEJkczJrLU1pQVFIcnN4UzY5UlNCTVAzYUY2MFBobGZ2ZDFzYWZOd1NGYlZEb1FPYklyQWJXbzlCR0ZXZV85ZFdRWE5SQkN3TEJ3clBJNlQzVHdvY0d3OGVPbHVpVXZJVnN0ZktiUjhIUU8zUGM2R0JaVnYzQVV6anRCRFpKc3UtSHV2a1dzOC1QeTV1bg?oc=5",
+     "tarih": "2026-12-23T10:35:43+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberizlenim",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSnRjWHdJMURZY2xZd1IzQnNEZGg2OUxyQ0pDLVlSeUpYSVVnTkNKeGZadTkxd2NtQnRvLTl1R3h2SlFPMWZURll3LUhZRVQtZDlDZk56Sm9CUkxtUlg5dTBMSkxqbUF5bGc3WENEMkt5dzhqLUZiZHE0WXV5QmwwVmZNMVdBMDdGUDN5algyc0NYWVVIakcxVjV2YUhNMXhZcEthaUs4b2E?oc=5",
+     "tarih": "2026-12-23T10:40:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Doviz.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUi1QUlAwaXpJd3ZRU2c5ZHlLZVlydWdvQi1SMWRBQ2haQUZlZEVrSTdHYllNQjVDNW9wUnRSeURldjVZaUM2VnJOdTFzTWZGSmZEOWdoODI3S2MzY01aZFlDejlJSDlySmE0aDlRckVnVnNpbjBMMlhGdk5JOERXRWhiaUxPbVBYSXA2czN1a2FmV1E4SVR3?oc=5",
+     "tarih": "2026-12-23T10:41:02+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Son Mühür Haber",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1YtU2NNZktuclREWndSSXR0X0dkdGo1QnFJVjJZakdpWlkwalB2ZHNCZzZmalM3WnhwNDMyd2Rkai1teHRFZ0trTWZpX3NGOFpMVFI5Wjl0VTkyX1hLSXNGUlZGWk1lYjhYbnAydFRtN2JwR0FuZ3BKdVU2WS1rb3Y1MmZSWVNiS1g4VHBydEdJR2gwYzBSMjJPcDA?oc=5",
+     "tarih": "2026-12-23T10:44:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "724ege.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGMwRTV3TUp0dWhMa3lfTWFKbWctSW9RMXBLbERWeXBQTDlCLXZsWXUwZE95bC1MZzZ0VFE0WGhYclVFNHVlMzA2Vzh1R3BuTkhZeC1fU3hTQ29mdy1jN3ZOZ0VkanM0RXVSR0VYRDZiMmVfeC16V1pETzRvZWNxcnhGMldLUGFLYTVXVFc5OGcxd2N6YlJldUpZYTJwUGxIaHlfUw?oc=5",
+     "tarih": "2026-12-23T10:44:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ege Alternatif",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaVJsQ0RqdVRmRHpBQWN1MDh2VzNaTzlHbWZKYXlydWhiaWtNcDdJWFFkeG92ZWdUYzZ0S29KVE1VbHRCVmE2SXA4MDJWZ0lGMHlkUXFyazFEaXRSVEdZeHdlcWxlQnppX0ZWdG12Yk5CaEY5Z1lkWkVMeHBnRTdNZXhSU0NtLUhK?oc=5",
+     "tarih": "2026-12-23T10:59:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Paranın Yönü",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeWVIMC0wbkhOUl9rWjdYOThpd1p4Z0RjZnFPbHpib1ZocXJNSm5kQ1laeGJia3YxdjR4VC1xckdwczRTZ3BId1cydTdSYUxQNDlJYTZubFNzV0dONVpESUdpcnozZllRUWMtNHEybW00a3N4OHJ5bXBFZXhhNURZaFdoNl9GWFFQUklTVDRZbUx2NHRkTWtPZmVpYnZvYjQ4cHhoTU81WWtiajFub1ZpWg?oc=5",
+     "tarih": "2026-12-23T11:01:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ortadoğu Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGZwc1ItamNTMk1aUHhhaFZPVXZaa1U0dHhNaVJoanRXaG55TXF2cURZUnZERUcxdmhUQkJOdnRpRVVPd1FvcVY2R2VSendJdEh1cVJtTTdCb0ZIelV4dGtuZ0h0M002ZlFsTUhOMGZHV1IwZG5ZWEw0NktxSHVCUE5kLTFLQkJ4WWQyaldQRHg0TG45NVIzQ2hzNnh1VUdwdjg4X0N1c1c5dzg4VDZUS2V3bHhzbGcyWm45YU4zdjRmSGJPYm8xbXdiN3ljUXVaZ2dN?oc=5",
+     "tarih": "2026-12-23T11:05:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Hisse.net",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaVNJY2tPclN4RmdhaDFlNi1sSDJuT05oTVFmWVppOVZaSi0tRzJsRFhVZldReUNHdElhTHdYeHlpR1NxRUF1RTlxV2JpRF9sYUNnR3JPSXpNZjJyRjB2X2NsRU0weVZ6eldteW85MjFndnFmZ3Jwc1ZLTFcyWVlPSllKLW9neG5mVTJwRU1jSzJoa1NYb0RKNFVUcWJoRXNNb1JRTTRQbk1KcGvSAbABQVVfeXFMT3dZejVnWlYwZFNOV01Zek9UdHNEckhtUFpKaVVLUjAwellPaUhuWUxSbC1IellFWEg1SklQaDlDc0tMYjFmQUUtb09KWm05LUJYc3Z3QXFJZVpsM1NRbzNJNVFKYmhWTjl1dXZSVHlBbE1ZWDBBb3lzcHA1Wm9MZ1J2NDEySDkyWkx2ZThjYktQMGlmbHhwNkwzTGlLZE1HMThVOXJCbjRyVGM3WEJzUko?oc=5",
+     "tarih": "2026-12-23T11:12:48+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Medya Gazete",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUlkMU1uUEpMcjVyb0dyRXc3eDNGclppV1JGOGVlQ1VadV9tT2w5NWNOVUFPQWt0bXRSOUNxR3JZYkVEZUd3LUo4ZGg3VnNjOHRabEdDS2ZOM1l4VkJxbzktSVVmQThXRlpqZ3J2Y1ZHNTcxTHgtMlU4X0lLbnhrLWhXMGg2UjZHU0EwZlVBRkU2eEU?oc=5",
+     "tarih": "2026-12-23T11:15:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber Sunum",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUd6VFlXbDg4VUhSRHBNd2Z2NHIzX1dVTkJuTmd5MzJZUFFoMWpQa0t6YjFNZkJjNUFHMlZvRlhQZ1p5UHNBa1k5dndSLTJxZkdkN2FhTWVIZEk2UkdPVFhlMlBOZkk2a0NKTEFUU0lPWENZckJVYmtpd3VGVWlfWjZNUzhYS051NEpUWUF0bktEcGdKdmhvdnZRWWpUYk5DSEROdEg5RQ?oc=5",
+     "tarih": "2026-12-23T11:26:21+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "MediaCat",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93T1hldzBodFpjSEJWcXBBaW85bWxtdFNOcDRWYW8xT0d5V3I3ZW9iRF9mcVB1S2RQcXZKRVhaZTRwMzhiUnl2Qlh5MlpzS3I0eWtjcXZ2NEthX1BNSG5tdTJKQVphX1BYVHpXV05lZ2NkdThZYVpMNmNYVVPSAYQBQVVfeXFMT3lDVEN2bmFaWjV6MFNlbnJfandvaEswczRjbnQwdFNwNExoMnU3NmZIRjhIR3ZMNTZxS3Q5VUdLQTdaQmxTZzFvWmRuRTBMNF9SLWNEYTFsdVJGQmxWc2VwMUpmbFVyM1RQRjZ0b0Q3WmxaNmtRbE15TGRWQTNfRWdObjBp?oc=5",
+     "tarih": "2026-12-23T11:26:37+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Notbir",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3JLUElNVW5ueUMzZzRvcDZPdkxOZlJQX0JRMlNQb09aXzJmQjhnNDNhdENJQ1d6YWpETHVkeVdwRWVsRHBMcVhVaXhTSUxyeVpnWlVuNzhyZjd1SlZqeTg1ejNPak5ySDhCLWhDcEk3YVNJT1BPc1pmTjZRc0t6cGw3b3VVczN3enN0T3JXNVVQLTJxanhNNEhzU3FfelNRYWVDMl9IUQ?oc=5",
+     "tarih": "2026-12-23T11:47:05+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "www.babaocagi.com.tr",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTlJXzRhMzhvUmtjaC0yUWptU2FHdTZ0RmRQazM5VzVscXVDXzZZSXBkOUtneWxvSnVPZjRxRE1tVXVNXzZxNl9RLWdGYUtlZ0NyYWt6RHdtOTdTbjZpenE4TmNvaWU2eVRUZGhRRmpIMWQxLVA2bG4wNmZVRklNRzVuM0NzR1IwR01PNXZfVkpXeVU1Ri12RjNNTWhQN1lxcUxQUQ?oc=5",
+     "tarih": "2026-12-23T12:01:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Türkiye'de İş Dünyası",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGxKMkRWMW1CaFBPTTNPOG95MDE0V2s3aGNzUENlcGhHbE9hUDdHN250eEJMOVpQanpDc1d6S2l1UkRQWlJRSm9DdE82T194YlN4a253WHgxcThZNW5aYzc1eUpvT3htSUZjeUs0OWpVdDhWbVotcG9DSDlCSTRXVUF1V1UzRjBpLThPcWQxSVg3YnZJZGZGTVVvQlJnZFZPZkcw?oc=5",
+     "tarih": "2026-12-23T12:20:12+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Türkinform",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWpUbkVVRWdyaXVJWHVfOVRMSFpSS09jQ2swN0JCdFp3SnRHdmF5VkduQmotOGVmRmhlVHcwSW53OTZRRk9GR2xiaVU0ZHhDTldrTm16UmJLVVFvREQ2X0NXREpXc3RKcEdUN3ZqZ1FwcHExTFdCUnJ6ZmlGc1NmUmVVc1Z6X3gzZGluclV3?oc=5",
+     "tarih": "2026-12-23T12:23:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "GZT",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdHlLd3AwLVVqRmYzby1aa051OUdMT2M2cGxtbm00NU03bU1HbkJPYmVyeEg2NG9DT2tmcFYteFJXR0ExbkFLbXdoc0JmNjc1Z1ZuWi1palVrSE5RWV95NDhRLUJUSkJqVWNDUUZTbzFCLURubE81ZXBmeDRRTlUtNU1ueTNuME9YcUNDcWI1QUZqNFJWbFdJSTN4NUdVLU9zaTA2LUdlQnF1eFdMX1J5N2t0MTZyYnlJdXZxdHFn?oc=5",
+     "tarih": "2026-12-23T12:32:05+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Forbes Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGJ6WW80ZlJQMVhtNjA5X1dsb05aMk5XNGM2cE0ySDhhbVRZQUVseXdJOHV0MktIQXdvRG1iUWFicmJGLWZYbmIybFZYSWl4OWJ6a2cyQ182TmtsODBGUWwzSktTWDN3Uk1kZWN1UFBLanBUUkVMMGdWUUNZTDVFNURNOG5rRG8?oc=5",
+     "tarih": "2026-12-23T12:53:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ekonomi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2Y1aGFDZ1dMVjliYXEtOUhIMGZwQWZfdk9fU3ZDLXlyVndHN2lPUVMzYS01NFd3RXM2N3hNeDZETS1OM3BzNmY0YzluX3VLSUt4VFJDLWNPUUNfaUo4QVplX1Q3NWp4MjF3M1B2VjBrTThQSjVHSGt1M1o4c0E2YnR4WUk2akplN1dsa255SjZrUlQyMmJxQ3ZwQQ?oc=5",
+     "tarih": "2026-12-23T13:47:45+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "ABC Haber",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd01tdzdrWDlSSU1kU01YVDVfOHFzX2doRVByc0JTMjRMVWJYNXBiUWItaDQtcUQwX0h0dVV5WUxpMGUzN2tqY2JUTjRNNmRGdDdoaE9LZlBnWVpxRTZHZkZsV1IwSjZqbEJ2ZFFtMGJiX3Q2THU3ZmtCQlpCRlhIamRpSE15QUlnNnc?oc=5",
+     "tarih": "2026-12-23T13:51:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberci TV",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTBPLUtCTTFhRkxqLUlNYmlUYjUyOVZxMWxJZVRYRW10SzFxZzdyQm9ZWWJGM08zSkE3SndYVXpzM25PSXphSlNVTUU5cmNyWGdrM1FkelM1VUZ5RU9IcjVFZjAtc0VuTE1KVmp0a1dfa3F6bnNOSkIyc0UzMmtVMTg0OUZHejFlcUhrZjdn?oc=5",
+     "tarih": "2026-12-23T16:32:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Milli Gazete",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2wzYmhEWDhmTXJXZnlONWdYZ1FtbHVTMFgxcnVqOHlrSUFzWDk0cDI5N2otVVdMVDFnWjFwYk9GMEhjLUF2Tm0yODVSOFJ6a0lUU3dNcTl6anlIdXlkS2pmVG1GcnduaVU5SFpNT0EzODZLZmdjT2ZsR0xNV0x3em1LSUlPTXA0SDhkb3ZKaDdFbHBsaFpyeFJORWJrLXloRGE4M2JTbTlXYTVVUGtkczEwTTRxYS1fcmtfUFllQ1lXcU5lS2c?oc=5",
+     "tarih": "2026-12-23T18:49:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "N24",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2dKSW52bEhYNFZBT2sxUUMwTDV1RDVnUHJJUjAxUVo4MkZ5bXVTdVRzeEJSd21RdjdUdkllcmg1NVIxNjBUZE9xU3JRRVpVMFZrckFfc1BlUXlCWkRaaDIzdEp4ODBlcVNkNFk3UGNqMUlKVGtxb3lMT0hDeFdZMEx2TEUwUDQ4b1NjN29qSWJ5QQ?oc=5",
+     "tarih": "2026-12-23T23:10:51+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Nefes Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGRqQy1pUmRTR2N4N21pWVNOTDI1alJWWENRVUl0bXlvMzVWOXQ3MG9McTBBNFR0UlEyaUdjckZwaDVrZ1VmT1ZLeWVvbjlFY2czbHVyRlFKSWNzOVRLTVBSNktmLXZPOWZZUUZxdU5rOW9NOUtHMkxTU3Y0a0xCSzFJSU5OYjZJYU9LMFBMWEt2U1A4?oc=5",
+     "tarih": "2026-12-24T05:01:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeniçağ Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZTdfdFQyY0xIRXozbkZjeW9pUTktam1ILWhsRG1Va0tNWTBDaUhya3NSeFV1VGxCYXp6cmtTRkd1d2VfTDNFM3o2TUpIYy1oaGhqaF9nVW5rcFAwWVZDQTJEVEpIN0dQSndwYzdaSERyTUpIdUJ3LWR1WE1CZ2dlM2pxQ0xjeGNCUXFVT1V4MUo4Q1hBSFBqekJNbmxrTUZCSFJzX2dHclpQV2ZmSFR6WTFYWQ?oc=5",
+     "tarih": "2026-12-24T07:13:17+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Banka Dünyası",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSYmVlejhMTndGSnJYay1JaG5Gay1XMEs3UGp4OWpGQmFSZGhxQVZGZzZQNTdPUnVvOVVram11aGFVbWJIdllIY1NKaWlOd1JTT1dMSzZocFF2WmRpX1pwSEpVUHBmMUVRVG02cDhQRE4xeW9pX0E?oc=5",
+     "tarih": "2026-12-24T07:22:01+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ajansgiller",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iNFZCMkJGdTQzRWVZa3FhRFg3UU93RXJJVG95REdGd1lBV0RmT1ptczUxR3VVUHZEWUtsMUlGMm90OFVER09LTjNKdUZtSlpIaHY1YV91aUQxTm5aanR0Y0FHcGR4YVcyMnprd09hU28?oc=5",
+     "tarih": "2026-12-24T07:22:41+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Patronlar Dünyası",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdnkwc2JINk94V2pWektsTTlEUTlzaVctTU0wTnR6Zm5FTnNSa1B3VlRRVkJvZFdUX0dMVXdybGFUZnhBOUdBbFQ1bFpyTmdhN3d6TmNJYW03b2FwVlNkY3FDSThGUGkxdmdsYUxLLVRpTnctMnRWb2pjLUUzaUpfMEFuRndZNHc2ODZvc2thUHFxcjZabzlaeG1PME5ibk9TVjdKT2RtbWI2ZWxxaTh4UlV0WTB0T2NuNkNVVnFHTW5DLTV3bzZpekwwRzJvblpSNTlxT2F0Y3htSUdBUkFBTGV3Q0VVbU9SVTRka2pTX0o?oc=5",
+     "tarih": "2026-12-24T12:19:22+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": null,
+   "yorum": "Koç Holding, Koçtaş'ın hisselerinin tamamını satın alarak şirketin %100 hissesine sahip olacak.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -3808,56 +4168,6 @@
    "neden": "",
    "gundem": false,
    "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "ba5d37aae82d",
-   "baslik": "AA Finans'ın PPK Beklenti Anketi sonuçlandı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-04T13:42:23+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/aa-finansin-ppk-beklenti-anketi-sonuclandi/4147998",
-     "tarih": "2026-12-04T13:42:23+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_0388de8bd5b914fa0c2010ee9214ef48.jpg",
-   "yorum": "AA Finans, 20 ekonomistin katıldığı bir anketle TCMB'nin 10 Aralık PPK toplantısı için beklentileri açıkladı. Anket sonuçlarına göre 19 ekonomist politika faizinin sabit kalacağını, bir kişi ise %100 baz puan indirilerek %35'e düşeceğini öngörüyor. Katılımcıların medyan beklentisi faiz oranının %36 olarak sabit kalması yönünde. TCMB, Ekim ayında faiz oranını %100 baz puan indirerek %36'ya çekmişti. Bu beklentiler, tüketici kredileri ve taksitli alışveriş maliyetleri üzerinde etkili olabilir.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "3e28c32238c6",
-   "baslik": "Ekonomistlerden yıl sonu faiz tahmini",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-04T13:37:50+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/ekonomistlerden-yil-sonu-faiz-tahmini-3932400",
-     "tarih": "2026-12-04T13:37:50+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/gozler-fed-in-faiz-kararinda-3796693",
-     "tarih": "2026-12-05T08:15:57+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/12/04/ver1796391470/3932400/jpg/1920x1080",
-   "yorum": "AA Finans, 10 Aralık'ta TCMB'nin Para Politikası Kurulu toplantısı öncesinde 20 ekonomistin katıldığı bir beklenti anketi düzenledi. Katılımcıların 19'u politika faizinin sabit kalacağını, bir kişi ise %100 baz puanlık bir indirimle %35'e düşeceğini öngördü. Medyan tahmin %36 olarak sabit kalma yönünde.",
-   "neden": "",
-   "gundem": true,
-   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
