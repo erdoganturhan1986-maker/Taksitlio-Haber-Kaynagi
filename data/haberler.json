@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-25T11:45:29.834909+00:00",
+ "guncelleme": "2026-12-25T18:57:36.525574+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "86dbe125fbf0",
+   "baslik": "Tüketiciyi mağdur edenlere verilecek cezalar artırıldı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-25T13:26:18+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-3937842",
+     "tarih": "2026-12-25T13:26:18+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://im.haberturk.com/l/2026/12/25/ver1798205174/3937842/jpg/1920x1080",
+   "yorum": "Ticaret Bakanlığı, Tüketicinin Korunması Hakkında Kanun kapsamında idari para cezalarını artırdı. Yeni düzenleme 1 Ocak 2027 tarihinden itibaren Resmi Gazete'de yayımlanacak. İhlal başına ceza tutarı en az 5.078 TL olarak belirlendi ve bazı durumlarda satış fiyatının %10'u kadar ek ceza uygulanacak. Garanti belgesi, satış sonrası hizmet ve servis istasyonu eksikliği gibi ihlaller için de milyonlarca lira tutarında cezalar öngörülüyor.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "d324e59f8638",
    "baslik": "2027'nin yeni cezaları belli oldu: Marketten bankaya, e-ticaretten konut satışına kalem kalem liste",
