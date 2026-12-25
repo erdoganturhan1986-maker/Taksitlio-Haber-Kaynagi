@@ -1,7 +1,51 @@
 {
- "guncelleme": "2026-12-24T23:44:50.028543+00:00",
+ "guncelleme": "2026-12-25T11:45:29.834909+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "d324e59f8638",
+   "baslik": "2027'nin yeni cezaları belli oldu: Marketten bankaya, e-ticaretten konut satışına kalem kalem liste",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-25T10:48:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/foto-galeri/ekonomi/2027nin-yeni-cezalari-belli-oldu-marketten-bankaya-e-ticaretten-konut-satisina-kalem-kalem-liste-galeri-852211",
+     "tarih": "2026-12-25T10:48:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/25/beyaz-esya-magazasinda-tuketici-dan-dvt7_cover.jpg",
+   "yorum": "Ticaret Bakanlığı, 2027 yılı için tüketici hakları ihlallerine uygulanacak idari para cezalarını %27,83 artırdı. Resmi Gazete’de yayımlanan düzenleme, fiyat etiketi, kredi kartı, konut satışı, e‑ticaret, abonelik, garanti ve servis hizmetlerine ilişkin yeni ceza tutarlarını belirliyor; 6502 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında 1 Ocak‑31 Aralık 2027 tarihleri arasında geçerli olacak.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "9856f8543949",
+   "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-24T18:59:19+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793",
+     "tarih": "2026-12-24T18:59:19+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/24/ver1798138787/3798793/jpg/1280x720",
+   "yorum": "BDDK, 29 Ocak 2026 tarihli ve 11367 sayılı kararında, mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükmü yürürlükten kaldırdı. Basel III standartlarına uyum amacıyla, bireysel müşterilerin kullanılmayan limitlerine %10 kredi dönüşüm oranı uygulanacak. Bankalar, gelir tespiti ve teyidi için gerekli altyapıyı 1 Temmuz 2027’ye kadar kurmalı; 400 bin TL’ye kadar olan limitlerde yeni kart tahsisi ve limit artışı talepleri mevcut uygulamalara göre değerlendirilecek.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "f2df3ce3766d",
    "baslik": "BDDK'den kredi kartı limitleri için yeni düzenleme",
@@ -4186,28 +4230,6 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "5c58622705b1",
-   "baslik": "Düğün hazırlığı yapanlar dikkat! Beyaz eşyadaki o gizli etiket ve kurulum oyunu deşifre oldu...",
-   "marka": "Sektör: beyaz eşya",
-   "kategori": "beyaz",
-   "oncelik": 2,
-   "tarih": "2026-12-05T04:06:16+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Sabah",
-     "url": "https://www.sabah.com.tr/trend/galeri/magazin/dugun-hazirligi-yapanlar-dikkat-beyaz-esyadaki-o-gizli-etiket-ve-kurulum-oyunu-desifre-oldu",
-     "tarih": "2026-12-05T04:06:16+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://iasbh.tmgrup.com.tr/961989/1200/675/0/0/1253/705?u=https://isbh.tmgrup.com.tr/sb/album/2026/12/05/dugun-hazirligi-yapanlar-dikkat-beyaz-esyadaki-o-gizli-etiket-ve-kurulum-oyunu-desifre-oldu-1796443374765.jpg",
-   "yorum": "Mevlüt Tezel, beyaz eşya ve elektrikli ev aletleri sektöründeki fiyatlandırma uygulamalarını incelerken temel beyaz eşyaların ortalama 165 bin‑260 bin TL, ek cihazlarla birlikte 300 bin TL’nin üzerine çıkabileceğini belirtti; fiyatların büyük ölçüde üreticilerin belirlediğini ve Rekabet Kurumu’nun yürüttüğü soruşturmanın yakında sonuçlanacağını vurguladı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
