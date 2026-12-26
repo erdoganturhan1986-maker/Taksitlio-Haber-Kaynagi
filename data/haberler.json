@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-25T23:32:40.666250+00:00",
+ "guncelleme": "2026-12-26T11:14:36.720639+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "83c4e4865ed9",
+   "baslik": "Kredi kartında yeni dönem: Limitler düşürülmeyecek, asgari ödemede üç kademe uygulanacak",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-26T06:53:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/foto-galeri/ekonomi/kredi-kartinda-yeni-donem-limitler-dusurulmeyecek-asgari-odemede-uc-kademe-uygulanacak-galeri-852264",
+     "tarih": "2026-12-26T06:53:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/26/kredi-karti-limit-asgari-odeme-f2am_cover.jpg",
+   "yorum": "BDDK, kredi kartı limitlerini koruma kararı aldı ve zorunlu limit düşürme uygulamasını kaldırdı. Bankalara, gelir bazlı limit uygulamasına geçmek için 1 Temmuz 2027 tarihine kadar süre tanındı. Mevcut kredi kartı limitleri aynı kalacak. Kredi kartı borçları için yüzde 2,94 tavan faizle 48 aya kadar yapılandırma imkanı sunuluyor.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "86dbe125fbf0",
    "baslik": "Tüketiciyi mağdur edenlere verilecek cezalar artırıldı",
@@ -382,6 +404,18 @@
      "ad": "MarineDeal News",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmJQbm5IUGlabDNTQWJlUmN0TEdUQmtvU0JTSjd3akJmTEppd0t6WEZhR1RhX1l4RURIX3I1Wmo0UUlHVlF5a2Itd0I1VEZxUTBEaHU1QjkxQXgxWDBMYllxVzBfZDhiOGF3T1BvYzhfS3EteXdKWk1iUGpfcVJiaXpvdmc1UlppOXNwSkgwRQ?oc=5",
      "tarih": "2026-12-24T05:59:44+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Investing.com Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUzZ3V2V5alNDRTh2RF96dXladnRDbnNxbGR0cVlzR19YSEpjX0VGMTdLRUZtWXd1MU1TNGNaOEkyX1Z2QVNsTTB0bjN6bDZzcWxmZkFWbzdZYmt0cWxRWFQ4S1kzSVNUcjJpUFcxbG1ON1VIZ1ozTlhfUGpwbGw5ODhYNW5MejFXN05ZYVdQNnlMb3RINkl1NGI5czVnYTVFM3QzZXFSMmN4Wm05anNGWHY2MWItUQ?oc=5",
+     "tarih": "2026-12-24T08:25:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "نيو ترك بوست",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaHVkcE55TlR5OXhHS1pDMHJLSllpZTVTeTdMWjljYUx5UHI2eVEtdFVMalpEVkppMVpxMThRdXJYNnhtc0lZLWx1bTNneHA0blBUSks1VDluNUJTelNuUktkMU1qWXAtWjlnbVVKVjRkV2hEN0NFT0lYOXRzUXlQV2d0MEJHRHB6aE1aa2lGQWR6R3NGLXhZVUpBeEhKTTVCSDBRaEQxd2RQc05WWVJ0b2ZwVXN2d3kyVW5vMGp1ellSZEk?oc=5",
+     "tarih": "2026-12-25T07:57:15+00:00",
      "guvenilir": false
     }
    ],
@@ -4227,28 +4261,6 @@
    ],
    "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/asd1-kjsv_cover.jpg",
    "yorum": "BDDK verilerine göre, bireysel taşıt kredileri Kasım'ın son haftasında 43 milyar TL seviyesinde kalmış. Geçen yılki kredi hacmi enflasyon oranında artarsa 64,2 milyar TL'ye ulaşması beklenirken, gerçekleşen reel daralma 21,2 milyar TL olarak ortaya çıkmış.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "c4ce75d76812",
-   "baslik": "Kasımda e-ticarette yakalanan ivmenin yıl sonu kampanyalarıyla aralıkta sürmesi bekleniyor",
-   "marka": "Gündem",
-   "kategori": "ev",
-   "oncelik": 2,
-   "tarih": "2026-12-06T08:11:12+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/kasimda-e-ticarette-yakalanan-ivmenin-yil-sonu-kampanyalariyla-aralikta-surmesi-bekleniyor/4149340",
-     "tarih": "2026-12-06T08:11:12+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_2aa02a49fd2c20ba566e026a8bda57d6.jpg",
-   "yorum": "Kasım ayında e‑ticarette gözlemlenen büyüme ivmesinin, yıl sonu kampanyaları sayesinde Aralık ayında da devam etmesi bekleniyor. Bu beklenti, perakende satışların ve kredi kullanımının artmasına zemin hazırlayabilir.",
    "neden": "",
    "gundem": false,
    "onem": 3,
