@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T16:58:06.067808+00:00",
+ "guncelleme": "2026-12-26T21:03:25.894864+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
   {
@@ -416,6 +416,12 @@
      "ad": "نيو ترك بوست",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaHVkcE55TlR5OXhHS1pDMHJLSllpZTVTeTdMWjljYUx5UHI2eVEtdFVMalpEVkppMVpxMThRdXJYNnhtc0lZLWx1bTNneHA0blBUSks1VDluNUJTelNuUktkMU1qWXAtWjlnbVVKVjRkV2hEN0NFT0lYOXRzUXlQV2d0MEJHRHB6aE1aa2lGQWR6R3NGLXhZVUpBeEhKTTVCSDBRaEQxd2RQc05WWVJ0b2ZwVXN2d3kyVW5vMGp1ellSZEk?oc=5",
      "tarih": "2026-12-25T07:57:15+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Manisa Kulis Haber",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaXgzd29mNkFDaklyNi1nUm5VcEw1X3l0ZjRPaUhUOVdsS3lCZVF6QWs4U3NkRGpzUDk4TFl1WEw3VUwwcXdMc2pqQkhxZFJHMUpZblA0NWQxXzR0NGtvM29fdTZjR3BLbHNNcEtuc3gyV19oVldHUDNRTGRYMkc5dg?oc=5",
+     "tarih": "2026-12-26T17:00:00+00:00",
      "guvenilir": false
     }
    ],
@@ -4245,28 +4251,6 @@
    ],
    "gorsel": "https://cdn.iha.com.tr/Contents/images/2026/12/07/20261207aw848481-0.jpg",
    "yorum": "MediaMarkt Türkiye, havaların soğumasıyla birlikte kombi ve petek bakım paketine olan talebin arttığını bildirdi. Şirketin verilerine göre, bakım paketinin kullanım oranı son 6 ayda %27'den %73'e yükselmiş. Paketler 1 yıllık ve 2 yıllık seçeneklerle sunuluyor; iki yıllık paketlerde bakım hizmeti yılda bir kez gerçekleştiriliyor. Satın alma sonrası 24 saat içinde aktifleşen paket, 3 taksit fırsatıyla tüketicilere sunuluyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "0616b847f436",
-   "baslik": "Bireysel taşıt kredisinde 21 milyarlık reel kayıp",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-06T21:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/sektorler/otomotiv/bireysel-tasit-kredisinde-21-milyarlik-reel-kayip-haberi-850089",
-     "tarih": "2026-12-06T21:00:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/asd1-kjsv_cover.jpg",
-   "yorum": "BDDK verilerine göre, bireysel taşıt kredileri Kasım'ın son haftasında 43 milyar TL seviyesinde kalmış. Geçen yılki kredi hacmi enflasyon oranında artarsa 64,2 milyar TL'ye ulaşması beklenirken, gerçekleşen reel daralma 21,2 milyar TL olarak ortaya çıkmış.",
    "neden": "",
    "gundem": false,
    "onem": 3,
