@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T11:24:44.843532+00:00",
+ "guncelleme": "2026-12-27T17:29:25.990527+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
   {
@@ -1330,6 +1330,12 @@
      "ad": "https://www.babaocagi.com/",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTlJXzRhMzhvUmtjaC0yUWptU2FHdTZ0RmRQazM5VzVscXVDXzZZSXBkOUtneWxvSnVPZjRxRE1tVXVNXzZxNl9RLWdGYUtlZ0NyYWt6RHdtOTdTbjZpenE4TmNvaWU2eVRUZGhRRmpIMWQxLVA2bG4wNmZVRklNRzVuM0NzR1IwR01PNXZfVkpXeVU1Ri12RjNNTWhQN1lxcUxQUQ?oc=5",
      "tarih": "2026-12-23T12:01:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPekJUOVpnUkI0dGZMczZnVnZKTklaN0lCb2ZDNTRhb3gtcTlqQUstMlotenhJUllodFdQZlZYQzZ1MmpuWmUweVZMU0FjVms0dEV6ODZuX1F3V0VTN2FvS0tCUGF3b1hfTHg3cWNwRTMzUGp4QWI3NE8wcUdQLTBVSFhONWZxX3Y4akJJeDZYSQ?oc=5",
+     "tarih": "2026-12-23T09:36:12+00:00",
      "guvenilir": false
     }
    ],
@@ -3984,28 +3990,6 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "0a08b903001c",
-   "baslik": "JPMorgan'dan TCMB için Mart tahmini",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-07T13:16:19+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/jpmorgan-dan-tcmb-icin-mart-tahmini-3796942",
-     "tarih": "2026-12-07T13:16:19+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/07/ver1796649422/3796942/jpg/1280x720",
-   "yorum": "JPMorgan’ın Fatih Akçelik imzasıyla yayımladığı rapora göre, Türkiye Cumhuriyet Merkez Bankası bir hafta vadeli repo ihalelerini geçici olarak durdurdu ve efektif fonlama maliyetini %36’dan %39’a yükseltti. Bu durum, likidite açığının TLREF oranını %37,9’a taşıması ve 300 baz puanlık bir sıkılaşma anlamına gelmesiyle ilişkilendirildi. Raporda, TCMB’nin şubat ayında repo ihalelerine yeniden başlayacağı ve Mart ayında faiz indirim döngüsüne dönülmesinin önünü açabileceği öngörülüyor. Ayrıca, TL mevduat stopajının düşürülmesi gibi ek önlemlerin gündeme gelebileceği belirtiliyor.",
-   "neden": "",
-   "gundem": true,
-   "onem": 5,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
