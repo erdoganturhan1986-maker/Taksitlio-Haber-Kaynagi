@@ -1,7 +1,185 @@
 {
- "guncelleme": "2026-12-27T21:34:21.345698+00:00",
+ "guncelleme": "2026-12-28T13:38:41.715939+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "e40751d548f0",
+   "baslik": "Nakit ihtiyacının günlük faturası: Ek hesaptan çekilen 100 bin TL'nin maliyeti ne kadar?",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-28T12:09:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/nakit-ihtiyacinin-gunluk-faturasi-ek-hesaptan-cekilen-100-bin-tlnin-maliyeti-ne-kadar-haberi-852438",
+     "tarih": "2026-12-28T12:09:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2025/09/24/kredi-karti-sxdn_cover.jpg",
+   "yorum": "Merkez Bankası'nın aralık ayında yürürlüğe koyduğu düzenlemeye göre kredili mevduat hesaplarında azami aylık akdi faiz %4,08 olarak belirlenmiştir. Bu çerçevede, 100 000 TL tutarındaki ek hesaptan 30 gün boyunca alınacak faiz, vergi ve fonlar hariç 4 480 TL olarak hesaplanmıştır.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "3bced6ef6269",
+   "baslik": "Vestel'in borç yapılandırma müzakereleri tamamlandı",
+   "marka": "Gündem",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-12-28T11:41:08+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/vestel-den-banka-borclarini-yeniden-yapilandirma-3799061",
+     "tarih": "2026-12-28T11:41:08+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/28/ver1798458235/3799061/jpg/1280x720",
+   "yorum": "Vestel, 26 Haziran 2026'da başlatılan Finansal Yeniden Yapılandırma (FYY) sürecinde Türk finans kuruluşlarıyla yürütülen müzakerelerin tamamlandığını duyurdu. Yeni sözleşme kapsamında şirketin konsolide banka kredileri, ilk iki yıl anapara ve faiz ödemesiz, 2041 vadeli olarak yeniden yapılandırıldı. Vestel, bu düzenlemenin nakit akışıyla uyumlu bir vade yapısı sağlayarak finansal yapısını güçlendirmeyi ve stratejik önceliklere daha etkin kaynak kullanımı hedeflediğini belirtti.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "f9dbfdf2dc20",
+   "baslik": "TOM Bank Hadi Katılım Bankası adıyla marka kimliğini yeniledi",
+   "marka": "Tombank",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-28T08:35:40+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/finans/tom-bank-hadi-katilim-bankasi-adiyla-marka-kimligini-yeniledi/706461",
+     "tarih": "2026-12-28T10:18:45+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWHFlMzZtandpUndOa3pJRHFPSldKTC1pVUgxUElUWHRYUWxQRlh0cXFSal9ZS0lpbnVtRk9YYTFWc1dsLVB6UVVlbjNfMzZ2U19ZbFQ0djRIQlA1VG9Pc0c3aDZyX0VmNFNteUxHNE94ZC1qZHZpSU9OUmJiWTJWSTFidlZWdllUUjloNFdIZVVEendRNTh0UWw5VnBsZ3diMGt2UVJmMmwtbjNQT1dra0E1a2lKN3FxMlE?oc=5",
+     "tarih": "2026-12-28T12:48:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Finans Gündem",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXp1NHFzVjJfUDBiOWxKLW81SVZDWnhIWmJ0OXpseHFQMGhlV0FJWmNHVkJxOEl6b1pGX1pFTDBUNGRWMEFPWTVnMXBzWm1TVW9GQW5xdGw2Z3UzT2xQQnNGWWdRd250MVk5X1lXVlRseVFwaGdVdFhFS2oyd2l3SjZ3N0s1aDB4bXVpTW1lbHBvTFZvQURkYV9IbG03VHJEQk9IZTFpaFBVVlhJa2VrVW1oWDh2UQ?oc=5",
+     "tarih": "2026-12-28T08:35:40+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeşil Afşin Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3ZwVWRLMmVCdDNHcVFYelNKNVFGUHBrTVJkSnNQaDQtaDNndzV6RHJTVU8xWnNxT2Z6ejREYU1qMWk4NHUyS216aFI3MmRrbU82akRyUG5Gd0k5bzdhY2FnUkFHa1RyU0xfbFlSY3lpd1pZZXc3NVRielFwRXNjWWszU3cxY19BOGxV?oc=5",
+     "tarih": "2026-12-28T09:02:05+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "BESNİ GÜNCEL",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzU24ycUEyMk1yT1k0dWhkck1pMmZFdDVrbi04VEw1ZkJ3RHBIVkhmZnFTRzR5TEYtazhLWEpVeEdoNl9ST1JlX05WMTJLeGJjam53NklHRFBxY0UwREptbUtoYWEzdW16clp2RVkwZw?oc=5",
+     "tarih": "2026-12-28T09:37:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Foreks.com",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQm4zeG9vSlNlTXp4ZG1DYzlTMWNHTXhGQ2gtWUpGaktBRXNEcThteEt2MzNUQWhJQ0M4YXRyUUdlZGhMakxFcXRES3Z2cEtlenFteFFWZXlJUXRZcVpVYzdkaGRlNnNMZ2pCa0FNVDAtcG54bC1ZcndzdFRWVlNyQ0xmUUQza0o4OUNKWERhSkZZeGptS2tGNUNvZ2RzUDIxV055SXBBMkE2ZW1xX0dqMDQtcmFCVVVlZE54V25NX2JFNjdEM0dmY01hV2drZFJjRkVuT0J3bUJDNllYWXY3d05NT0RTZw?oc=5",
+     "tarih": "2026-12-28T10:04:47+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Başak Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhpOTJENU9nTHM1U2NuNHRFQmpsMFdRRHZsVlVHRlFkTnlXdHkxaTZ0N05iWjVYNU9UbUpOZDR3amNVSE1qcElIM0o3bDh5UnBvWGtva0VLd2JFM0VQbDUwRmhqT0dSRk42anJZMGZpQ3JLWUx5QnUwZi1rRU9yWEltd1VncmRvT0hnX2RjTklvck4zVElnc2ZLX0TSAaIBQVVfeXFMT09WT0xDMVNsQUUxT0NSSlhvbUw0OUpZdkpuT2tXcnpSdjZma19vWF90VVl3ZkxGNS1kc2l5UC1KaDJNOWNna0s1UGJWNHY2LUhxSnlIV0VpT1pTYUNLRnlTU2NpdWhZYWthTE5GQmFMblhHQjRWZ2hnNEl0cmI5Xy1JdDZDVUlCR3R3TC1ZdnVUS0NMSDQxM0l0NUlMckpYcklB?oc=5",
+     "tarih": "2026-12-28T10:20:38+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "politikam.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbGJ1eEtpb09TejQ4WURhVHlxakZGMXA1MzByWmc5czNZQUhpLVdUOHdvMVF3Nkc0SlU2bk9Xc1BjTEc0MTZjejBBeDdOU285S0FuSUdFeVI3WFJDZ0hsRlF2Q1VFREZPREFkajVHbm54eFRVNkNaYjR0UVZWRkFrNzJxektCeDA?oc=5",
+     "tarih": "2026-12-28T10:38:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Fuar Dergisi",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMFRtZERYX2djTnNkRkRvNFZ0aTB0d2VrWXB6RGhfQnBXeFRiR2NyTnpWRldGMEdCM0xyV09nZlFzRkdMOFZmN0dTajRucFpjQmJKeXA2TTl1R2xkTU5vdzgzRWUxYmFWclZ1VlJaSkhBUmE5dW1BeTR6dS1WbkVrSWhB?oc=5",
+     "tarih": "2026-12-28T10:51:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Fintechtime",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWEpaWDlBX3UxZVZqdWxhSWYzTjM0VTFOSDdGZllWZUI1SjIzRkM3emRIc0ZCb09jdHduLWR5NVptZjZEU2s1MWFKMWZVNjlibktHWXdYeTJoYXVmcWVZbGlacloxX25WSVFNODBYUzc5OGJUb1pIVVFiczJnSFF6S0Nud3RMRGF0ZzNkZy1QNzB0bHM?oc=5",
+     "tarih": "2026-12-28T10:53:03+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber TR",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1gwemFIQVdHNGJ6NVFEZmwzd016R1pxRlpZOGltOXk2SnVQWWhPNmF6bnlqMGRoTXJ5aUpVWE5BMEowc1ZPV1ZlOGJ1T1R6V3IySlM0Q01xOWlMMHdZMnY2aEh6Ym85TlpnNjdTVlNJQ09oLTRrY0FlNWxxY0ZOTmFaRmV5SnpueGVOQVpB?oc=5",
+     "tarih": "2026-12-28T11:05:50+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Milli Gazete",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd2QwbjRtbGZfNndablpFaC11bElqWlliTnZmNTR2aWZicEpsTDNaX1lCcVMxS1l3Sl9qeUJ2elNUdjlBblEwZmloemtzS2lOQmxzamRlQnBzdzlmZktabDZ1cmhIUUpIaUFSSHhoOE5nMXhNZTZ2a2JfalFPNnZCY0xTNGV2MXdfRUV6bHNxQWVWOERyT0ZWclA5QVJyOGRaR2UwMXJUVW55YTNrbWlkSHZQTXdaWVMteGdPUjZqMGFtV2JDbGdJYXhQSWd0OFhDdkE?oc=5",
+     "tarih": "2026-12-28T11:24:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Bakış Gazetesi İzmir",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02cU1YcERUY19VQWFGZlNBMjVocmFuRG16MGIwSzNnZkFMbExtV093amlVeTE2YTNwSmVqM1NkbS12SmdxTXFUYmIwSFo2M0tYLXcyLUpDbkVrZ0ZLR1ZhclhZaUhpbVdwNFhhNjRfVXNxUzZHOGx6QW9nZUFpQQ?oc=5",
+     "tarih": "2026-12-28T11:33:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnQwSnhaOTI4c2dRVV9BZWtwUkVoR3BOZFJrVktDVTJSYVoxajlDS09hd0ptSE5DVEdiMnM4NkhoX2l4LVJpa0JHX3VMczJtQm4yT3lTcmhTY3BxcjVNMy1vUzZYRTJicUlpbzR6NUtJLW9vRFBGYnVaTVlCNElYekZPTDdDc0FaOXVCT0R0OGxGQU5uTzZfNzZn?oc=5",
+     "tarih": "2026-12-28T11:42:35+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "N24",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUk1XbFpKb0ZVODhsSEx4MGVXcmpXTHZBRk5KdF9DSmQ2UVVVTUdfdFFFTVFMX2VwY0duWGRCUEFHdVgzaUx5X0hvMFY0YVJ5TmgxR0xmbUlHTU1kczI2NXdnbWFOV1VFNVgwQ0dTT2UyZXFXR1RJWTFsMGVGNWwtc0lMWFI4SlNuQ0ZVZk85V1BKUQ?oc=5",
+     "tarih": "2026-12-28T12:16:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "bursa tv",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGlLQ3J2ZU9FS3ppZjNkZEpLTEtMZ0N5V2tVUzZpUDNyeGhfZVRqUE5QY2hOR0RJYVBJd3hLd1pnRjdqTTM3TFZ4aVlfQ2ZMTW5NWTY5NEpwbEQ3ZWY3YTBBUVl6ZEgzV3QzRlMta2sxeHB1WC1UWG1kanktZjI2MkdIQVp4NHhl?oc=5",
+     "tarih": "2026-12-28T12:36:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/28/thumbs_b_c_b2ed9ac386f1d4c57727b6fbd3f2d382.jpg",
+   "yorum": "TOM Bank, yeni marka kimliğiyle Hadi Katılım Bankası adı altında faaliyet gösterecek. Banka, Nisan 2024'ten itibaren dijital katılım bankacılığı hizmeti sunuyor ve 4,2 milyon müşteriye ulaştığını belirtti. Yeni dönemde 'QR Kredi' adlı ürünüyle müşteriler, alışveriş sırasında karekod okuyarak kredi kullanıp harcamalarını 24 aya kadar taksitlendirebilecek. Ayrıca 'Günlük Kazandıran Hesap' ve yatırım ürünleri gibi hizmetleri çeşitlendirmeyi planladığını açıkladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "cac0366107e1",
+   "baslik": "Kuveyt Türk Genel Müdürü Uyan, 2027'de finansman maliyetlerinin gerilemesini öngörüyor",
+   "marka": "Kuveyt Türk",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-28T08:24:13+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/kuveyt-turk-genel-muduru-uyan-2027de-finansman-maliyetlerinin-gerilemesini-ongoruyor/4173055",
+     "tarih": "2026-12-28T08:24:13+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/28/thumbs_b_c_d5fd2d32240fc6b00031869c59e32f09.jpg",
+   "yorum": "Kuveyt Türk Genel Müdürü Ufuk Uyan, katılım finans sektörünün 2026 yılını sağlıklı ve sürdürülebilir bir büyüme performansıyla tamamladığını ve 2027'de finansman maliyetlerinin gerileyeceğini öngördüğünü belirtti.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "83c4e4865ed9",
    "baslik": "Kredi kartında yeni dönem: Limitler düşürülmeyecek, asgari ödemede üç kademe uygulanacak",
@@ -422,6 +600,12 @@
      "ad": "Manisa Kulis Haber",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaXgzd29mNkFDaklyNi1nUm5VcEw1X3l0ZjRPaUhUOVdsS3lCZVF6QWs4U3NkRGpzUDk4TFl1WEw3VUwwcXdMc2pqQkhxZFJHMUpZblA0NWQxXzR0NGtvM29fdTZjR3BLbHNNcEtuc3gyV19oVldHUDNRTGRYMkc5dg?oc=5",
      "tarih": "2026-12-26T17:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Tek Referans",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTEhSZGg4b3FjejJfNVhvWmxtVTlVQTk0YkFla0ZxN1N3WUlaOFJydWJ1TjFGQTdnaDhCZ3pMRFJ4aGtNSm1vaXNZNlEzeW9wUXNud3MtWmZwVzFobEtRclc0dUJ6ek5sdFBsdW5MWmZSbjhNbFBpT0doRU14cGdXUHhUR0pudlZMdzlrT0NxbS16THVNVnhJazFuYUxfaVU?oc=5",
+     "tarih": "2026-12-24T07:21:46+00:00",
      "guvenilir": false
     }
    ],
@@ -3918,78 +4102,6 @@
    "neden": "",
    "gundem": false,
    "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "f9d9fd3250b5",
-   "baslik": "Ercan Sarıkaya: \"Asgari ücretin artmasıyla birlikte iğneden ipliğe birçok şeye zam gelecek\" Kayseri Mobilyacılar Odası Başkanı Ercan Sarıkaya: \"İstikbal ve Bellona ucuza satıldı\"",
-   "marka": "İstikbal",
-   "kategori": "mobilya",
-   "oncelik": 3,
-   "tarih": "2026-12-08T12:14:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://yerel-haberler.haberturk.com/kayseri-haberleri/ercan-sarikaya-asgari-ucretin-artmasiyla-birlikte-igneden-iplige-bircok-seye-zam-gelecek-119545789",
-     "tarih": "2026-12-08T12:14:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/yerel_haber/2026/12/08/ver1796732169/119545789_640x360.jpg",
-   "yorum": "Kayseri Mobilyacılar Odası Başkanı Ercan Sarıkaya, asgari ücret artışı ve kredi kartı taksit kısıtlamalarının mobilya talebini olumsuz etkilediğini belirtti. Üretim kapasitesinin yüksek olduğunu, ancak ihracatta düşük kaldığını ve tasarımların dış pazarlara uygun olmadığını ifade etti. Odada son üç yılda üye sayısının 2.000'den 1.760-1.770'ye düştüğünü, 250 civarında üye kaybı yaşandığını raporladı. Sarıkaya, hammadde fiyatları, kira ve taksit sınırlamaları nedeniyle tüketicilerin ihtiyaçlarını karşılayamadığını ve alternatif taksit yöntemlerine yöneldiklerini vurguladı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "918c85ab970c",
-   "baslik": "GG Arena by Teknosa League of Legends turnuvası final karşılaşmasıyla sona erdi",
-   "marka": "Teknosa",
-   "kategori": "elektronik",
-   "oncelik": 1,
-   "tarih": "2026-12-08T07:43:20+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/teknoloji/gg-arena-by-teknosa-league-of-legends-turnuvasi-final-karsilasmasiyla-sona-erdi-/706086",
-     "tarih": "2026-12-08T08:33:52+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Yeşil Afşin Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYnBjZklUbUJTdnJRRW5JRnVSV0xTSTNnbnVYeXJuTkxuM0JGRURRakdCTHYwVFBnSEUtU3EtS0w0VmVWS1VuYW90ZjJDYktlZUtUemxmVXdueXFLTDIyckY4NzhUS0h3WW1NWWF6YWVxOGxvbWNyTHFBQ24yeHRqZm95dkN2QTVtVzJlRTh0NHNnRHNT?oc=5",
-     "tarih": "2026-12-08T07:43:20+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/08/thumbs_b_c_0d2c192eb7c7601b8202e72fce35009f.jpg",
-   "yorum": "Teknosa tarafından düzenlenen GG Arena League of Legends turnuvasının finali gerçekleşti. İkinci sezonunda 183 takım ve 1.098 oyuncu katıldı, toplam 531 maç oynandı. Finalde Çakıl takımı 3-2 galip gelerek şampiyon oldu ve 250 bin liralık Teknosa hediye çeki kazandı. Turnuva boyunca 125.924 izleyiciye ulaşıldı ve katılımcılar Preo ürünleri ile 50 bin liralık hediye çekleri elde etti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "f9962626a268",
-   "baslik": "Bellek çiplerine yüzde 20 zam: Bilgisayar ve telefon fiyatlarında yeni risk",
-   "marka": "Gündem",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-12-08T04:41:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/ekonomi/bellek-ciplerine-yuzde-20-zam-bilgisayar-ve-telefon-fiyatlarinda-yeni-risk-haberi-850216",
-     "tarih": "2026-12-08T04:41:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/08/01-ana-gorsel-dnsb_cover.jpg",
-   "yorum": "Yapay zekâ yatırımlarının artırdığı talep nedeniyle bellek çipi fiyatları yükseliyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
