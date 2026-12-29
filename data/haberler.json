@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-12-29T13:00:02.685509+00:00",
+ "guncelleme": "2026-12-29T20:56:52.118856+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "9e7be097de74",
+   "baslik": "Otomotivden beyaz eşyaya üretim yapıyordu: 55 yıllık sanayi şirketi için konkordato kararı",
+   "marka": "Gündem",
+   "kategori": "beyaz",
+   "oncelik": 2,
+   "tarih": "2026-12-29T17:27:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/otomotivden-beyaz-esyaya-uretim-yapiyordu-55-yillik-sanayi-sirketi-icin-konkordato-karari-haberi-940548",
+     "tarih": "2026-12-29T17:27:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/29/otomotivden-beyaz-esyaya-uretim-yapiyordu-55-yillik-sanayi-sirketi-icin-konkordato-karari-gkee_cover.jpg",
+   "yorum": "Normsan Basınçlı Döküm, otomotiv ve beyaz eşya sektörlerine üretim yapan 55 yıllık bir sanayi şirketi, Arçelik'ten aldığı tedarikçi ödülleriyle tanınıyordu.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "b8fc99e2d4e7",
    "baslik": "Daikin'den Özbekistan'da 107 bin metrekarelik projeye iklimlendirme çözümü",
@@ -477,6 +499,18 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdExhVk9ad3hfbTRzMHdXM3ZzSnNyeW5KLXpSNGltd0hCOVJjdFQ5clZEUE1vN1hFVXUwYXhZd2o4TXozUzJ6ZmJERzNQRzVfcXdkVjlWb3Z0SjI1M3o1RXZYUjRHVXJILXRYV3lDd0lvNHR1LU00YzBXWHlGZUtwUmNJeVUyMDVXb05ZX3BOUQ?oc=5",
      "tarih": "2026-12-29T11:23:54+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Sabır Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkdTT3ZZZmd3OTlncnFGbTFHYk9WcFpod3hOT0JCb3FOUFpDaEFrWkdQT3d1QWNiaWc0SDVERzlJZ1VxdmpLZUtoM1BBMFJNVWY5OFVrcHFxZWxkZnF1X3VsYWVVU3RUNG5aRmhydmNPUU9aZTdnbWcxM1NlYnZSYm5hWUZvTll1OC1na1dFSjBuOFhSTzNTc1pLYXc1NWs?oc=5",
+     "tarih": "2026-12-29T14:45:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yorumla.Net",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHYxOVRlMloyU0NORlV5blBOZ0c4bDRhOFFVdVZHS0RKSnVJdG10VmtaN3NVT2Fka2FXamZmMmFEbkFIYmVLREN1YWJFTDdqS0Y3S19iWXc5OVVJUW1Ga1FhV0x0cXBpLTlsR2VpTDRUVWlVNDNEVzE0R0cwRzE4YjJtbHFBckFXbnVUWTBqWGl4c1VxUGlLR0xqZjIyd3RFQm9rRVk3cEhjUQ?oc=5",
+     "tarih": "2026-12-29T20:32:33+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": null,
@@ -608,6 +642,12 @@
      "ad": "Kocaeli Denge",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmJlSEJzLUh1dzMtMDVMMm0ydE80YUZjTTNHc0ttZU52YkkwNHFMc0lPd3RMMU1zM0xpSlNrSGRhdGN6ZkR4Ny1nN0NiVktlRkVwZHFXNjVJbGFFQ09yb2Y2YndHV3dkLWxzMkY4Vy1zQ3c2eFlSZFlIa2FndmRWSVNsTFI3ZURtaEJKaEptaVV1U0s2aFlBSm5YYThLNEdzdXkzTzBvQWswdzFTaks00gG0AUFVX3lxTFAyLXBDaTFGSTUwbFpPc2NaMkhtVjZZWnN6VU5fcWZQU3BieWU5NUdtN3JBNEl2MjlNQkc0NTNVRENJZ24xR2NJYlhaQ1I1b2NpdnBaRWJEaVJCeFoxcEdud3lPSnJnREdXRWhXdHhxSF83WUprTVN2WjdKZmJzVlFsQWs4TFFpVVFIN3BhRTJGanFYRkZ3c2hEV1lQb1RlYWw1cnZVVmlRSTlxWlQ0NXQ5V3dqcw?oc=5",
      "tarih": "2026-12-28T18:04:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Tek Referans",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQXhkNHBzblVHWjBmMDdSMjZ1NWVlaTM0VndTcHVrNlZpd3ZVQmdrcEZudFZuZ3Exb3ZlS2FKUGpfUEJ1TnVmdTZrV2pETEpSN0RfY1BaT1hBLUNqcGF6bjVHM2xMdHdXRWtJSEdCVjVTLUhmWkJ1RnRjbFJpaFdSdXQ1MHI4cm01M0JzTmFmNGFzT3Q1SktTZHhpX3FXWk0?oc=5",
+     "tarih": "2026-12-28T08:18:54+00:00",
      "guvenilir": false
     }
    ],
@@ -4402,50 +4442,6 @@
    "neden": "",
    "gundem": true,
    "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "20613dd88601",
-   "baslik": "Faiz indirimleri için bekleyiş uzayacak mı? 4 ekonomist tarih verdi",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-09T17:40:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/faiz-indirimleri-icin-bekleyis-uzayacak-mi-4-uzman-tarih-verdi-haberi-936481",
-     "tarih": "2026-12-09T17:40:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/09/faiz-indirimleri-icin-bekleyis-uzayacak-mi-4-ekonomist-tarih-verdi-c5k3_cover.jpg",
-   "yorum": "Erhan Aslanoğlu, Burak Arzova, Ali Ağaoğlu ve Hakan Kara, Merkez Bankası’nın yıl sonu faiz kararı öncesinde para politikasına ilişkin beklentilerini paylaştı ve faiz indirimlerinin ne zaman başlayabileceği konusunda tarih belirttiler.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "1a00e507e7da",
-   "baslik": "Yerli üretimin gücü, yerel perakende ile büyüyor",
-   "marka": "Gündem",
-   "kategori": "ev",
-   "oncelik": 2,
-   "tarih": "2026-12-09T13:35:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/sirketler/yerli-uretimin-gucu-yerel-perakende-ile-buyuyor-haberi-850439",
-     "tarih": "2026-12-09T13:35:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/09/whatsapp-image-2026-12-09-at-16-enb8_cover.jpg",
-   "yorum": "Reis Gıda, 9‑10 Aralık 2026 tarihlerinde İstanbul WOW Kongre Merkezi’nde düzenlenen Yerelİst İstanbul Yerel Marketler Buluşması ve Fuarı’na katıldı. Fuarda şirket, yerli üretimin desteklenmesi, sürdürülebilir tedarik zincirinin güçlendirilmesi ve uzun vadeli ticari ilişkilerin geliştirilmesi gibi konuları öncelik olarak belirtti. Etkinlik, yerel perakende sektörünün büyümesine ve yerli ürünlerin tüketicilere daha kolay ulaşmasına odaklandı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 2,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
