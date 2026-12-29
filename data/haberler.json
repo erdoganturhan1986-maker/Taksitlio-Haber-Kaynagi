@@ -1,7 +1,51 @@
 {
- "guncelleme": "2026-12-28T23:30:28.805837+00:00",
+ "guncelleme": "2026-12-29T13:00:02.685509+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "b8fc99e2d4e7",
+   "baslik": "Daikin'den Özbekistan'da 107 bin metrekarelik projeye iklimlendirme çözümü",
+   "marka": "Daikin",
+   "kategori": "iklim",
+   "oncelik": 3,
+   "tarih": "2026-12-29T10:28:28+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/genel/daikinden-ozbekistanda-107-bin-metrekarelik-projeye-iklimlendirme-cozumu/706483",
+     "tarih": "2026-12-29T10:28:28+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/29/thumbs_b_c_72137ded71efa03a0a83b9accc82a6c3.jpg",
+   "yorum": "Daikin, Özbekistan'ın başkenti Taşkent'teki Centris Towers projesinde iklimlendirme altyapısını sağladı. Projede 10 adet hava soğutmalı scroll chiller, 108 dört borulu fan coil ve 18 karışım‑taze hava klima santrali kullanıldı. Sistem, ofis, perakende mağaza, restoran ve ortak kullanım alanlarının bağımsız ısıtma‑soğutma ihtiyaçlarını karşılıyor. Enerji verimliliği, düşük ses seviyesi ve modüler çalışma özellikleri sayesinde işletme maliyetlerinin etkin yönetimine katkı sağlıyor. Daikin Türkiye, bu büyük ölçekli projede mühendislik ve yerel destek gücünü bir araya getirdi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "2acf40d95a62",
+   "baslik": "Türkiye'de telefon numarası taşıma sayısı ülke nüfusunun 2,5 katını geçti",
+   "marka": "Gündem",
+   "kategori": "telefon",
+   "oncelik": 2,
+   "tarih": "2026-12-29T09:42:05+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/turkiyede-telefon-numarasi-tasima-sayisi-ulke-nufusunun-2-5-katini-gecti/4174420",
+     "tarih": "2026-12-29T09:42:05+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_72ce40d7fa17e457b796895a71c88d30.jpg",
+   "yorum": "Türkiye'de telefon numarası taşıma başvurularının sayısı, ülke nüfusunun 2,5 katını aşmış durumda.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "e40751d548f0",
    "baslik": "Nakit ihtiyacının günlük faturası: Ek hesaptan çekilen 100 bin TL'nin maliyeti ne kadar?",
@@ -295,6 +339,154 @@
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
+   "id": "6d53c5e9a033",
+   "baslik": "TOM Bank isim değiştirdi: Hadi Katılım Bankası olarak faaliyet gösterecek",
+   "marka": "Tombank",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-28T08:35:40+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya Gazetesi",
+     "url": "https://www.dunya.com/sirketler/tom-bank-isim-degistirdi-hadi-katilim-bankasi-olarak-faaliyet-gosterecek-haberi-852442",
+     "tarih": "2026-12-28T12:48:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDZxOWxYdU1GWnZJODcyYWM0dndZdHFrV2hfWkV1RzQ5SmpxSWZld3BvZ1RqaHNVLUNOSktucGYtRDJfaW5kSlRUVGtpYlQ3clpkZVc0R3dLbkJqZFpwUEh2UzNpaGFhWi1xVHFMZUFydjRLZmZNcURHbGNHTE1ndmczeGp5aVhxU0xsWW95a3NuMU1KSDk0eGFLcXZJN1U?oc=5",
+     "tarih": "2026-12-29T08:49:29+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Finans Gündem",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXp1NHFzVjJfUDBiOWxKLW81SVZDWnhIWmJ0OXpseHFQMGhlV0FJWmNHVkJxOEl6b1pGX1pFTDBUNGRWMEFPWTVnMXBzWm1TVW9GQW5xdGw2Z3UzT2xQQnNGWWdRd250MVk5X1lXVlRseVFwaGdVdFhFS2oyd2l3SjZ3N0s1aDB4bXVpTW1lbHBvTFZvQURkYV9IbG03VHJEQk9IZTFpaFBVVlhJa2VrVW1oWDh2UQ?oc=5",
+     "tarih": "2026-12-28T08:35:40+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeşil Afşin Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3ZwVWRLMmVCdDNHcVFYelNKNVFGUHBrTVJkSnNQaDQtaDNndzV6RHJTVU8xWnNxT2Z6ejREYU1qMWk4NHUyS216aFI3MmRrbU82akRyUG5Gd0k5bzdhY2FnUkFHa1RyU0xfbFlSY3lpd1pZZXc3NVRielFwRXNjWWszU3cxY19BOGxV?oc=5",
+     "tarih": "2026-12-28T09:02:05+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Foreks.com",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQm4zeG9vSlNlTXp4ZG1DYzlTMWNHTXhGQ2gtWUpGaktBRXNEcThteEt2MzNUQWhJQ0M4YXRyUUdlZGhMakxFcXRES3Z2cEtlenFteFFWZXlJUXRZcVpVYzdkaGRlNnNMZ2pCa0FNVDAtcG54bC1ZcndzdFRWVlNyQ0xmUUQza0o4OUNKWERhSkZZeGptS2tGNUNvZ2RzUDIxV055SXBBMkE2ZW1xX0dqMDQtcmFCVVVlZE54V25NX2JFNjdEM0dmY01hV2drZFJjRkVuT0J3bUJDNllYWXY3d05NT0RTZw?oc=5",
+     "tarih": "2026-12-28T10:04:47+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "politikam.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbGJ1eEtpb09TejQ4WURhVHlxakZGMXA1MzByWmc5czNZQUhpLVdUOHdvMVF3Nkc0SlU2bk9Xc1BjTEc0MTZjejBBeDdOU285S0FuSUdFeVI3WFJDZ0hsRlF2Q1VFREZPREFkajVHbm54eFRVNkNaYjR0UVZWRkFrNzJxektCeDA?oc=5",
+     "tarih": "2026-12-28T10:38:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Fuar Dergisi",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMFRtZERYX2djTnNkRkRvNFZ0aTB0d2VrWXB6RGhfQnBXeFRiR2NyTnpWRldGMEdCM0xyV09nZlFzRkdMOFZmN0dTajRucFpjQmJKeXA2TTl1R2xkTU5vdzgzRWUxYmFWclZ1VlJaSkhBUmE5dW1BeTR6dS1WbkVrSWhB?oc=5",
+     "tarih": "2026-12-28T10:51:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Fintechtime",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWEpaWDlBX3UxZVZqdWxhSWYzTjM0VTFOSDdGZllWZUI1SjIzRkM3emRIc0ZCb09jdHduLWR5NVptZjZEU2s1MWFKMWZVNjlibktHWXdYeTJoYXVmcWVZbGlacloxX25WSVFNODBYUzc5OGJUb1pIVVFiczJnSFF6S0Nud3RMRGF0ZzNkZy1QNzB0bHM?oc=5",
+     "tarih": "2026-12-28T10:57:55+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haber TR",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1gwemFIQVdHNGJ6NVFEZmwzd016R1pxRlpZOGltOXk2SnVQWWhPNmF6bnlqMGRoTXJ5aUpVWE5BMEowc1ZPV1ZlOGJ1T1R6V3IySlM0Q01xOWlMMHdZMnY2aEh6Ym85TlpnNjdTVlNJQ09oLTRrY0FlNWxxY0ZOTmFaRmV5SnpueGVOQVpB?oc=5",
+     "tarih": "2026-12-28T11:05:50+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "FintekWins",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTkwTUprSGdqV1otQk9uUEVqSGktN1g0X28xZFI0aWxlSk5FTUc2WENHX0V0aTZOby1EOUZkZ3h3OXJQS1oxNC02Vk1BV2hGMHZXbi1TNDdjUEFIMGxSaThUbUtOQWU0RVlEUEZVNFlMX2t0UGljVlFjVUZzSzFId2hBU1FvdVZ3aWtLVQ?oc=5",
+     "tarih": "2026-12-28T11:23:07+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Milli Gazete",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd2QwbjRtbGZfNndablpFaC11bElqWlliTnZmNTR2aWZicEpsTDNaX1lCcVMxS1l3Sl9qeUJ2elNUdjlBblEwZmloemtzS2lOQmxzamRlQnBzdzlmZktabDZ1cmhIUUpIaUFSSHhoOE5nMXhNZTZ2a2JfalFPNnZCY0xTNGV2MXdfRUV6bHNxQWVWOERyT0ZWclA5QVJyOGRaR2UwMXJUVW55YTNrbWlkSHZQTXdaWVMteGdPUjZqMGFtV2JDbGdJYXhQSWd0OFhDdkE?oc=5",
+     "tarih": "2026-12-28T11:24:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Bakış Gazetesi İzmir",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02cU1YcERUY19VQWFGZlNBMjVocmFuRG16MGIwSzNnZkFMbExtV093amlVeTE2YTNwSmVqM1NkbS12SmdxTXFUYmIwSFo2M0tYLXcyLUpDbkVrZ0ZLR1ZhclhZaUhpbVdwNFhhNjRfVXNxUzZHOGx6QW9nZUFpQQ?oc=5",
+     "tarih": "2026-12-28T11:33:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnQwSnhaOTI4c2dRVV9BZWtwUkVoR3BOZFJrVktDVTJSYVoxajlDS09hd0ptSE5DVEdiMnM4NkhoX2l4LVJpa0JHX3VMczJtQm4yT3lTcmhTY3BxcjVNMy1vUzZYRTJicUlpbzR6NUtJLW9vRFBGYnVaTVlCNElYekZPTDdDc0FaOXVCT0R0OGxGQU5uTzZfNzZn?oc=5",
+     "tarih": "2026-12-28T11:42:35+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "bursa tv",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGlLQ3J2ZU9FS3ppZjNkZEpLTEtMZ0N5V2tVUzZpUDNyeGhfZVRqUE5QY2hOR0RJYVBJd3hLd1pnRjdqTTM3TFZ4aVlfQ2ZMTW5NWTY5NEpwbEQ3ZWY3YTBBUVl6ZEgzV3QzRlMta2sxeHB1WC1UWG1kanktZjI2MkdIQVp4NHhl?oc=5",
+     "tarih": "2026-12-28T12:36:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Enerji Ekonomisi",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SaW8wQUtFZ1hKRzEwN25VT0p6Q2ZsdE01UnNxdm56QlRrVFF4SkVsODk3TVFjdmhwcFNfQlZwZDhpZW96S21DNmNaOHBJWkpkbWxCcjBnYWlxUTVkSmxnVlJxWm9sTHRCVlFBc09HbXBxdUp0Sl9Wck12V0U?oc=5",
+     "tarih": "2026-12-28T13:32:41+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ekonomi Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUF1dVdjLUZ5dmJQclM2dlVoajBIZ1l6ZHFscXJOQVZGMl9aaGJpRC1fRXFvcHhZUS1HMmhoMmpDb2dLcnVzY3hKRzhBdnhzNWRZV0R4OWh5aGdUVFpjQWxTYk5CYWxUcmxRelJZRkxOcVh4S2x5Rmlyb3RBVmQxaTkwOG5rM2FfdGJxR0w4a3FSQTQ?oc=5",
+     "tarih": "2026-12-28T13:50:02+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Herbir Emlak",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEU1RXpDTnBzM201RDVpX1J4bnlqNmg5LWlJa3M1VFVROVVDYmg1ekNGbGIxU1hOTnVNbmxuNFlNMjNuNlBmTTFyMllMUXFVeGRCZkVSbzZQelUyNnJ0cm1Jd3NNMWxxNklmb0hGUXZTbmxHRWZtZFFETVdDdklCTUVvSGFSY2hCTHAtMnh2R2c4LWRjbThN?oc=5",
+     "tarih": "2026-12-28T15:43:11+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ayaküstü Haber",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2J2MkVfZ1E0cHZQMlp5bEY1RXR2ZEtLTEJsU25zcnA2Mnc3NVNpQ3lkYmpTd19CYmVaMHc1bkoydFpldjBZUEhweGdMZ285QVZIUTZNLWQxYTl6OFN0T3BiZll3emx4LTZabkx5ZUdVdWZVRUtwNl9pX0tERzc5Ug?oc=5",
+     "tarih": "2026-12-28T20:57:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "N24",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUk1XbFpKb0ZVODhsSEx4MGVXcmpXTHZBRk5KdF9DSmQ2UVVVTUdfdFFFTVFMX2VwY0duWGRCUEFHdVgzaUx5X0hvMFY0YVJ5TmgxR0xmbUlHTU1kczI2NXdnbWFOV1VFNVgwQ0dTT2UyZXFXR1RJWTFsMGVGNWwtc0lMWFI4SlNuQ0ZVZk85V1BKUQ?oc=5",
+     "tarih": "2026-12-29T00:06:43+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "ekovitrin",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UTGladk8yZzNJX0VBR0kxMHJOSkF5MEdpdTB6X0I3VUw2ZlVUMGdoYmxKc0FXUkhZemVoRVZOTlkwVjI4UGZsOTg4TUR1UHRhanM0WlktdUtVZ3dlVW1TQU5FOWJQQldvVDBIRUtDakR0OHllZmxlOVNRNA?oc=5",
+     "tarih": "2026-12-29T06:11:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Kamu Son Dakika Haberleri",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjZHNVZNWml4NXFERVczS3ZMdlY5RlNRRGJISXNZM2pkWEdNdTVITi1jRDZ3amt0emlGT0tDY29Nak1SdHgybnpfdW5HU01Da283VEU0bENyY3E2SXJaNjM5dEFnci1FbUxjWWFTeGpQYkRPQVZSdncyc3BQVmEwMFlmaTBpeFVGZWgwSnNiTFMwbm8?oc=5",
+     "tarih": "2026-12-29T08:20:27+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "egirişim",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdExhVk9ad3hfbTRzMHdXM3ZzSnNyeW5KLXpSNGltd0hCOVJjdFQ5clZEUE1vN1hFVXUwYXhZd2o4TXozUzJ6ZmJERzNQRzVfcXdkVjlWb3Z0SjI1M3o1RXZYUjRHVXJILXRYV3lDd0lvNHR1LU00YzBXWHlGZUtwUmNJeVUyMDVXb05ZX3BOUQ?oc=5",
+     "tarih": "2026-12-29T11:23:54+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": null,
+   "yorum": "TOM Bank, Hadi Katılım Bankası adıyla faaliyet göstereceğini duyurdu.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
    "id": "cac0366107e1",
    "baslik": "Kuveyt Türk Genel Müdürü Uyan, 2027'de finansman maliyetlerinin gerilemesini öngörüyor",
    "marka": "Kuveyt Türk",
@@ -307,6 +499,18 @@
      "url": "https://www.aa.com.tr/tr/ekonomi/kuveyt-turk-genel-muduru-uyan-2027de-finansman-maliyetlerinin-gerilemesini-ongoruyor/4173055",
      "tarih": "2026-12-28T08:24:13+00:00",
      "guvenilir": true
+    },
+    {
+     "ad": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOXzNiQjBQZTN1WmZqTF8wQVBzX1NZM2txYWNMbm00TVJMbm9XR0dmNEdPMktqd05PMVFqSXB1cDZkdC0wMWI4Tjk1eFVTelh1MlRlSktjaGd4ZjFZSlR0bHV6U3ZiSzZLcFB6RDVZWE9rTVU1Z3p2SXdqVVZYRG5aWVg4UTN6YTRKQnFDSkFMMmhRNDVZZjR0aGhpc3RHUklQc28wLQ?oc=5",
+     "tarih": "2026-12-28T10:02:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Banka Dünyası",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mRlo5ajNKT3FDQm13aHh6b0d2SHBsNnQ0U1NMVzdLeHc1VHVQYXdYODJoVVFOVzZHU181em9EZzA3WkhSekEwRUhOMTBXZklaN1RxMlNwV195d0xRTnctQ25ZYk16LWVSaDNkOGtUNkJMUHVTXzV4WEpUQTVybVE?oc=5",
+     "tarih": "2026-12-29T05:30:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/28/thumbs_b_c_d5fd2d32240fc6b00031869c59e32f09.jpg",
@@ -336,6 +540,82 @@
    "neden": "",
    "gundem": true,
    "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "e25cf12c4e3f",
+   "baslik": "Beyaz eşya sektöründe daralma sürüyor: İhracat yüzde 15 geriledi",
+   "marka": "Sektör: beyaz eşya",
+   "kategori": "beyaz",
+   "oncelik": 2,
+   "tarih": "2026-12-25T23:22:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdi1GcF9qNENvbGh4VzFQU1RxdzVteTRRRG1rbmNKeU1wbzBwQzlvcDZicHYybnNBaW1YbmVXOFRFMHRsbXBBRDFBbFZwQnRZUUxOeVA2cFB6MUJuaU5MbENQSDdILTJOeEtVQ1VNUmQxc3hQYXR2TkN6MDR1RnBGX3lFMnBmczF1OUpyVFh2bWY4cW5YenRLV0pEUU5aTE1JWWt2aTlmc2pvMnc?oc=5",
+     "tarih": "2026-12-28T06:18:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Para Analiz",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcldCekZLRlVpQ3FlZFppR1dEczd1OWRMOG1zUXFIejJ4VE1YYUs0Ty1Ua3ZKWENWTUQ5WkFralhIYmk2cmZ2eWsyN2lBQXBGOW5QZDk1eTM1Yk5LVEphWUxhNmlRem94cGFUeHVVemp6bUdpUjhIcE5ub1lrdllqSUJPdGxId01id3JtUTBVeTVzNTlvdE16VnNYaFlMZmExN0dVM2Y3NXFicFRaelQtMFhDT3Q2QUE?oc=5",
+     "tarih": "2026-12-25T23:22:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Foreks.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLVlaLU4tY3F5ejJqM0pDc3QtR1lmU3RyZUM5MW9yWjNpcVd1LVNfUlVnVV9VYjk3YlVNNXduaVpVMnBjN3NMNlRYQldDQ1lhd1UyMlhpVzg4ZmdWcE1IeFlQV010c0lkXzdxTzFQX0c0QzF6cGM0R05KMGJaWUMxcU11aTk5QXRGR2ZOd0FVQUt3amdsV01sOWYwQlVnTTBhUUpueGg2Qy1kUHo0RnB1azJOV2hPVUtFZFE?oc=5",
+     "tarih": "2026-12-28T06:16:21+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUVzUXZnNjlwUmZHX052RHc1RHNjUUI3WE1YdWhyamFMUk9KTnMtS3FhLVRHQXpOZmpndlV6Q2Rrb2pVRE0xRG1KSVdubHdpQ3I5TVRmVVF0YXdrMVVoaXdmZDJVWHg3SmU5eUF0clJMVHhmSEdMeHVZX25LRUhXMQ?oc=5",
+     "tarih": "2026-12-28T06:32:50+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tYndKdnM4QWdpaGFsZU43am8wLTZQTjJHbnhRR2h1dzRfN1lrWDVIR1NjYkloYVI3OWtWNTAtcUdHSFlqblltME9OY3JuWlpyaDFGeU4wNXJWUTl3MkZ6SUc4UVc5SVZzTncyZjA1azdWemVQTVE?oc=5",
+     "tarih": "2026-12-28T06:45:21+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVBqTXJQTWxoUzJzSGQ3Z0hJTldQVTdfYmNCMDJ6U3d6MDdNODlyYmRpdnFURWx0LVhoSEIzWGlzVTVZVzBtVlhZWVVEU2ZxZVhlTDdyQUwxaXVQVklwN0xfT0N5TEFqZm1Jd254MnNNQlNMX2taa1N1aUpoUUdKVXc3a0JHdVU0cnA3blQ3YkNpU1JHbkVPWTlueGFLSW05?oc=5",
+     "tarih": "2026-12-28T06:50:10+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Adayorum",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc3JPNHV4RXNwU3gwbmlOaFZvdGE1djl2NG5KU1ZEMXVkQTYwX0JXU0swbHpsSlJOamJZemkzZGtwaEhaelpCSW1kYXBTZjJJcWg1WWE3cl90eDhiUlFmU2djOVpuWmp1bmQxUnZkLXBHWmdLbVZoSjFPRlAtMG9xQU1qRTFwWER3YmY4ZGtBMkVLVGdGYjA2NHhYQk5tdnRHTDVBaUl6VXp0b1duTmfSAbMBQVVfeXFMTzVaN3JBaW5EczljeVRiVDVuT2czLXcwNjlhT3YzM3Nyek84d3U0NzlKQ2p0MmZDbWxLd2hrTkdCLWhzdVhfVFdIWUdSQ2s5cEZyZ3JYSDZ5U3VXa0p3dVZPWEh5U0ZET244Tk05aGlfM0x0R1IwZEV4b0YtUnY2aVJUTDF6cUI3Qm5nSkI0M0F0UlFTcEpmdFZURUhuVXk5dldSamNJcXJTei11UTY2SWwwbUE?oc=5",
+     "tarih": "2026-12-28T07:56:39+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Ticari Hayat",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNWlYeEpkNFJMYjFLTmJfa3gwUk9kd1hhc2JUTEtZV3cycWwyVUpvemxmVzNmSU0yWkJNY1BKN1FUOTVCc0oxM0tkV21OLTN5VHhhQXNWZzBiZmRYdy1rYzJSWG55M3BQbVJiTDJ2S19QT1BmSHFjVEFPYWEwSHRYSWdMS1NvQQ?oc=5",
+     "tarih": "2026-12-28T08:28:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeniçağ Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ1pJdjNnUkJjTno5VUt0cVVya1paeGRwMm4wOHUzdEN1aUFaaTg3VnlqMTIwVTRyc2M0Z0J2Z3NNOVRZUWYxc082a0hkZ05sNnRicHNTOGJyV1I2OVVqSnhQeXJJSHUySTZaY0dJbzFYbzBuTXdWRXVoT1N4UW1ubVFTTk9MYmhXbHdTbkJIcGtnTmU3Q1ctUjNLaTNlMFF3TFROOFNxcXBsMGVRY0F2djRLbGVNeUl4MjltRUhVdw?oc=5",
+     "tarih": "2026-12-28T13:53:12+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Kocaeli Denge",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmJlSEJzLUh1dzMtMDVMMm0ydE80YUZjTTNHc0ttZU52YkkwNHFMc0lPd3RMMU1zM0xpSlNrSGRhdGN6ZkR4Ny1nN0NiVktlRkVwZHFXNjVJbGFFQ09yb2Y2YndHV3dkLWxzMkY4Vy1zQ3c2eFlSZFlIa2FndmRWSVNsTFI3ZURtaEJKaEptaVV1U0s2aFlBSm5YYThLNEdzdXkzTzBvQWswdzFTaks00gG0AUFVX3lxTFAyLXBDaTFGSTUwbFpPc2NaMkhtVjZZWnN6VU5fcWZQU3BieWU5NUdtN3JBNEl2MjlNQkc0NTNVRENJZ24xR2NJYlhaQ1I1b2NpdnBaRWJEaVJCeFoxcEdud3lPSnJnREdXRWhXdHhxSF83WUprTVN2WjdKZmJzVlFsQWs4TFFpVVFIN3BhRTJGanFYRkZ3c2hEV1lQb1RlYWw1cnZVVmlRSTlxWlQ0NXQ5V3dqcw?oc=5",
+     "tarih": "2026-12-28T18:04:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": null,
+   "yorum": "Beyaz eşya sektöründe daralma devam ediyor; ihracat yüzde 15 oranında gerilemiş.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -4166,56 +4446,6 @@
    "neden": "",
    "gundem": false,
    "onem": 2,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "444b0c7b1a3a",
-   "baslik": "Kuveyt Türk özel bankacılık hizmet ağını genişletiyor",
-   "marka": "Kuveyt Türk",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-09T12:42:45+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/finans/kuveyt-turk-ozel-bankacilik-hizmet-agini-genisletiyor/706125",
-     "tarih": "2026-12-09T12:42:45+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/09/thumbs_b_c_f6581cf48c07961465ded88e7a54c0fc.jpg",
-   "yorum": "Kuveyt Türk Katılım Bankası, İstanbul Nişantaşı'nda yeni bir özel bankacılık şubesi açtı. Şube, yüksek segment müşterilerine birebir finansal danışmanlık, varlık yönetimi ve katılım temelli yatırım çözümleri sunuyor. Açılışta bankanın yöneticileri ve uluslararası temsilciler yer aldı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "b03bbf1f6bd8",
-   "baslik": "Piyasa Aralık'ta TCMB'den hamle beklemiyor",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-09T07:32:17+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/piyasa-aralik-ta-tcmb-den-hamle-beklemiyor-3797121",
-     "tarih": "2026-12-09T07:32:17+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/fed-den-bugun-ne-bekleniyor-3933557",
-     "tarih": "2026-12-09T09:35:05+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/09/ver1796801739/3797121/jpg/1280x720",
-   "yorum": "Bloomberg HT'nin anketine göre, Aralık ayı faiz kararında haftalık repo faizinin %36 seviyesinde sabit kalması bekleniyor. Katılımcıların 2027 sonu faiz tahminleri %27‑%32,5 arasında değişiyor ve ilk faiz indiriminin Mart 2027'de gerçekleşeceği öngörülüyor. Anket, haftalık repoya geçişin Ocak‑Şubat‑Mart aylarında başlayabileceğini gösteriyor.",
-   "neden": "",
-   "gundem": true,
-   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
