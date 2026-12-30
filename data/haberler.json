@@ -1,7 +1,53 @@
 {
- "guncelleme": "2026-12-30T12:12:38.369479+00:00",
+ "guncelleme": "2026-12-30T19:52:12.688628+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "79563d212264",
+   "baslik": "BDDK'dan bankalara yeni düzenleme: Gayrimenkul değerleme ve kredi sınırları değişti",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-30T17:35:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/bddkdan-bankalara-yeni-duzenleme-gayrimenkul-degerleme-ve-kredi-sinirlari-degisti-haberi-940767",
+     "tarih": "2026-12-30T17:35:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/bddkdan-bankacilikta-limit-guncellemesi-kredi-ve-degerleme-esikleri-yukseldi-haberi-852691",
+     "tarih": "2026-12-30T17:45:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3799273",
+     "tarih": "2026-12-30T17:58:44+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti-3939068",
+     "tarih": "2026-12-30T18:46:58+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191",
+     "tarih": "2026-12-30T18:55:21+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/30/bddkdan-bankalara-yeni-duzenleme-gayrimenkul-degerleme-ve-kredi-sinirlari-degisti-genj_cover.jpg",
+   "yorum": "Bankacılık Düzenleme ve Denetleme Kurumu, 1 Ocak 2027 tarihinden itibaren geçerli olacak şekilde gayrimenkul değerleme ve kredi tahsis sınırlarını yükseltti.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "4850d14eb5a0",
    "baslik": "Daikin'den kış aylarında tasarruflu ısınmaya yönelik tavsiyeler",
@@ -22,6 +68,34 @@
    "neden": "",
    "gundem": false,
    "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "a2a0fc47d663",
+   "baslik": "İthal elektronik eşyalar için euro cinsinden bandrol bedeli değişmedi",
+   "marka": "Gündem",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-12-30T06:58:25+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/ithal-elektronik-esyalar-icin-euro-cinsinden-bandrol-bedeli-degismedi-3799220",
+     "tarih": "2026-12-30T06:58:25+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/yurt-disindan-getirilen-elektronik-esyalarin-bandrol-bedellerinde-degisiklik-yapilmadi-3938936",
+     "tarih": "2026-12-30T10:03:35+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/30/ver1798613967/3799220/jpg/1280x720",
+   "yorum": "Cumhurbaşkanlığı kararıyla, 2019 yılında belirlenen euro cinsinden bandrol tarifeleri 2027 yılına kadar aynı kalacak. Karara göre televizyon, radyo, video, set‑üstü medya kutuları, uydu alıcıları, cep telefonları ve bilgisayarlar gibi ithal elektronik ürünler için belirlenen euro tutarları değişmedi. Bu tutarlar Resmi Gazete'de yayımlanmış ve ilgili ürün grupları için 8‑80 euro, 1‑2 euro gibi aralıklar içeriyor. Kararın uygulanması, ithal elektronik eşyalarda fiyatlandırma ve vergilendirme açısından mevcut durumu koruyacak.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -4206,28 +4280,6 @@
    "neden": "",
    "gundem": false,
    "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "c3c4ca7de2ae",
-   "baslik": "Kasım indirimleri kredi kartlarında ivmelenme yarattı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-10T13:28:35+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/kasim-indirimleri-kredi-kartlarinda-ivmelenme-yaratti-3797329",
-     "tarih": "2026-12-10T13:28:35+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/10/ver1796909356/3797329/jpg/1280x720",
-   "yorum": "BDDK ve Macrohub verilerine göre, bireysel kredi kartı büyüme hızı Eylül ayında yüzde 45,7 iken, Kasım başında yüzde 9’a geriledi ve daha sonra yükselişe geçti; 27 Kasım’da dip seviyesinin iki katına ulaştı. Bu artışın Kasım ayı indirimlerinden kaynaklandığı belirtiliyor. Analistler, 2025 Haziranında büyümenin yüzde 77,1, 2026 Şubatında ise yüzde 59,2’ye ulaşacağını öngörüyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
