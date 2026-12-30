@@ -1,7 +1,63 @@
 {
- "guncelleme": "2026-12-29T20:56:52.118856+00:00",
+ "guncelleme": "2026-12-30T12:12:38.369479+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "4850d14eb5a0",
+   "baslik": "Daikin'den kış aylarında tasarruflu ısınmaya yönelik tavsiyeler",
+   "marka": "Daikin",
+   "kategori": "iklim",
+   "oncelik": 3,
+   "tarih": "2026-12-30T09:32:12+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/genel/daikinden-kis-aylarinda-tasarruflu-isinmaya-yonelik-tavsiyeler/706505",
+     "tarih": "2026-12-30T09:32:12+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/30/thumbs_b_c_f06a75bdcf856a4de2e2da2797b6a989.jpg",
+   "yorum": "Daikin, kış aylarında doğal gaz tüketimini azaltmak amacıyla doğru kombi seçimi, ideal oda sıcaklığı ayarı ve bilinçli kullanım alışkanlıkları konusunda tavsiyeler verdi. Uzmanlar, termostat sıcaklığını 1 °C düşürmenin enerji tüketiminde yaklaşık %7 tasarruf sağladığını belirtti. Kombi kapasitesinin bina büyüklüğü, yalıtım ve sıcak su ihtiyacına göre belirlenmesi ve yoğuşmalı, modülasyonlu modellerin tercih edilmesi önerildi. Ayrıca, radyatörlerin önünün mobilya ile kapatılmaması, pencere/kapı yalıtımı ve düzenli bakımın yapılması da tasarrufu artırıyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "f887c0de094a",
+   "baslik": "Yurt dışından 2027'de getirilecek elektronik eşyaların bandrol bedellerinde değişiklik yapılmadı",
+   "marka": "Gündem",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-12-30T06:42:28+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/ekonomi/yurt-disindan-2027de-getirilecek-elektronik-esyalarin-bandrol-bedellerinde-degisiklik-yapilmadi/4175306",
+     "tarih": "2026-12-30T06:42:28+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/ithal-elektronik-esyalar-icin-euro-cinsinden-bandrol-bedeli-degismedi-3799220",
+     "tarih": "2026-12-30T06:58:25+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/yurt-disindan-getirilen-elektronik-esyalarin-bandrol-bedellerinde-degisiklik-yapilmadi-3938936",
+     "tarih": "2026-12-30T10:03:35+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/30/thumbs_b_c_54dd965f9bf283055bce82ce0beed3c6.jpg",
+   "yorum": "2027 yılında yurt dışından getirilecek elektronik ürünlerin bandrol (gümrük vergisi) bedellerinde bir değişiklik yapılmadığı bildirildi. Kaynaklar, mevcut bandrol tarifelerinin aynı kalacağını ve bu durumun ithalat maliyetlerini etkilemeyeceğini vurguladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "9e7be097de74",
    "baslik": "Otomotivden beyaz eşyaya üretim yapıyordu: 55 yıllık sanayi şirketi için konkordato kararı",
@@ -3627,6 +3683,64 @@
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
+   "id": "3a0dac9d0c14",
+   "baslik": "Vodafone Kazandıran Günler 2 Günde 1 Milyon Kişiye Ulaştı",
+   "marka": "Vodafone",
+   "kategori": "telefon",
+   "oncelik": 3,
+   "tarih": "2026-12-11T08:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomi Dünya",
+     "url": "https://www.ekonomidunya.com/vodafone-kazandiran-gunler-2-gunde-1-milyon-kisiye-ulasti/116258",
+     "tarih": "2026-12-11T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Yeşil Afşin Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeWdiaHRwWXQ5ZDZjRDV2ZlZNZVhuTGd4dzNVR1lDU0lIY01mbWhSQ1J5enFZa2VJZEF5WUNDQ3FJUWtnVDY2aEJGS2x1elN6d3JIRXI5X0JFeVZEaHhlQXBuRTFkdWdtV1RXNlowTElJTU9MNWN6ZlVaQTZTV3RTOFF4Qm9mZWxraS01aGZGdV9YS1hSUlIwUkkySGhnYzJx?oc=5",
+     "tarih": "2026-12-11T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "dikGAZETE.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFBIdUNBRHppNVNCcE12MWt3VkxpZWx3Wk1UVDJPV0U1NjhZZHhaLTRld1pvVXdEYy1qRGNLeWJwUHNpU2RFRTFEb0RUOUJPZTJFV3JlbVhoMXZibXFHVWpiNDdxVlF6VVZUc1ZTMVZOT256TlhtbnR0UU1uRjMteVZSZ25DLTlDVUJ2MEU5ZjhsOVdiOTQxS1N6UXhhNHBkTjBiQ3VGZFY3dXJoUE5tbA?oc=5",
+     "tarih": "2026-12-11T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Mersin Haber",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQldCNnlYbnhNRmRKVmdoNDlIeVptWUItR25MZkZTbGJ5Tm1fNmNLX3M0eVp5WDBnX2ZXV1FCOUFmLXVseG5ZOXM1VjNadlJJM1FmZEtBZW96LWlCRUhlODR5VXZBalZqUzNYaVlNTm5qOWJWSElGc2k0ZXNTS1JudjZia3pMZnFHUUlybGNMWkFJMFB0X0h6N0xnRTZMQWlhZW93bzd1Qk1XNi1MY20wZnpYVWhqQdIBV0FVX3lxTFBVUmRCeW1fdVhPaldSbGlrNnhSVGczNXFBcEVPdFRjMHZONVVpNDBOb0xfMEJvdTZVeDZHMTRCb1gyMFVTeVY4MS1XWlFHUHdwbk5XU1l2RQ?oc=5",
+     "tarih": "2026-12-11T08:00:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "BTHaber",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeEp4aUc3eW13MzFIaUI2dzZxZ2kyN0VYRlFFa1ZnNzRTb0pEVjM2cGgxNXNYZFJpSk0yRGt2WjZOS21FSlFRNlBzQ1Q5SzZKYUtYN0FqUW5TdF85V2NPMThrVktEVEkyckhLUDVGYUM3Q1JyQkVmTTZfZWdTcDljQ1ZtM0tJbFpvdjFzeTZfdw?oc=5",
+     "tarih": "2026-12-11T10:14:35+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "BESNİ GÜNCEL",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGpWekItaE92RTJhZld4ZDRRWnhfbktIMHVvbHBGT0dwaGZsYWlod1lFa2xHLXNBSjlTOGdWOWJtbUhONGtsMFZsVS1ISnpRVzJ6TWRGMlRmZUFSUW95bHJ3b1JJZkhyQmpzSHlqeUROYjdOMFpZZW9VRHhNNDZKNmlYRQ?oc=5",
+     "tarih": "2026-12-11T11:26:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Alparslan Diyarı",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbS1JUy1qSlI3eW5xS1RCUUV0TE1VRHFtT0JKSG14YURIWUZuMTRYcWdrNmdCMWJTVVBCMEZkQUdBMi1DcG5DWjNoRTZWa2FrZDZTcDdJOTQyN05sM1dEVVM2dFZ2cnVNOTN2NGJYSWFKNVhTWHBRcTlNMjVKYTMxTkt2d2RIbXFBTUkyc0xlY1VXY0xKZlJjNTc2WGZFNzRIQVc3RUcwUVlkc3MwSEdQMDhMS0hLQQ?oc=5",
+     "tarih": "2026-12-11T22:39:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": "https://images.ekonomidunya.com/media/2026/12/post116258_6b1bdc278d0ef.jpg",
+   "yorum": "Vodafone, 'Kazandıran Günler' kampanyası kapsamında iki gün içinde bir milyon kişiye ulaşmış.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
    "id": "f391eabfb1d6",
    "baslik": "Fitch, Türkiye tahminlerini güncelledi: Dolar, faiz, enflasyon, büyüme ne olacak?",
    "marka": "Gündem",
@@ -4114,334 +4228,6 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "340d10e2a296",
-   "baslik": "Ekonomistler TCMB'nin Aralık ayı faiz kararı için ne dedi?",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-10T12:09:10+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/ekonomistler-tcmbnin-aralik-ayi-faiz-karari-icin-ne-dedi-3797322",
-     "tarih": "2026-12-10T12:09:10+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/tcmbye-gore-bir-numarali-suclu-kuresel-piyasalar-haberi-936790",
-     "tarih": "2026-12-10T21:00:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/10/ver1796904622/3797322/jpg/1280x720",
-   "yorum": "TCMB, Aralık ayı politika faizini yüzde 36’da sabit tutarak indirimlere ara verdi. Ekonomistlerin büyük çoğunluğu bu duruşun enflasyon görünümünden ziyade finansal piyasalardaki dalgalanma, yabancı yatırımcı çıkışları ve döviz rezervlerindeki düşüşle şekillendiğini belirtti. MUFG Türkiye Hazine Bölümü Başkanı Onur İlgen, rezervlerin toparlanana kadar sıkı para politikasının devam edeceğini vurguladı. Bloomberg Economics analisti Selva Bahar Baziki, faiz indirimlerinin Ocak ayında yeniden başlayabileceğini öngörürken, BBVA strateji direktörü Tufan Cömert, kararın piyasa koşullarına dayandığını ifade etti.",
-   "neden": "",
-   "gundem": true,
-   "onem": 5,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "9655699edf75",
-   "baslik": "SocGen'den yeni dolar/TL tahmini",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-10T10:40:06+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/socgen-den-yeni-dolartl-tahmini-3797290",
-     "tarih": "2026-12-10T10:40:06+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/10/ver1796899240/3797290/jpg/1280x720",
-   "yorum": "Société Générale, Türkiye ekonomisinin 2027 yılına ilişkin projeksiyonlarını açıkladı. Banka, 2027'nin başında faiz indirimlerine başlayıp Mart ayından itibaren her ay %1 (100 baz puan) olmak üzere toplam yedi ay kesintiye giderek yıl sonunda politika faizini %28'e düşürmeyi öngörüyor. Dolar/TL kuru ise 2027'nin ilk çeyreğinde 53 TL, üçüncü çeyreğinde ise 57 TL seviyelerine ulaşabilir.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "ceff8bab817a",
-   "baslik": "TCMB faizleri sabit tuttu",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-10T10:22:32+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/tcmb-faiz-3797289",
-     "tarih": "2026-12-10T10:22:32+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-politika-faizini-degistirmedi/4154348",
-     "tarih": "2026-12-10T11:01:42+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/son-dakika-tcmb-faiz-kararini-acikladi-3933902",
-     "tarih": "2026-12-10T11:09:34+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/ekonomi/merkez-yilin-son-kararinda-surpriz-yapmadi-haberi-850587",
-     "tarih": "2026-12-10T21:00:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/10/ver1796898187/3797289/jpg/1280x720",
-   "yorum": "22 Ekim'de Türkiye Cumhuriyet Merkez Bankası, bir hafta vadeli repo faiz oranını %36, gecelik borç verme faizini %39 ve gecelik borçlanma faizini %34,5 olarak sabit tuttu. Karar, enflasyonun ana eğilimdeki gerilemesi, sınırlı fiyat geçişi ve zayıf iç talep gibi faktörlere dayanıyor. Merkez Bankası, fiyat istikrarı sağlanana kadar sıkı para politikasını sürdüreceğini ve likidite koşullarını yakından izleyeceğini belirtti.",
-   "neden": "",
-   "gundem": true,
-   "onem": 5,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "4bc6492839ca",
-   "baslik": "Xiaomi yeni akıllı telefon serisini Türkiye pazarında ön satışa sundu",
-   "marka": "Xiaomi",
-   "kategori": "telefon",
-   "oncelik": 3,
-   "tarih": "2026-12-10T07:23:18+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/isdunyasi/teknoloji/xiaomi-yeni-akilli-telefon-serisini-turkiye-pazarinda-on-satisa-sundu/706144",
-     "tarih": "2026-12-10T11:52:09+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Teknoloji haberleri - LOG",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOG40TUpFOWhXcURqUE1ibFVsR1B4WnVRUktWQXJlcHVRZEtTeVdQdUZRS0RVQldpMUZUTzdONG9WLXkzRm5MRmt1c1ZpLWtSZFpfTXRCWFJUbVp2OU1vdU91T01Ca0wxbnJyU2dUbXZ5d19kUHMxbnV2cUlqV1d5alh3ODE2Zzk5OGx3elJwdVA?oc=5",
-     "tarih": "2026-12-10T07:23:18+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "ShiftDelete.Net",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rTXVTd1MtUHdtTWpYYUFvTXZxYnFrSU5FOVN2TjRTUzVoMlYwNXM1WkV2blJmNklXS2xORUFOZTJVdWZ2VTBTYlpaY0dqVnZRdExEdEpaVmRKQUZOUjlUUmtUUlJ6RjNDUUFSYUFoa09nQjZta1RmOA?oc=5",
-     "tarih": "2026-12-10T07:27:02+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Webtekno",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDUxRGw0YXBhTlpDZ2Yxc25HUm5zRHI5YWZVLXZLLXRRV2J1TGw5RnMtQm15VzdDQ0JrYjRYN0pUck1TZFhiTnhVMGRFRmVhaDg0LS1VczZuY3FzRlRsOTJfbDVXa3ZZSkc1NFIzSER2Uk1oVWhiMUJMa2cxdl82S1JDTUhiLTg?oc=5",
-     "tarih": "2026-12-10T07:55:57+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Technopat",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEt6ZXZUUDBGdlBMd3pkV3VpR3hoVHNiS05oTlV2X3l3S2JfM3pPVVZTOWhiSUxTSHU2Wi14LU5aTEVleTBmbi1QYUowc0d6b1lCa1VJcG1tRnhROXdrTlZ5aGRaVE9KTGFIekJyQ1Q1cUlGWEI3d1ZVa2JkX1VDaUhja2NoZEdaQ2l2ektR0gGTAUFVX3lxTFBOdXRWZnRvV1VBSHgzSi1pYldXQXp2X0VtSGZIT182X1k5UWVGdlVkc1ctTVo5cEFJeENJNVRic3NQTWYxTWFwdjhrYnRFbDhIVVhiR2dGN2xGeGRNOVpCM2R0MHF3dTByTURpeXB3MXd5YmF5TVdueFRibXhfam4zc3BFLUhIOWJvcmZIS3lXT2c4UQ?oc=5",
-     "tarih": "2026-12-10T08:11:59+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "TRHaber",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVBoaTdLVFhLcHF4MVR6bXBKN2hoNE5BbVd0OVJKR181TjRTZkZFX05Oek5ZMUY0YnFFLTBZa18xZFZ1VEpReDBMMVdRNFFuSzNhcjJmTXl5S1dXMk5tdVFWQTlQdlZRZkI5TFoxU3EyeTQ3TFM2dWRxY09PY3pndGFfc2dKV2Zkelo2UnRIUkk3VGFGMTJyTjNfTlJyU0VzNXBKZUQ1dUtITGdJSE5HV1haRDhyZENT?oc=5",
-     "tarih": "2026-12-10T09:08:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Platin Dergisi",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGFxcER4TlBWN3EtR2hid09DMHpfWnVubHBIX2pCdEptckNBOFhack1DU3ZpMVVoZmJ5a2Roc3ZENFJmdGp0aUJVMmlaWTl3VDhMdXh4d3BTNHd4Q2xBU0JXX3NFcVFnS2hQOUJCOWZvMmtZaWtYUWw4U0xyVHlCcGRVTnZncFEyVWZtdTV2RnFmVGstZmlmR1Z0b1BkQQ?oc=5",
-     "tarih": "2026-12-10T10:30:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Hardware Plus",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PcThtQ3pEN1MxTzluTDQxX0xUSjFweG95OUg0Z3lmZDNYMGxoNGl5VWtFLW00Y01RajNfV1FfQ0szbU5ZVXUyb0N4QlNNa244Z0xuVmN1X1BSMUphcWVON0tPb2c2ME1UdjcyNGdaSHBhMV9kN01R?oc=5",
-     "tarih": "2026-12-10T10:33:45+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Webmasto",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeThmaWpuaTNMX3k0SFZzaVZnVElMeHh1ZS01Yk9GT1hKTnBjc1llOGJZRllUaUV3eEVQQWwtWHhsUXY2OTZ6MVZ0N2paRkJnRkE5T3pjQTl5Zi1PNEx0ZnhSUm9MM0xIa0VycTAzWlVaZzE0OGQ1RDdHV0R0UWYweHVJRDdCYWRRZEE?oc=5",
-     "tarih": "2026-12-10T10:36:53+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "MaxiCep",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGNVByWUROOC1XTTNJelJmZThsOV9rcnBRekRYeGg4a055UDh1RDZlbEJreV9HMG9NbGFNcDVGR0xKeUpiOHdDYUJwY0dHSHEwd0taUkVJLWxaMVBBbjlpQklLVXJNUjhsNlVib2drSkI1QUdTbC1PUnRtNFROTm_SAY4BQVVfeXFMUGhpNkViRDI4V1RGY2c1NEFuX1I0Ui1hZDNwVFAxTGtUM1hUY1dSek5rWTg1cmhhUmRvWS1tVkZKMHFFTjdYQnZlOGVpdmJiVUl2OXVOakZRSkt4YzgtZExBbFZ4VkdYS1p4Z3hxbVgxdnQ3OW5TQi1MSjNJWWhiVFhNQ20yUzZyVXR2OERfQQ?oc=5",
-     "tarih": "2026-12-10T12:10:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "DonanımHaber",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU2hyV1hDR2hYTGVrd2xfRVZUX0Y3QXY5NUlMdHBFMzFwYkFDUThsYW1BaEdDZW9UdFREblpKUl9jeDhPakpDNG5sOHRpbDJSZTRaRFFjY2NjdnRUSDBjelF0RnhUNGdxQ05UTUl4Y2dLeGs1MWw2b3BSNnZjRUx3bzhkVFd1Zw?oc=5",
-     "tarih": "2026-12-10T12:38:26+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "R10.net",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdDBsb3QwckxCa29POEdDWUI5SEhRdWtXalFjUkpkT2JONHRHOS1pV0dpZHNGcmFzQ3d0S2JSME1rcEk3Y1J3UHNveWE5R0xHQUpSdXpOZjlXUmdRdmlhaEhkSmdzYjU0SDZrWnAzSGx5emVpdm10WkxZYXV0b1FZdnJ0Yw?oc=5",
-     "tarih": "2026-12-10T13:59:17+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "TeknoBurada",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2Robjk4aE9GR1NDN1JEbWJaWERJbWZLTXU5TXhOSWpLazl3b0ZISnNFU2lLX1BYb0V0S2w5VlNpOWVmYVNVcEs3T2R0QUdTeG91X0Q1Uzg4Z1NyaHoyQUFxTTB2ZXdXMTNIZk93bjdybWpxY2dpbEpENjhGVVQ5STNyNG5MWjJJb3NxZHN4Q2ZGQkdxU0NnRE1ZR1VXY19ITTU0TUJtb9IBrAFBVV95cUxQcXFNRW9GcC1ZQjJTb0lUbThQRm1IZDRpS2FDRmJvbFVhZlZ6eVFzWGRqYnhOc3kxaHMtekVBNHltbFl5S0RFWndzNWZjdjNXTV85X1BDcWhPaEJOS0JDZ0xvZ3NXeEY0RzRDTHhwMXY2OFVrNHFNdUZwMnpFRDYxRHNoTlVqLVkyVjFDeUM3dWhKTXNFbjdZaVlTMF9taWlVSjRVczd1Y0Z2a0lp?oc=5",
-     "tarih": "2026-12-10T14:56:09+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "PCHocasi",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEJfQ2I2UnJsNDQ0TVZYYUFidi03MkxXZzBiZXZCdGFjUGV6ZVVGSWpCZkJhdUwzSlNmVmItZUxGOXp3RTAyVkY3YmFRNmtQaXNyMTIzVnJwRHBBdVItRWV0RC1Ibi12eFR2RTI4VjZsbnoxY1o5eFpmdVNtVzhrWEtucEoyYzlDX29oRHdCVXhLZEc1X05Mc0I2S1BNb29xbzdr?oc=5",
-     "tarih": "2026-12-10T16:39:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "BT Günlüğü",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUU5rMFZsbGNsYnRDVmtyREpoN3lNRFh5SGNVOUN2YW41RHgySlF3VkV6eF9SRnFPa2FUa1BkV2NoclJQTW9oQnpoS3ZFa3BwVjB0S2ZPTjdvMEtpSWx0QXdNUnotckdyVW5XT1B6RlB4OEhvU3BmbDRKQ08xb1pMYndOaw?oc=5",
-     "tarih": "2026-12-10T17:24:50+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Nirvana Haber",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSzhBeWNuc19YdUNUQTREbWtpeURGTElWanNHeEFJVC1ZMTg2NjBkUnYyRjVkVFhwSGRYQzFRYkVMZTFDZi1tSVFxUDFaNUk2bkpZdFNidS1od0FBdERObDgwNXdlVDhZalVEUnVmNV96d29Gc0xoN2lxZDVtYXJ3WDBpZGM?oc=5",
-     "tarih": "2026-12-10T17:36:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "İndigo Dergisi",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GVjBEMXNZOWhzbUpqV3ZzaTl0Y3hManV1cy11elcwOWNLTmpzaGd4VGNhclQ3ZXRQeWJZSnVLZTBHU2FRTlRwX1hTUWZRYks0SUh1cnY4cWFXQk5KeVMwZ25DdXFtN1RpQkZRc0tzaFRBNFU4TXF2Yw?oc=5",
-     "tarih": "2026-12-11T06:45:41+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Ensonhaber",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMjBNWTI3NzVsZjJVcVdSNW9scFFnNzdaOEh0X2hVWmgzcnVNcThDLVA3OEVIeE9sdUdNVFJiRjh4Qmd5d1c1akVBZy16QTFpVVpDbnlYMUlLTDQyTlpjT3J6SGlydm9EaWx0T2hVbVN3eTI5RGpiWE5rMWJnWlZ5bTk0cGI5SV9ZWlBqMlhMVDM2RjVIcGJNV2x3dmxDZV9BWk9yTk5EcXZGRG10XzFxZQ?oc=5",
-     "tarih": "2026-12-11T09:12:41+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "İlke Kocaeli",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYkgyNFBnYmpVT1NCNlVGT1QwTDRTdk5mZENZaEpINDE2dElJejE4bnBVVFBWb092RkhnUi1RS1g1cHA2aVowbWhPZnpfRnlGM3haa3VaMVAyazFVRVpmZENkQjhOQWFvbXl1Ulo5UnJ3dW1ld0dfRktvT3J5VEZIdFJOeVR6aXVuOXl0MjlETy1KQXJuSEJ1a181OHRGUWZJWFdEZGJ4LVQwUkhYUnZkWVFLbFdlcXhkMjVRMnhfbjQ?oc=5",
-     "tarih": "2026-12-11T11:45:51+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Analiz Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUUt2cFowa0hNaXZnQk53SEJ4aEZ3NUhXbnFpNDgtdmZ5c19NaXBTR0lIWWtoQ0NRdUYzV09hR3gtOUYzU2FFYk01SFNMNnNPYXhKVnczc2FvakdxRFFYUHd5TzJIZk1Ld0IzeWExYTdWbl9iTVk0Q0Y0Q0pBb2tBQ0lEYUF4OVNZMnRTTXdyV3JPQnpS?oc=5",
-     "tarih": "2026-12-11T17:30:30+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Milli Gazete",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRm95U3h2TTFYVE8zeFNSSjBWc1k4VGViMU8xQWxtbTBwQ0otQWlibmNOZ1lKdWpOS0twQ0RKbnlYVDBrbC1XcWJqODVfS01jOC1IdkU3ejhzRGxXbmpHbWNvTVBuOEdOUXREaTcwZEs4UzlYcS02VzVOZXRKQTNScU1CcTVUbkNJcm8xZVJOckg5M3FhbDdtUE9Gd3RSa2swOXNGQnAxbnZ2QnNIUjljOFRxLUlubEgwaWNiZWtBbEl4bENWUC1tOTBWNzBGWVVhcEFj?oc=5",
-     "tarih": "2026-12-11T17:56:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Afyon Ana Haber",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkFsaFNDaWRZWGE5Z2tWMDU0YzBHTjF3YlVQYXNaYk5BR0tIaGI5eDJsV0E1WkZKaUZuTHBNMWZ2LW9MUU9HNmtlSjdlY0JnS05qTzVDdDRFNU5TWXpjcTFXQlVYakpfVGNiZGdfMGo2Y0JYdVFrS0hLQUN0d1doMG1CREpfa2otRlFyY2Ntak1zSzZtUDBNM2dKcXlZSFJkMnBUTFpBRjZKNUZPMWkyOA?oc=5",
-     "tarih": "2026-12-12T08:49:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Haber 7",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMVpfYjREcE9lQWdKU2tZX0k1bXNBb1Aya3JKeHE0UVFHOV9Xc2Q3U0piZzR5UXVHVnIyZm9sNl9uQ01uM1RyMmI3RTJoRnRXb2ZXeEt4RG84clhqSTNsNDB0RURKUEtXMlJNSVhzSlJaa21QbEs4TU53aG0xTFJHYXVlXzlMU1B6c1RWSXZzblFoQnJnMjJGZUVBQmxJRi05OHhjYTBSZjBSRDkzM2xyeHlxVHNRRDdKVFE0NzBwWENXUHB0S19UX0R4OTDSAdQBQVVfeXFMTXhUeVlSRWtCM3pJQVdCX2hTWEYzVkJwWHNfSUxfdWJvaWlEVS1oWHhUbGp2MVR2TDlHWkhLblF0bF9XTEFOVVFLS09iQ3lObm9YR0lHNTVvWDVEUmlNQzlsUkJQV3V2ZUVSUXdvc3NicG5wc2w3QmRaWUhzWTFKdGpYUVNIQlJwaUQ1UGRKU1RZUkFTb0c0NFZoa2ROak1hQ3l0NVJhTHNmdzFjdGJGbDhqM3dXYVotTTNQUEhWRXpOSGtQbkMtTllnRno2NWd2NXFXQWU?oc=5",
-     "tarih": "2026-12-14T07:23:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yeşil Afşin Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWhTNUY5RkZTRFN3eWwwWTF6cnR3RC1ubDROX1JyYkNGMjNMcUNhalEzVldWcklER3RDXy1nZ24zd1RfV0huQzRwdFdtRjZLZXVfQkk0V0MteTNWZV9JZDVfQ0RRUnJvM1dLSVJBS25hRzF0MFNKOWZTSlRHaUQweg?oc=5",
-     "tarih": "2026-12-11T11:01:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Enerji Ekonomisi",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUnQtUHl4QzNHa2RDLVdFV0NlcWNsTzJnalNWNHNfWnpnbGtsX2ZlVkdMbV9vc3U1dG1Ba1BfamZTbDZSY1F3UWM3SU4zWUZzYjZWWWZHdEJKQ1BjbE9ORzl5bzFVeXJNc0VHOTByZGZCNHRqWXlJUElObG1ya1ZWa0Y0OG02QjJ5cEU4NHZkUQ?oc=5",
-     "tarih": "2026-12-12T09:06:10+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Ortadoğu Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRGFid3NBbWtqbjl3R0Iwb29BZWo5anpyYTRSa19GenRhdEp1S090TTYwY1FvZDh4UUVaaW50OGJvU0Y2MllwVE9DSkthNnBCdnVlQ3pyaUQtNXB0RFFfQ2dLU1hDZWpoQklFeHVaZmFtRjNWczFlSVZ4andQN1NpMk05R1gwYjJueVVsTEtpQzFDV2F3dl9iSVk1RXNsZGV2djAyS2R1T044b0p2Z3VFZWVwclBBZld2RVF5eDM5aFVNLUEwOWlITEdUVXJPNHF6Q2k1WlRiYUVlcXYzbDhFRTNFT0FvM1FtNGhtTE1oS1lWOTlqV003RE5Saw?oc=5",
-     "tarih": "2026-12-10T10:40:59+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://cdnuploads.aa.com.tr/uploads/sirkethaberleri/Contents/2026/12/10/thumbs_b_c_1762542657aee757db1aa2bf9dd4b639.jpg",
-   "yorum": "Xiaomi, 18 Pro ve 18 Pro Max modellerinden oluşan yeni akıllı telefon serisini Türkiye'de ön satışa çıkardı; fiyatlar 119.999 TL'den başlıyor. Seri, Leica çift kamera, Snapdragon 8 Elite platformu, 4000 nit tepe parlaklık ve 1‑120 Hz LTPO ekran gibi özellikler sunuyor. 17 Ocak'a kadar sürecek kampanyada 256 GB model alındığında 512 GB model ücretsiz veriliyor; ayrıca manyetik uzaktan kumanda standı ve telefon kılıfı da sağlanıyor. Satın alanlar 24 ay boyunca düşme veya darbe kaynaklı hasar için ücretsiz ekran değişimi hakkına sahip.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "9d0adef316b3",
-   "baslik": "Asgari ücrette zam senaryoları: Yüzde 40 zamla açlık sınırına ulaşılamıyor",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-10T07:08:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/ekonomi/asgari-ucrette-zam-senaryolari-yuzde-40-zamla-aclik-sinirina-ulasilamiyor-haberi-936598",
-     "tarih": "2026-12-10T07:08:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/10/asgari-ucrette-zam-senaryolari-yuzde-40-zamla-aclik-sinirina-ulasilamiyor-wrpi_cover.jpg",
-   "yorum": "2027 yılı için asgari ücret görüşmeleri sürerken, Türk‑İş 45.960 TL talep ederken, mevcut açlık sınırı 39.508 TL seviyesinde. Açlık sınırına ulaşmak için asgari ücrete yüzde 40,7 zam gerektiği belirtiliyor. Merkez Bankası tahminleri ve farklı zam senaryoları da değerlendirilmiş. Bu veriler, tüketici harcamaları ve kredi talebi üzerinde etkili olabilir.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "4bfc63fcafe6",
-   "baslik": "Borsa İstanbul güne düşüşle başladı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-10T06:59:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomim",
-     "url": "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-936595",
-     "tarih": "2026-12-10T06:59:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/01/borsa-istanbulun-devleri-listede-55-hisse-icin-hedeflenen-fiyatlar-aciklandi-nzlm_cover.jpg",
-   "yorum": "Borsa İstanbul BIST 100 endeksi, önceki gün yüzde 1,38 artışın ardından, 10.799,04 puandan yüzde 0,12 düşüşle açıldı. Piyasa odak noktası, Türkiye Cumhuriyet Merkez Bankası’nın faiz kararının açıklanması ve ABD enflasyon verileri. Endeksin bu hareketi, yatırımcıların yaklaşan para politikası kararlarına duyarlılığını gösteriyor.",
-   "neden": "",
-   "gundem": true,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "3aeed5d7ed34",
-   "baslik": "TCMB'den bankalara TL payı hedefinde geçici esneklik",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-10T03:25:13+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/tcmbden-bankalara-tl-payi-hedefinde-gecici-esneklik-3797220",
-     "tarih": "2026-12-10T03:25:13+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/10/ver1796873140/3797220/jpg/1280x720",
-   "yorum": "TCMB, 9 Aralık 2026 tarihli bir yazı ile zorunlu karşılık ve ihbarlı döviz mevduat hesaplarına uygulanan komisyonu güncelledi. 18 Aralık 2026 dönemi için gerçek kişi TL payı %65’in altında olan bankalara mevcut 50 baz puanlık esnekliğe ilave 50 baz puan daha tanındı. %65 ve üzeri paya sahip bankalar ise payları düşerse aynı ek esneklikten yararlanabilecek. Toplam esneklik 100 baz puanı aşmayacak ve 12 Şubat 2027 itibarıyla TL payına göre komisyon uygulamasından istisna tutulacak bankaların belirlenmesi de revize edildi.",
-   "neden": "",
-   "gundem": true,
-   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   }
  ]
