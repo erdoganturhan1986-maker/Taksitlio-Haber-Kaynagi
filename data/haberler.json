@@ -1,7 +1,63 @@
 {
- "guncelleme": "2026-12-31T12:40:54.005217+00:00",
+ "guncelleme": "2026-12-31T20:40:19.726320+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "f9d0eb1d9284",
+   "baslik": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-31T18:06:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-940998",
+     "tarih": "2026-12-31T18:06:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/bddk-kapital-faktoring-in-faaliyet-iznini-iptal-etti-3799409",
+     "tarih": "2026-12-31T19:19:52+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/sirketler/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-852805",
+     "tarih": "2026-12-31T20:12:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/30/bddkdan-bankalara-yeni-duzenleme-gayrimenkul-degerleme-ve-kredi-sinirlari-degisti-genj_cover.jpg",
+   "yorum": "Bankacılık Düzenleme ve Denetleme Kurulu (BDDK), Kapital Faktoring AŞ'nin faaliyet izninin şirketin kendi talebi üzerine iptal edilmesine karar verdi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "f5656c538e3d",
+   "baslik": "Cep telefonunda tutar yükseldi: İthalatta hangi ürünler için ne belirlendi?",
+   "marka": "Gündem",
+   "kategori": "telefon",
+   "oncelik": 2,
+   "tarih": "2026-12-31T15:29:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/cep-telefonunda-tutar-yukseldi-ithalatta-hangi-urunler-icin-ne-belirlendi-haberi-940988",
+     "tarih": "2026-12-31T15:29:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/31/cep-telefonunda-tutar-yukseldi-ithalatta-hangi-urunler-icin-ne-belirlendi-vhah_cover.jpg",
+   "yorum": "Ticaret Bakanlığı, cep telefonu, robot süpürge, klima, airfryer, motosiklet, otomobil lastiği ve diğer birçok sanayi ürününün ithalatında uygulanacak gözetim kıymetlerini 26 ayrı tebliğle belirledi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "4def58d919a1",
    "baslik": "BDDK açıkladı: Bankacılık sektörünün kredi hacmi yükseldi",
@@ -2329,6 +2385,12 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGRqQy1pUmRTR2N4N21pWVNOTDI1alJWWENRVUl0bXlvMzVWOXQ3MG9McTBBNFR0UlEyaUdjckZwaDVrZ1VmT1ZLeWVvbjlFY2czbHVyRlFKSWNzOVRLTVBSNktmLXZPOWZZUUZxdU5rOW9NOUtHMkxTU3Y0a0xCSzFJSU5OYjZJYU9LMFBMWEt2U1A4?oc=5",
      "tarih": "2026-12-24T05:01:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Son Mühür Haber",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1YtU2NNZktuclREWndSSXR0X0dkdGo1QnFJVjJZakdpWlkwalB2ZHNCZzZmalM3WnhwNDMyd2Rkai1teHRFZ0trTWZpX3NGOFpMVFI5Wjl0VTkyX1hLSXNGUlZGWk1lYjhYbnAydFRtN2JwR0FuZ3BKdVU2WS1rb3Y1MmZSWVNiS1g4VHBydEdJR2gwYzBSMjJPcDA?oc=5",
+     "tarih": "2026-12-23T10:44:00+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": null,
@@ -3879,28 +3941,6 @@
    ],
    "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_3f364d705bdcc14ea30bdf7a10aec361.jpg",
    "yorum": "Küresel piyasalarda önümüzdeki hafta merkez bankalarının faiz kararları mercek altına alınacak.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "9477d5f7be09",
-   "baslik": "“Elektronikte küresel rekabet için güçlü bir ekosistem oluşturmalıyız”",
-   "marka": "Gündem",
-   "kategori": "elektronik",
-   "oncelik": 2,
-   "tarih": "2026-12-11T14:27:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Dünya",
-     "url": "https://www.dunya.com/ekonomi/elektronikte-kuresel-rekabet-icin-guclu-bir-ekosistem-olusturmaliyiz-haberi-850697",
-     "tarih": "2026-12-11T14:27:00+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/11/yeni-proje-2026-12-11t172857-bxkd_cover.jpg",
-   "yorum": "TESİD Yönetim Kurulu Başkanı Yaman Tunaoğlu, Türkiye'nin elektronik sanayisinin küresel rekabette güçlenmesi için Ar‑Ge, üretim, nitelikli insan kaynağı ve teknolojik altyapı arasındaki iş birliğinin artırılması gerektiğini belirtti.",
    "neden": "",
    "gundem": false,
    "onem": 3,
