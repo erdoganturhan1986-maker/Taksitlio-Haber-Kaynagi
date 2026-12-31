@@ -1,7 +1,35 @@
 {
- "guncelleme": "2026-12-31T01:17:14.031085+00:00",
+ "guncelleme": "2026-12-31T12:40:54.005217+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "4def58d919a1",
+   "baslik": "BDDK açıkladı: Bankacılık sektörünün kredi hacmi yükseldi",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-31T11:29:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/bddk-acikladi-bankacilik-sektorunun-kredi-hacmi-yukseldi-haberi-940941",
+     "tarih": "2026-12-31T11:29:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/bankacilik-sektorunun-kredi-hacmi-30-trilyon-lirayi-asti-haberi-852760",
+     "tarih": "2026-12-31T12:07:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/03/bankacilik-sektorunun-mevduati-yukseldi-s33p_cover.jpg",
+   "yorum": "BDDK, 25 Aralık haftasında bankacılık sektörünün toplam kredi hacminin 268 milyar 179 milyon lira artarak 30 trilyon 109 milyar 269 milyon liraya ulaştığını açıkladı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "1b3a335974f8",
    "baslik": "Doğan Holding'den 3 milyar 660 milyon TL'lik Karel hamlesi",
@@ -44,6 +72,34 @@
    "neden": "",
    "gundem": false,
    "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "37e2cea2847b",
+   "baslik": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-30T17:58:44+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3799273",
+     "tarih": "2026-12-30T17:58:44+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3939098",
+     "tarih": "2026-12-31T04:55:06+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2026/12/30/ver1798653563/3799273/jpg/1280x720",
+   "yorum": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), 30 Aralık 2026 tarihli ve 11630 sayılı karar kapsamında bankaların gayrimenkul değerleme hizmetleri ve kredi işlemlerinde uygulanan parasal sınırları artırdı. Gayrimenkul değerleme raporu için sınır 10 milyon liradan 30 milyon liraya yükseltildi, raporlar arasındaki fark eşiği %10'dan %20'ye çıkarıldı. Kredi tahsis aşamasında istenen risk tutarı sınırı 200 milyon liradan 600 milyon liraya, kredi derecelendirme notu zorunluluğu için ise 750 milyon liradan 2 milyar liraya yükseltildi. Yeni sınırlar 1 Ocak 2027'den itibaren yürürlüğe girecek.",
+   "neden": "",
+   "gundem": true,
+   "onem": 5,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -90,6 +146,28 @@
    "neden": "",
    "gundem": true,
    "onem": 5,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "fcfb5cec2aaf",
+   "baslik": "Yapı Kredi Step’ten Fiat Topolino ödüllü çekiliş!",
+   "marka": "Yapı Kredi",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2026-12-30T11:02:59+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Webrazzi",
+     "url": "https://webrazzi.com/2026/12/30/yapi-kredi-stepten-fiat-topolino-odullu-cekilis/",
+     "tarih": "2026-12-30T11:02:59+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/yapi-kredi-226.png",
+   "yorum": "Yapı Kredi Step, 25 Aralık 2026 – 31 Ocak 2027 tarihleri arasında sürdürülecek bir kampanyada, üyelerin topladıkları puanlarla beş elektrikli Fiat Topolino’dan birini kazanma şansı elde edeceği bir çekiliş düzenliyor. Her 30 Step puanı bir çekiliş hakkı sağlıyor ve kampanya sürdürülebilir tercihleriyle puan toplayan üyeler için geçerli.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -823,6 +901,12 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQXhkNHBzblVHWjBmMDdSMjZ1NWVlaTM0VndTcHVrNlZpd3ZVQmdrcEZudFZuZ3Exb3ZlS2FKUGpfUEJ1TnVmdTZrV2pETEpSN0RfY1BaT1hBLUNqcGF6bjVHM2xMdHdXRWtJSEdCVjVTLUhmWkJ1RnRjbFJpaFdSdXQ1MHI4cm01M0JzTmFmNGFzT3Q1SktTZHhpX3FXWk0?oc=5",
      "tarih": "2026-12-28T08:18:54+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRnRXd3pPcVNHMjhjdjdMX3NRTmxMT1didVdHWm5qYXRBc2JybzVvandtOEh2c0w2WXprTEhNR2t6dEstUFNObl9UTjJhQl9lS0pORXlPNXpDb2M1YkJQRjFrczF6NWdmaFpxbUlzc1NxWDRFVW5Ua3g2UFU3LWpFUHBmRzRQMFNWYmV6WGlEQWI1SVRyQ0ZjT29ndk1GX0RZMzZSN2M3VGowSG9O?oc=5",
+     "tarih": "2026-12-28T06:59:00+00:00",
+     "guvenilir": true
     }
    ],
    "gorsel": null,
@@ -2158,6 +2242,100 @@
    "neden": "",
    "gundem": false,
    "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "cfae0211ced3",
+   "baslik": "26 yıllık İngiliz ortaklığı sona eriyor: Koç Holding Koçtaş'ın tamamını alıyor",
+   "marka": "Koçtaş",
+   "kategori": "mobilya",
+   "oncelik": 3,
+   "tarih": "2026-12-23T08:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Sözcü Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObElld01HelBKeE43TGUxXzUwcGNkU0k1RVVfSmxOUndUVFZ2WDkwSE9POFA4ZVFPSWZOdkMtNGR0dXVaWml4WTRpUjMzRnZfVnhtQXhhMEhjY1pxQktHVVlsVlA0b2pzaFZnbGVvNHp6S2JoSFk2dGxMMFNpaWlBaHNScnI5SXVWWjV5eGNnYThBcDRfS2NBYUpOcTZjN3FNMnFBZGt3NzdaazhLQi00?oc=5",
+     "tarih": "2026-12-23T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWhRWFAwZmppd0lwWnAxY2JNUmlpRjl4R25iOVNYc1pGYzVpdlhJcHdqZmc0RTV5WUpqZGtNWllmYTJFWWtnYU9uMFMzSUZfOFd0R2VIWjltLVZTejNQWTgtVy1nU09KcEk5Vm05b00wbXZIZThJWE9YdmJXYjNrZ1VXNjJoaTVKeWlWRVRKWC04WnJfUllneXlyWVRLY2w0VV9UdC1paUF5RFc3RUdR?oc=5",
+     "tarih": "2026-12-23T09:26:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "CNBC-e",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeThkdkRGTzVFM0JySlRFb3p1bVd1OUxRRkx6Y3BLOGVFMVFVd0VvVk5rUk5VTEhaWmZnMGh4V05tdVVRUzRjNUw3STVzak5kZThpa1BWNFQwSEkwX1hycDBESzJfM29VaWo2R25oZG1YdUhYTjRpY2dHcmtNc3BGaWlQbm93T2c0dF95a1ZtaG9kVVhpU1p5SjJvc1RINWRYWjhMT1hPR01RSXlCU0V3T2JKNA?oc=5",
+     "tarih": "2026-12-23T09:47:25+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcFE2clFUbDc5cnV6S2tsR3BQQ2E4LUMtY08tQktFZU9nVE9UbENsdngwVHM5LTNBOFNSb05Ndi1mWFB5NGI1bUctS2xnc0Q5cTJLUmVXeUZYbHdZZkhpS2NhczJKanZGSUZ5Y1hINE1uVUFMZHNZOFhIRTExMWl0QzdMNWJYNzNPOFVCMkEtV01DUEpqY1ZLWUpiUnhwUUcyQmo0UmxwRFZpc29oelE?oc=5",
+     "tarih": "2026-12-23T10:17:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPekJUOVpnUkI0dGZMczZnVnZKTklaN0lCb2ZDNTRhb3gtcTlqQUstMlotenhJUllodFdQZlZYQzZ1MmpuWmUweVZMU0FjVms0dEV6ODZuX1F3V0VTN2FvS0tCUGF3b1hfTHg3cWNwRTMzUGp4QWI3NE8wcUdQLTBVSFhONWZxX3Y4akJJeDZYSQ?oc=5",
+     "tarih": "2026-12-23T09:36:12+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJS2IxVmFYeF9rZU1Qd29qekZUSS1kX0YxeHNwNWI1cHRUUlFvcHdycy1VTW12b0RHZjE5YzlLeW5mYVdVd09ON2g4cGU5Qk1BbnlYekxVMGFGRUVjdV9FeGhFemNmUkVXSEQ2dDJzY3ltMHprUXFuYQ?oc=5",
+     "tarih": "2026-12-23T09:46:08+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Yeni Birlik",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWhDZTctbjh4Xy0wVHlRd1lGYk13dWY4NUk2QXZrZmFrQk5LRWdTZ09YNkpZSVpyb3FoX0c1Q1p6NWdsTGRySUs0UDZwa3lFbkJONEVhdnk2M0h2NUV3NHVwVXNDVDhhNTQ1WUVTTUl4M2FVYnAxeFFtZzB3eHJLTzhfOWphSHdPUFZEei1FX2ktMW9QSTV3WHZ4VQ?oc=5",
+     "tarih": "2026-12-23T09:49:15+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "https://www.babaocagi.com/",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTlJXzRhMzhvUmtjaC0yUWptU2FHdTZ0RmRQazM5VzVscXVDXzZZSXBkOUtneWxvSnVPZjRxRE1tVXVNXzZxNl9RLWdGYUtlZ0NyYWt6RHdtOTdTbjZpenE4TmNvaWU2eVRUZGhRRmpIMWQxLVA2bG4wNmZVRklNRzVuM0NzR1IwR01PNXZfVkpXeVU1Ri12RjNNTWhQN1lxcUxQUQ?oc=5",
+     "tarih": "2026-12-23T12:01:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "GZT",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdHlLd3AwLVVqRmYzby1aa051OUdMT2M2cGxtbm00NU03bU1HbkJPYmVyeEg2NG9DT2tmcFYteFJXR0ExbkFLbXdoc0JmNjc1Z1ZuWi1palVrSE5RWV95NDhRLUJUSkJqVWNDUUZTbzFCLURubE81ZXBmeDRRTlUtNU1ueTNuME9YcUNDcWI1QUZqNFJWbFdJSTN4NUdVLU9zaTA2LUdlQnF1eFdMX1J5N2t0MTZyYnlJdXZxdHFn?oc=5",
+     "tarih": "2026-12-23T12:32:05+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Forbes Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGJ6WW80ZlJQMVhtNjA5X1dsb05aMk5XNGM2cE0ySDhhbVRZQUVseXdJOHV0MktIQXdvRG1iUWFicmJGLWZYbmIybFZYSWl4OWJ6a2cyQ182TmtsODBGUWwzSktTWDN3Uk1kZWN1UFBLanBUUkVMMGdWUUNZTDVFNURNOG5rRG8?oc=5",
+     "tarih": "2026-12-23T12:53:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Haberci TV",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTBPLUtCTTFhRkxqLUlNYmlUYjUyOVZxMWxJZVRYRW10SzFxZzdyQm9ZWWJGM08zSkE3SndYVXpzM25PSXphSlNVTUU5cmNyWGdrM1FkelM1VUZ5RU9IcjVFZjAtc0VuTE1KVmp0a1dfa3F6bnNOSkIyc0UzMmtVMTg0OUZHejFlcUhrZjdn?oc=5",
+     "tarih": "2026-12-23T16:32:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Milli Gazete",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2wzYmhEWDhmTXJXZnlONWdYZ1FtbHVTMFgxcnVqOHlrSUFzWDk0cDI5N2otVVdMVDFnWjFwYk9GMEhjLUF2Tm0yODVSOFJ6a0lUU3dNcTl6anlIdXlkS2pmVG1GcnduaVU5SFpNT0EzODZLZmdjT2ZsR0xNV0x3em1LSUlPTXA0SDhkb3ZKaDdFbHBsaFpyeFJORWJrLXloRGE4M2JTbTlXYTVVUGtkczEwTTRxYS1fcmtfUFllQ1lXcU5lS2c?oc=5",
+     "tarih": "2026-12-23T18:49:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Nefes Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGRqQy1pUmRTR2N4N21pWVNOTDI1alJWWENRVUl0bXlvMzVWOXQ3MG9McTBBNFR0UlEyaUdjckZwaDVrZ1VmT1ZLeWVvbjlFY2czbHVyRlFKSWNzOVRLTVBSNktmLXZPOWZZUUZxdU5rOW9NOUtHMkxTU3Y0a0xCSzFJSU5OYjZJYU9LMFBMWEt2U1A4?oc=5",
+     "tarih": "2026-12-24T05:01:00+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": null,
+   "yorum": "Koç Holding, 26 yıllık İngiliz ortaklığı sona erdiğini duyurarak Koçtaş'ın tamamını satın alacağını açıkladı.",
+   "neden": "",
+   "gundem": true,
+   "onem": 4,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -3723,136 +3901,6 @@
    ],
    "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/11/yeni-proje-2026-12-11t172857-bxkd_cover.jpg",
    "yorum": "TESİD Yönetim Kurulu Başkanı Yaman Tunaoğlu, Türkiye'nin elektronik sanayisinin küresel rekabette güçlenmesi için Ar‑Ge, üretim, nitelikli insan kaynağı ve teknolojik altyapı arasındaki iş birliğinin artırılması gerektiğini belirtti.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "7d9144a7a724",
-   "baslik": "Garanti BBVA ve Token'dan taksicilere mali cihaz",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-11T12:02:33+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/garanti-bbva-ve-token-dan-taksicilere-mali-cihaz-3934250",
-     "tarih": "2026-12-11T12:02:33+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/l/2026/12/11/ver1796990542/3934250/jpg/1920x1080",
-   "yorum": "Garanti BBVA, Koç Holding'in Token Finansal Teknolojiler firmasıyla ortaklaşa Token T1 Pro Taksi cihazını taksi şoförlerine sunuyor. Yeni düzenlemeye uyumlu olarak cihaz, temassız kart ödemeleri ve otomatik mali belge düzenlemesi sağlıyor. Banka, cihazı 12 aya varan taksit imkanı ve harcama puanı geri kazanımıyla destekliyor. Kampanya 31 Aralık 2026 tarihine kadar geçerli ve satın alınan tutarın bir kısmı bonus, Mil ya da Membership Rewards puanı olarak iade edilebiliyor. İşlem tutarları ertesi gün Garanti BBVA hesabına aktarılıyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "68f5fbff839c",
-   "baslik": "“Ödeme Orkestrasyonu, Perakende Sektörü İçin Bir Seçenek Değil, Gereklilik”",
-   "marka": "Sektör: perakende",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-11T09:51:23+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Mall Report",
-     "url": "https://mallreport.com.tr/odeme-orkestrasyonu-perakende-sektoru-icin-bir-secenek-degil-gereklilik/",
-     "tarih": "2026-12-11T09:51:23+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://mallreport.com.tr/wp-content/uploads/2026/12/33-scaled-e1796981777538.jpg",
-   "yorum": "Craftgate’in Kurucu Ortağı ve COO’su Murathan Özcan, perakende sektöründe ödeme deneyiminin rekabet avantajı sağladığını ve artık bir zorunluluk olduğunu belirtti. Ödeme orkestrasyon platformunun kesintisiz çalışması, potansiyel ciro kayıplarını önleyerek müşteri güvenini artırıyor. Şirket, Autopilot ve Ödeme Tekrar Deneme gibi özelliklerle sistemsel hataları yöneterek satışların devamlılığını sağlıyor.",
-   "neden": "",
-   "gundem": false,
-   "onem": 4,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "152e61d38ce0",
-   "baslik": "Türkiye'de üretilip perakende satılan ürünlerde zorunlu \"yerli üretim\" logosunda tam uyum hedefi",
-   "marka": "Sektör: perakende",
-   "kategori": "ev",
-   "oncelik": 2,
-   "tarih": "2026-12-11T08:03:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/turkiyede-uretilip-perakende-satilan-urunlerde-zorunlu-yerli-uretim-logosunda-tam-uyum-hedefi/4155399",
-     "tarih": "2026-12-11T08:03:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Patronlar Dünyası",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVZGaWI2Q0IwTXRGN05oU1hPOXpCcTZxaFVVT0dSZDhBdWdRNTg3eWNKME9EcWUycGZ3UzNMcU84bEY2NUdWakpCcmduTUxkWTlGSXVVQ0ZMbWY3dWozbXRpdHMtSWJ5S1V3LWNvQ3VuUzloQW5ncGgtU0hlay1YcTctdTFBNTVaX2xhLUwwUW1jVWVGRWloLXZ0dTVyb1VMcm8wLTA1SjRkZw?oc=5",
-     "tarih": "2026-12-11T08:46:16+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/11/thumbs_b_c_bd56733ff3cf4932f60eabfefe47ee97.jpg",
-   "yorum": "Türkiye'de perakende sektöründe satılan yerli üretim ürünler için zorunlu “yerli üretim” logosunun tam uyum sağlaması hedefleniyor. Bu düzenleme, yerli üretim ürünlerin tanıtımını ve tüketicinin bilinçli tercih yapmasını desteklemeyi amaçlıyor. Uygulamanın kapsamı, perakende satış noktalarındaki tüm ürünleri kapsayacak şekilde belirlenmiş.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "3a0dac9d0c14",
-   "baslik": "Vodafone Kazandıran Günler 2 Günde 1 Milyon Kişiye Ulaştı",
-   "marka": "Vodafone",
-   "kategori": "telefon",
-   "oncelik": 3,
-   "tarih": "2026-12-11T08:00:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Ekonomi Dünya",
-     "url": "https://www.ekonomidunya.com/vodafone-kazandiran-gunler-2-gunde-1-milyon-kisiye-ulasti/116258",
-     "tarih": "2026-12-11T08:00:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Yeşil Afşin Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeWdiaHRwWXQ5ZDZjRDV2ZlZNZVhuTGd4dzNVR1lDU0lIY01mbWhSQ1J5enFZa2VJZEF5WUNDQ3FJUWtnVDY2aEJGS2x1elN6d3JIRXI5X0JFeVZEaHhlQXBuRTFkdWdtV1RXNlowTElJTU9MNWN6ZlVaQTZTV3RTOFF4Qm9mZWxraS01aGZGdV9YS1hSUlIwUkkySGhnYzJx?oc=5",
-     "tarih": "2026-12-11T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "dikGAZETE.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFBIdUNBRHppNVNCcE12MWt3VkxpZWx3Wk1UVDJPV0U1NjhZZHhaLTRld1pvVXdEYy1qRGNLeWJwUHNpU2RFRTFEb0RUOUJPZTJFV3JlbVhoMXZibXFHVWpiNDdxVlF6VVZUc1ZTMVZOT256TlhtbnR0UU1uRjMteVZSZ25DLTlDVUJ2MEU5ZjhsOVdiOTQxS1N6UXhhNHBkTjBiQ3VGZFY3dXJoUE5tbA?oc=5",
-     "tarih": "2026-12-11T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Mersin Haber",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQldCNnlYbnhNRmRKVmdoNDlIeVptWUItR25MZkZTbGJ5Tm1fNmNLX3M0eVp5WDBnX2ZXV1FCOUFmLXVseG5ZOXM1VjNadlJJM1FmZEtBZW96LWlCRUhlODR5VXZBalZqUzNYaVlNTm5qOWJWSElGc2k0ZXNTS1JudjZia3pMZnFHUUlybGNMWkFJMFB0X0h6N0xnRTZMQWlhZW93bzd1Qk1XNi1MY20wZnpYVWhqQdIBV0FVX3lxTFBVUmRCeW1fdVhPaldSbGlrNnhSVGczNXFBcEVPdFRjMHZONVVpNDBOb0xfMEJvdTZVeDZHMTRCb1gyMFVTeVY4MS1XWlFHUHdwbk5XU1l2RQ?oc=5",
-     "tarih": "2026-12-11T08:00:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "BTHaber",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeEp4aUc3eW13MzFIaUI2dzZxZ2kyN0VYRlFFa1ZnNzRTb0pEVjM2cGgxNXNYZFJpSk0yRGt2WjZOS21FSlFRNlBzQ1Q5SzZKYUtYN0FqUW5TdF85V2NPMThrVktEVEkyckhLUDVGYUM3Q1JyQkVmTTZfZWdTcDljQ1ZtM0tJbFpvdjFzeTZfdw?oc=5",
-     "tarih": "2026-12-11T10:14:35+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "BESNİ GÜNCEL",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGpWekItaE92RTJhZld4ZDRRWnhfbktIMHVvbHBGT0dwaGZsYWlod1lFa2xHLXNBSjlTOGdWOWJtbUhONGtsMFZsVS1ISnpRVzJ6TWRGMlRmZUFSUW95bHJ3b1JJZkhyQmpzSHlqeUROYjdOMFpZZW9VRHhNNDZKNmlYRQ?oc=5",
-     "tarih": "2026-12-11T11:26:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Alparslan Diyarı",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbS1JUy1qSlI3eW5xS1RCUUV0TE1VRHFtT0JKSG14YURIWUZuMTRYcWdrNmdCMWJTVVBCMEZkQUdBMi1DcG5DWjNoRTZWa2FrZDZTcDdJOTQyN05sM1dEVVM2dFZ2cnVNOTN2NGJYSWFKNVhTWHBRcTlNMjVKYTMxTkt2d2RIbXFBTUkyc0xlY1VXY0xKZlJjNTc2WGZFNzRIQVc3RUcwUVlkc3MwSEdQMDhMS0hLQQ?oc=5",
-     "tarih": "2026-12-11T22:39:00+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://images.ekonomidunya.com/media/2026/12/post116258_6b1bdc278d0ef.jpg",
-   "yorum": "Vodafone, 'Kazandıran Günler' kampanyası kapsamında iki gün içinde bir milyon kişiye ulaşmış.",
    "neden": "",
    "gundem": false,
    "onem": 3,
