@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T13:08:36.542715+00:00",
+ "guncelleme": "2027-01-01T20:59:29.057975+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
   {
@@ -2491,6 +2491,18 @@
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1YtU2NNZktuclREWndSSXR0X0dkdGo1QnFJVjJZakdpWlkwalB2ZHNCZzZmalM3WnhwNDMyd2Rkai1teHRFZ0trTWZpX3NGOFpMVFI5Wjl0VTkyX1hLSXNGUlZGWk1lYjhYbnAydFRtN2JwR0FuZ3BKdVU2WS1rb3Y1MmZSWVNiS1g4VHBydEdJR2gwYzBSMjJPcDA?oc=5",
      "tarih": "2026-12-23T10:44:00+00:00",
      "guvenilir": false
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMTFzdnh1UHhnYnB3bGRtbHA3X1hQWTZ2MkhEYkJMa3lKTHBDdFQzNHBKanBRRHMxMk03Mm1UU0E4OVhYYWMwXzFaNEs2aGkweGs4Q0E5dXJXaXF0eEc1M1dvNXhMYnRqUkRfbFRjSFJ2ZVY1YTVXNnFSdWduMFpXUlNYVG8wMFpfZXdYZzhXN2JxcjM4SVJORE9n?oc=5",
+     "tarih": "2026-12-23T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Notbir",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3JLUElNVW5ueUMzZzRvcDZPdkxOZlJQX0JRMlNQb09aXzJmQjhnNDNhdENJQ1d6YWpETHVkeVdwRWVsRHBMcVhVaXhTSUxyeVpnWlVuNzhyZjd1SlZqeTg1ejNPak5ySDhCLWhDcEk3YVNJT1BPc1pmTjZRc0t6cGw3b3VVczN3enN0T3JXNVVQLTJxanhNNEhzU3FfelNRYWVDMl9IUQ?oc=5",
+     "tarih": "2026-12-23T11:47:05+00:00",
+     "guvenilir": false
     }
    ],
    "gorsel": null,
@@ -2498,6 +2510,52 @@
    "neden": "",
    "gundem": true,
    "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "ef0937ccecd2",
+   "baslik": "Koç Holding ve Arçelik'te görev değişikliği: Beş üst düzey isim ayrılıyor",
+   "marka": "Arçelik",
+   "kategori": "elektronik",
+   "oncelik": 2,
+   "tarih": "2026-12-23T08:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "CNBC-e",
+     "url": "https://www.cnbce.com/borsa/koc-holding-ve-arcelikte-gorev-degisikligi-bes-ust-duzey-isim-ayriliyor-h44726",
+     "tarih": "2026-12-23T08:00:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Gazete Oksijen",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTVUY290VEE0by1oZHhzQXh6cDEwSkZ2dFVWSVIwOEhTWkRQcDVPV3FWNnNwUU43WnIwcWtQTDRNLXJ6STUtWWRpSzFBNkdSMnVteEdGbi1xZ1U1a0gzUVBFdzFrenBnTWRmUWZ1elBBWU9EcVBQZmw3OGdkYlBaZjJZQUR0WnBmeTlMVnZUOFg2aF9hMXg3RkNYQlQ?oc=5",
+     "tarih": "2026-12-23T17:06:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Ekonomim",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYXUxMjhLaUpiUUprLVRobmdseFZFZTBLZXpzVzNxVGRzUEc1UmdKTkZjWmQ3QnJYNmZxaEZHckh3VVEyNS0yekRyTWxIRFluanVOQmZaSHdMVXVMckliUWJfQ014N01lM28xMHpXUGhDTjRxNXFIcjJZV3pGQWJUNkhzY1hMWFBPa2VhaDZxb1UxUHVyWVFtVEg5Y1poZGduT3Jnb3pPMElMd1dVVzVZbndJdHg2ZHlaU0E?oc=5",
+     "tarih": "2026-12-23T22:43:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "T24",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdWRpeDN3UThiN045Q1ZvbGpRdFZ2bXAyMUNCUU81U1ZuMl9aYnNJdUFycWZDUDRxNDMxZThQUVlDa1E0NVpJTEtEYWNXZEFEejVUZlB0endkVVNZcXpyZGE2YkJLSzFTTGhPNWQ0WXFNOF9aSkNtVVZCTEltVGUxSl95cmZWSHBvcmUzV0lxX1NHSEhsRVd2Z0l5eWlaRG9Qa01aeU16RmZBYnJyZHZ0M0dhbXlFbWhHeHMwelJfM3NqRWtDYllNcy13?oc=5",
+     "tarih": "2026-12-23T17:14:00+00:00",
+     "guvenilir": false
+    },
+    {
+     "ad": "Patronlar Dünyası",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWk0wSGZxcWhqUjhqQ05EbG9oRVczb01JUlZ6VXoyTXRhTnh6R1VxeWVva3pPSXVwOEJnbWhpcXY5ektKMEU0b0NSc0RtUlplN1hiVTVWVV90MFcySXo0OGU1b0tsX1RIN29sYW8xYVZUT2tBb2Z4YkNHQ3B6ZnE0cXVhNEo0bWRIQldNSGJaOFY2X1NsY3AxMkI5b19CQVlxeFlCaTdFUTBzZmU5OEJFZXdHSUtFUzA4TDQxQTYtSHdQdXg3M1Y4cEQwLXVtbTQ5d05uZGtSWFA0cklpeHp0ZndYSDNvX2o4bHRIT2UzRVdodzA?oc=5",
+     "tarih": "2026-12-25T17:24:34+00:00",
+     "guvenilir": false
+    }
+   ],
+   "gorsel": null,
+   "yorum": "Koç Holding ve Arçelik'te beş üst düzey yöneticinin görev değişikliği gerçekleşti ve bu isimler şirketten ayrıldı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
@@ -3246,6 +3304,28 @@
    "neden": "",
    "gundem": false,
    "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "d9ef6421ca97",
+   "baslik": "Teknosa kasım ayının teknoloji alışveriş tercihlerini açıkladı",
+   "marka": "Teknosa",
+   "kategori": "elektronik",
+   "oncelik": 1,
+   "tarih": "2026-12-17T08:00:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/ekonomi/teknosa-kasim-ayinin-teknoloji-alisveris-tercihlerini-acikladi-3002217",
+     "tarih": "2026-12-17T08:00:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dha.com.tr/i/dha/75/0x0/6b239795602e847a3173700a.jpg",
+   "yorum": "Teknosa, 2026 yılı Kasım ayı alışveriş tercihlerini açıkladı; en çok akıllı telefon, tablet, şarjlı ve robot süpürgeler ile LCD TV tercih edildi, konsol satışları ise yaklaşık 3,5 kat artış gösterdi.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
    "model": "Groq (openai/gpt-oss-120b)"
   },
   {
