@@ -1,7 +1,107 @@
 {
- "guncelleme": "2026-12-31T20:40:19.726320+00:00",
+ "guncelleme": "2027-01-01T13:08:36.542715+00:00",
  "saglayici": "Groq / Google Gemini",
  "haberler": [
+  {
+   "id": "8e2a5313ee78",
+   "baslik": "Ocak ayında piyasaların yönünü belirleyecek kritik gelişmeler neler olacak?",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2027-01-01T12:07:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/ocak-ayinda-piyasalarin-yonunu-belirleyecek-kritik-gelismeler-neler-olacak-haberi-941082",
+     "tarih": "2027-01-01T12:07:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2027/01/01/ocak-ayinda-piyasalarin-yonunu-belirleyecek-kritik-gelismeler-neler-olacak-haq1_cover.jpg",
+   "yorum": "2027 yılının Ocak ayında Türkiye ve ABD'de açıklanacak enflasyon ve büyüme verileri ile Merkez Bankalarının faiz kararları, küresel piyasaların yönünü belirleyecek.",
+   "neden": "",
+   "gundem": false,
+   "onem": 2,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "fbbec368404e",
+   "baslik": "İhtiyaç kredisi kullanacaklar ve mevduat sahipleri dikkat, faizlerde yeni oranlar belli oldu",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2027-01-01T11:39:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/ihtiyac-kredisi-kullanacaklar-ve-mevduat-sahipleri-dikkat-faizlerde-yeni-oranlar-belli-oldu-haberi-941077",
+     "tarih": "2027-01-01T11:39:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://img.ekonomim.com/storage/files/images/2027/01/01/ihtiyac-kredisi-kullanacaklar-ve-mevduat-sahipleri-dikkat-faizlerde-yeni-oranlar-belli-oldu-kaa2_cover.jpg",
+   "yorum": "25 Aralık 2026 haftasında ihtiyaç kredisi faizleri yüzde 3,11 puan gerileyerek yüzde 56,95 seviyesine düştü.",
+   "neden": "",
+   "gundem": false,
+   "onem": 4,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "4bd05fe0def9",
+   "baslik": "İstanbul enflasyonu Aralık'ta yüzde 1,73 arttı",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2027-01-01T09:29:57+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/istanbul-enflasyonu-aylik-yuzde-1-73-artti-3799419",
+     "tarih": "2027-01-01T09:29:57+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/istanbulun-aralik-enflasyonu-belli-oldu-haberi-852846",
+     "tarih": "2027-01-01T09:38:00+00:00",
+     "guvenilir": true
+    },
+    {
+     "ad": "Habertürk",
+     "url": "https://www.haberturk.com/ekonomi/istanbul-enflasyonu-aralikta-yuzde-1-73-artti-3939388",
+     "tarih": "2027-01-01T09:45:44+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://geoim.bloomberght.com/l/2027/01/01/ver1798795874/3799419/jpg/1280x720",
+   "yorum": "İstanbul Ticaret Odası, 2026 Aralık ayı perakende fiyat endeksi aylık yüzde 1,73 artış, yıllık yüzde 32,98 yükseliş olarak açıkladı. Aynı dönemde toptan eşya fiyat endeksi aylık yüzde 1,90, yıllık yüzde 23,61 arttı. Sektörel olarak işlenmemiş maddeler, gıda, yakıt ve enerji gibi gruplarda artışlar görülürken, maden ve kimyevi maddelerde düşüş yaşandı.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
+  {
+   "id": "5b4c1211ae16",
+   "baslik": "ING’den 2027 tahmini: Enflasyon yüzde 26, büyüme yüzde 4-4,5",
+   "marka": "Gündem",
+   "kategori": "finans",
+   "oncelik": 2,
+   "tarih": "2027-01-01T08:11:00+00:00",
+   "kaynaklar": [
+    {
+     "ad": "Dünya",
+     "url": "https://www.dunya.com/ekonomi/ingden-2027-tahmini-enflasyon-yuzde-26-buyume-yuzde-4-45-haberi-852834",
+     "tarih": "2027-01-01T08:11:00+00:00",
+     "guvenilir": true
+    }
+   ],
+   "gorsel": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/ing-turkiye-genel-muduru-alper-gokg-dwit_cover.jpg",
+   "yorum": "ING Türkiye Genel Müdürü Alper Gökgöz, 2027 yılında enflasyonun yüzde 26, politika faizinin yüzde 30 ve üzeri, ekonomik büyümenin ise yüzde 4‑4,5 arasında olacağını öngördü. Bu tahmin, dezenflasyon sürecindeki ilerleme ve TL likidite koşullarının normalleşmesiyle finansman maliyetlerinin gerilemesi üzerine dayanıyor.",
+   "neden": "",
+   "gundem": false,
+   "onem": 3,
+   "model": "Groq (openai/gpt-oss-120b)"
+  },
   {
    "id": "f9d0eb1d9284",
    "baslik": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
@@ -3785,162 +3885,6 @@
    ],
    "gorsel": "https://img.ekonomim.com/storage/files/images/2026/12/13/ekonomik-stres-endeksi-en-yuksek-seviyesinde-edm3_cover.jpg",
    "yorum": "QNB ekonomistleri, bireylerde yüksek kredi ve kredi kartı borçluluğu, şirketlerde artan kapanma ve karşılıksız çek oranları ile sıkılaşan para politikası ve fon krizi sonrası ekonomik stres endeksinin 2018 sonrası en yüksek seviyeye ulaştığını açıkladı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "3c529d0c5945",
-   "baslik": "Türk mobilya sektörünün ürünleri İstanbul'daki uluslararası fuarda görücüye çıkacak",
-   "marka": "Sektör: mobilya",
-   "kategori": "mobilya",
-   "oncelik": 3,
-   "tarih": "2026-12-12T11:54:25+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/turk-mobilya-sektorunun-urunleri-istanbuldaki-uluslararasi-fuarda-gorucuye-cikacak/4156530",
-     "tarih": "2026-12-12T11:54:25+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "İstanbul Ticaret Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQWQyeUppMmduUkdrR3h3WFNDRWVUZjZyTk1iWi1PTjQ5VS1ncTcwaUJZbkg4bW9RM2VVN2NnZnlYSVE3RzEyM2RGdnNiS2FpU2tKZmtNcExrbGE5THRrR2tfOFVKNlpnRnMwZld2RWMxRkRMRnVoMk41YTZkSUE0NWYxRlVZcGVCc09lSkZMR2xmeE10RGc1QmVONDY4RFVobFBZaGxBaDh2TTFl?oc=5",
-     "tarih": "2026-12-12T12:08:49+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_05ebca7ec23a27cae81978967c3dd4f5.jpg",
-   "yorum": "Türk mobilya sektörü, İstanbul’da düzenlenecek uluslararası fuarda ürünlerini sergileyecek. Bu fuar, sektörün yeni tasarımlarını ve koleksiyonlarını tanıtma fırsatı sağlayacak.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "a1fd9a245f8d",
-   "baslik": "Mobilya mağazası açılışında izdiham İhlas Haber Ajansı",
-   "marka": "Sektör: mobilya",
-   "kategori": "mobilya",
-   "oncelik": 3,
-   "tarih": "2026-12-12T11:46:26+00:00",
-   "kaynaklar": [
-    {
-     "ad": "İhlas Haber Ajansı",
-     "url": "https://www.iha.com.tr/kayseri-haberleri/mobilya-magazasi-acilisinda-izdiham-530178726",
-     "tarih": "2026-12-12T11:46:26+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://cdn.iha.com.tr/Contents/images/2026/12/13/20261212aw853006-0.jpg",
-   "yorum": "Kayseri'deki Kumsmall Alışveriş Merkezi'nde yeni bir mobilya mağazası açıldı. Açılış töreni yoğun katılım ve uzun kuyruklarla gerçekleşti. Ziyaretçilere alışveriş zorunluluğu olmadan hediye dağıtıldı ve özel indirim kampanyaları sunuldu. Bu etkinlik, mağazanın tanıtımı ve müşteri çekmesi amacıyla düzenlendi.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "7e49b6ec331b",
-   "baslik": "Mobilya mağazası açılışında izdiham",
-   "marka": "Sektör: mobilya",
-   "kategori": "mobilya",
-   "oncelik": 3,
-   "tarih": "2026-12-12T11:46:00+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Habertürk",
-     "url": "https://yerel-haberler.haberturk.com/kayseri-haberleri/mobilya-magazasi-acilisinda-izdiham-119550072",
-     "tarih": "2026-12-12T11:46:00+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Kars Manşet",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNnpqa0FqSTlYcWpWQjJ2ZnFseW42Zmw3YWZNRDBtR3pIZzVUbEFFRFpXRXhqYktWaS11S1ZuOHJoaE5ZS1dQYjlvZzZlWi1Gc2lTMFVGM0tzb3RFaDBzc1ZRcWRpcy02VTRLZzFicE5UVm5BTEhWbXBMOHVLSjJuUEFTYnFaMFRUb1BPQldpdGJ3UjFOS0Q00gGXAUFVX3lxTE02emprQWpJOVhxalZCMnZmcWx5bjZmbDdhZk1EMG1HekhnNVRsQUVEWldFeGpiS1ZpLXVLVm44cmhoTllLV1BiOW9nNmVaLUZzaVMwVUYzS3NvdEVoMHNzVlFxZGlzLTZVNEtnMWJwTlRWbkFMSFZtcEw4dUtKMm5QQVNicVowVFRvUE9CV2l0YndSMU5LRDQ?oc=5",
-     "tarih": "2026-12-12T11:46:00+00:00",
-     "guvenilir": false
-    },
-    {
-     "ad": "Yozgat Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDNncFppOS0yM1dRNFBsOUxmYmFVd3d6RVpMN2NIYlotRVdqaFFpaWF4bkNYckxsZ0hyYW0xMWdWdjJmVm92LVhtY1h4a0NhUkdfZThHV2duV1AxQVVtNnhJSHJhQnRjTTZtdzBFQkZsbTdsczNkS2toV3NqWXhtb2FxSUpka2JKaDRVTVUtSGp3UnN2X05J?oc=5",
-     "tarih": "2026-12-12T13:04:24+00:00",
-     "guvenilir": false
-    }
-   ],
-   "gorsel": "https://im.haberturk.com/yerel_haber/2026/12/12/ver1797076894/119550072_640x360.jpg",
-   "yorum": "Kayseri’deki Kumsmall Alışveriş Merkezi’nde yeni bir mobilya mağazası açıldı ve açılışta uzun kuyruklar ve yoğun katılım yaşandı. Açılışa özel kampanyalar ve 200 kişiye hediye dağıtımı yapıldı, bu da ziyaretçi ilgisini artırdı.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "2d80d7c5904c",
-   "baslik": "Türkiye'ye doğrudan yatırım girişi 10 ayda yüzde 17 azaldı",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-12T11:24:40+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/turkiye-ye-dogrudan-yatirim-girisi-10-ayda-yuzde-17-azaldi-3797538",
-     "tarih": "2026-12-12T11:24:40+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/12/ver1797074752/3797538/jpg/1280x720",
-   "yorum": "Türkiye'ye uluslararası doğrudan yatırım (UDY) girişi, Ocak‑Ekim 2026 döneminde bir önceki yılın aynı dönemine göre yüzde 17 azalarak 9,4 milyar dolar oldu. Bu düşüşün içinde toptan ve perakende ticaret sektörü, toplam yatırım sermayesinin yüzde 19’unu oluşturarak 1,4 milyar dolar yatırım aldı. Hollanda, yatırım girişlerinde en büyük payı yüzde 53 ile sürdürdü.",
-   "neden": "",
-   "gundem": false,
-   "onem": 3,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "40555a570b49",
-   "baslik": "7 başlıkla geçen hafta",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-12T10:35:33+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Bloomberg HT",
-     "url": "https://www.bloomberght.com/7-baslikla-gecen-hafta-3797537",
-     "tarih": "2026-12-12T10:35:33+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://geoim.bloomberght.com/l/2026/12/12/ver1797071762/3797537/jpg/1280x720",
-   "yorum": "Geçtiğimiz hafta Türkiye Cumhuriyet Merkez Bankası (TCMB) politika faizini yüzde 36’da sabit tutarken, Amerikan Merkez Bankası (Fed) faiz oranını 25 baz puan artırdı. Haftanın diğer başlıkları arasında asgari ücret görüşmeleri, küresel siber saldırılar ve enerji şokları yer aldı. Bloomberg HT tarafından düzenlenen Yeni Ekonomi Forumu'nda bankaların yöneticileri 2027 yılı beklentilerini paylaştı. Hazine ve Maliye Bakanı Mehmet Şimşek, 2027'de mali disiplinin devam edeceğini vurguladı.",
-   "neden": "",
-   "gundem": true,
-   "onem": 5,
-   "model": "Groq (openai/gpt-oss-120b)"
-  },
-  {
-   "id": "4ed9d7b00966",
-   "baslik": "Küresel piyasalarda gelecek hafta gözler merkez bankalarının faiz kararlarına çevrildi",
-   "marka": "Gündem",
-   "kategori": "finans",
-   "oncelik": 2,
-   "tarih": "2026-12-12T08:02:43+00:00",
-   "kaynaklar": [
-    {
-     "ad": "Anadolu Ajansı",
-     "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gelecek-hafta-gozler-merkez-bankalarinin-faiz-kararlarina-cevrildi/4156517",
-     "tarih": "2026-12-12T08:02:43+00:00",
-     "guvenilir": true
-    },
-    {
-     "ad": "Habertürk",
-     "url": "https://www.haberturk.com/ekonomi/kuresel-piyasalarda-gelecek-hafta-gozler-merkez-bankalarinin-faiz-kararlarina-cevrildi-3934417",
-     "tarih": "2026-12-12T08:55:21+00:00",
-     "guvenilir": true
-    }
-   ],
-   "gorsel": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_3f364d705bdcc14ea30bdf7a10aec361.jpg",
-   "yorum": "Küresel piyasalarda önümüzdeki hafta merkez bankalarının faiz kararları mercek altına alınacak.",
    "neden": "",
    "gundem": false,
    "onem": 3,
